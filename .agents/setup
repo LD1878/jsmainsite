@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# JURO Spain (Jekyll / github-pages). Idempotent orb setup.
+# Matches CI: Ruby 3.2.2 + Bundler 2.6.2 from Gemfile.lock.
+
+RUBY_VERSION="3.2.2"
+BUNDLER_VERSION="2.6.2"
+RUBY_INSTALL_VERSION="0.10.2"
+RUBY_PREFIX="${HOME}/.rubies/ruby-${RUBY_VERSION}"
+BUNDLE_PATH="${HOME}/.bundle/jsmainsite"
+
+step() {
+  local label="$1"
+  shift
+  echo "==> ${label}"
+  local start
+  start="$(date +%s)"
+  "$@"
+  echo "    done in $(( $(date +%s) - start ))s"
+}
+
+need_apt=()
+for pkg in build-essential libssl-dev libreadline-dev zlib1g-dev libyaml-dev libffi-dev libxml2-dev libxslt1-dev pkg-config; do
+  if ! dpkg -s "$pkg" >/dev/null 2>&1; then
+    need_apt+=("$pkg")
+  fi
+done
+
+if ((${#need_apt[@]})); then
+  step "apt-get update" sudo apt-get update -qq
+  step "apt-get install ${need_apt[*]}" sudo apt-get install -y --no-install-recommends "${need_apt[@]}"
+else
+  echo "==> system packages already present"
+fi
+
+if [[ ! -x "${HOME}/.local/bin/ruby-install" ]]; then
+  step "install ruby-install ${RUBY_INSTALL_VERSION}" bash -c '
+    tmp="$(mktemp -d)"
+    curl -fsSL --compressed "https://github.com/postmodern/ruby-install/archive/refs/tags/v'"${RUBY_INSTALL_VERSION}"'.tar.gz" \
+      | tar -xz -C "$tmp" --strip-components=1
+    mkdir -p "${HOME}/.local/bin"
+    PREFIX="${HOME}/.local" make -C "$tmp" install
+    rm -rf "$tmp"
+  '
+else
+  echo "==> ruby-install already installed"
+fi
+
+export PATH="${HOME}/.local/bin:${RUBY_PREFIX}/bin:${PATH}"
+
+if [[ ! -x "${RUBY_PREFIX}/bin/ruby" ]] || ! "${RUBY_PREFIX}/bin/ruby" -e "exit(RUBY_VERSION == '${RUBY_VERSION}' ? 0 : 1)"; then
+  step "install Ruby ${RUBY_VERSION}" ruby-install --no-reinstall --no-install-deps ruby "${RUBY_VERSION}" -- --disable-install-doc
+else
+  echo "==> Ruby ${RUBY_VERSION} already installed at ${RUBY_PREFIX}"
+fi
+
+if ! "${RUBY_PREFIX}/bin/gem" list -i bundler -v "${BUNDLER_VERSION}" >/dev/null 2>&1; then
+  step "install Bundler ${BUNDLER_VERSION}" "${RUBY_PREFIX}/bin/gem" install bundler -v "${BUNDLER_VERSION}" --no-document
+else
+  echo "==> Bundler ${BUNDLER_VERSION} already installed"
+fi
+
+mkdir -p "${BUNDLE_PATH}"
+export BUNDLE_PATH
+export BUNDLE_JOBS="${BUNDLE_JOBS:-$(nproc)}"
+
+step "bundle install" "${RUBY_PREFIX}/bin/bundle" install --jobs "${BUNDLE_JOBS}"
+
+# Login shells (Amp + supervised services) need Ruby and Bundler on PATH.
+# Shared snapshots keep PATH directories added from profile files, not other profile lines.
+profile_marker="# jsmainsite ruby ${RUBY_VERSION}"
+if ! grep -Fqx "$profile_marker" "${HOME}/.bash_profile" 2>/dev/null; then
+  cat >> "${HOME}/.bash_profile" <<EOF
+
+${profile_marker}
+export PATH="${HOME}/.local/bin:${RUBY_PREFIX}/bin:\$PATH"
+export BUNDLE_PATH="${BUNDLE_PATH}"
+EOF
+  echo "==> appended Ruby PATH to ~/.bash_profile"
+else
+  echo "==> ~/.bash_profile already has Ruby PATH"
+fi
+
+# Prove gems work. Skip if a previous run already produced _site.
+if [[ ! -f _site/index.html ]]; then
+  step "jekyll build (warmup)" "${RUBY_PREFIX}/bin/bundle" exec jekyll build --quiet
+else
+  echo "==> _site already built"
+fi
+
+echo "==> setup complete"
+"${RUBY_PREFIX}/bin/ruby" -v
+"${RUBY_PREFIX}/bin/bundle" -v
+"${RUBY_PREFIX}/bin/bundle" exec jekyll -v

@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Fast, idempotent wake hook. Do not install packages here.
+
+RUBY_VERSION="3.2.2"
+RUBY_PREFIX="${HOME}/.rubies/ruby-${RUBY_VERSION}"
+BUNDLE_PATH="${HOME}/.bundle/jsmainsite"
+
+export PATH="${HOME}/.local/bin:${RUBY_PREFIX}/bin:${PATH}"
+export BUNDLE_PATH
+
+if [[ ! -x "${RUBY_PREFIX}/bin/ruby" ]]; then
+  echo "Ruby ${RUBY_VERSION} missing at ${RUBY_PREFIX}; run .agents/setup" >&2
+  exit 1
+fi
+
+if ! command -v bundle >/dev/null 2>&1; then
+  echo "bundler not on PATH; run .agents/setup" >&2
+  exit 1
+fi

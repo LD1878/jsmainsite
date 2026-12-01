@@ -1,0 +1,8 @@
+services:
+  jekyll:
+    command: bundle exec jekyll serve --host 0.0.0.0 --port "$PORT" --livereload false --incremental
+    health: /
+    portal:
+      url: /
+      title: JURO Spain
+      description: Local Jekyll preview of jurospain.com

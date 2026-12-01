@@ -55,3 +55,12 @@ defaults:
 
 sass:
   style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .agents
+  - .amp
+  - .github
