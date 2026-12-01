@@ -3,15 +3,20 @@ set -euo pipefail
 
 # Fast, idempotent wake hook. Do not install packages here.
 
-RUBY_VERSION="3.2.2"
-RUBY_PREFIX="${HOME}/.rubies/ruby-${RUBY_VERSION}"
+RUBY_PREFIX=""
+for candidate in "${HOME}/.rubies/ruby-3.2.11" "${HOME}/.rubies/ruby-3.2.2"; do
+  if [[ -x "${candidate}/bin/ruby" ]]; then
+    RUBY_PREFIX="$candidate"
+    break
+  fi
+done
 BUNDLE_PATH="${HOME}/.bundle/jsmainsite"
 
 export PATH="${HOME}/.local/bin:${RUBY_PREFIX}/bin:${PATH}"
 export BUNDLE_PATH
 
-if [[ ! -x "${RUBY_PREFIX}/bin/ruby" ]]; then
-  echo "Ruby ${RUBY_VERSION} missing at ${RUBY_PREFIX}; run .agents/setup" >&2
+if [[ -z "$RUBY_PREFIX" ]]; then
+  echo "Ruby 3.2 missing under ${HOME}/.rubies; run .agents/setup" >&2
   exit 1
 fi
 

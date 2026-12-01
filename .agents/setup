@@ -2,9 +2,9 @@
 set -euo pipefail
 
 # JURO Spain (Jekyll / github-pages). Idempotent orb setup.
-# Matches CI: Ruby 3.2.2 + Bundler 2.6.2 from Gemfile.lock.
+# Matches CI: latest Ruby 3.2.x + Bundler 2.6.2 from Gemfile.lock.
 
-RUBY_VERSION="3.2.2"
+RUBY_VERSION="3.2.11"
 BUNDLER_VERSION="2.6.2"
 RUBY_INSTALL_VERSION="0.10.2"
 RUBY_PREFIX="${HOME}/.rubies/ruby-${RUBY_VERSION}"
