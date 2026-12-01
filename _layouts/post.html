@@ -5,10 +5,36 @@ layout: default
 <style>
     /* 1. POST HEADER - THEME SYNCED */
     .post-header-premium {
-        padding: 4rem 0 3rem;
+        padding: 3.5rem 0 2.5rem;
         background: var(--bg-secondary);
         border-top: 8px solid var(--sp-red);
         border-bottom: 1px solid var(--border-light);
+    }
+
+    .post-crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.45rem 0.55rem;
+        margin-bottom: 1.25rem;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+    }
+
+    .post-crumbs a {
+        color: var(--text-muted);
+        text-decoration: none;
+    }
+
+    .post-crumbs a:hover {
+        color: var(--sp-red);
+    }
+
+    .post-crumbs-sep {
+        opacity: 0.45;
     }
 
     .post-category-tag {
@@ -20,56 +46,87 @@ layout: default
         font-weight: 800;
         font-size: 0.8rem;
         text-transform: uppercase;
-        margin-bottom: 1.5rem;
+        margin-bottom: 1.25rem;
         font-family: 'Oswald', sans-serif;
     }
 
     .post-title-main {
         font-family: 'Oswald', sans-serif !important;
-        font-size: clamp(2.2rem, 5vw, 3.8rem) !important;
+        font-size: clamp(1.85rem, 4.6vw, 3.4rem) !important;
         font-weight: 700 !important;
-        line-height: 1.1;
-        margin-bottom: 1.5rem;
+        line-height: 1.12;
+        margin: 0 0 1.35rem;
         color: var(--text-primary);
-        letter-spacing: -1px !important;
+        letter-spacing: -0.03em !important;
+        text-align: left;
+        text-wrap: balance;
+    }
+
+    .post-meta {
+        display: flex;
+        gap: 0.75rem 1.5rem;
+        flex-wrap: wrap;
+        color: var(--text-muted);
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+    }
+
+    .post-meta-vetted {
+        color: var(--sp-red);
     }
 
     /* 2. THE WHITE PAPER GRID */
     .post-main-grid {
         display: grid;
-        grid-template-columns: 1fr 320px;
-        gap: 5rem;
-        margin-top: 4rem;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 4rem;
+        margin-top: 3rem;
         align-items: start;
+    }
+
+    .post-main-grid > * {
+        min-width: 0;
     }
 
     /* 3. BODY TYPOGRAPHY */
     .post-body-content {
         font-family: 'Inter', sans-serif;
+        font-size: 1.125rem;
+        line-height: 1.8;
+        color: var(--text-primary);
+        overflow-wrap: break-word;
+    }
+
+    .post-body-content > #article-content > p:first-of-type {
         font-size: 1.2rem;
-        line-height: 1.85;
+        line-height: 1.75;
         color: var(--text-primary);
     }
 
     .post-body-content h2 {
-        font-size: 2.2rem;
-        margin-top: 4rem;
+        font-size: clamp(1.45rem, 2.4vw, 2rem);
+        margin-top: 3.25rem;
         border-bottom: 4px solid var(--gold-color);
         padding-bottom: 0.5rem;
         color: var(--text-primary);
-        scroll-margin-top: 100px; /* Fixes sticky header overlap */
+        scroll-margin-top: 110px;
+        text-wrap: pretty;
+        line-height: 1.2;
     }
 
     .post-body-content h3 {
-        font-size: 1.6rem;
-        margin-top: 2.5rem;
+        font-size: 1.35rem;
+        margin-top: 2.25rem;
         color: var(--sp-red);
-        scroll-margin-top: 100px;
+        scroll-margin-top: 110px;
+        line-height: 1.25;
     }
 
     .post-body-content h3.section-heading {
-        font-size: 2.2rem;
-        margin-top: 4rem;
+        font-size: clamp(1.45rem, 2.4vw, 2rem);
+        margin-top: 3.25rem;
         border-bottom: 4px solid var(--gold-color);
         padding-bottom: 0.5rem;
         color: var(--text-primary);
@@ -77,20 +134,112 @@ layout: default
         font-weight: 700;
     }
 
+    .post-body-content p {
+        margin-bottom: 1.15rem;
+    }
+
+    .post-body-content a {
+        color: var(--sp-red);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.18em;
+        text-decoration-color: rgba(227, 6, 19, 0.35);
+    }
+
+    .post-body-content a:hover {
+        text-decoration-color: var(--sp-red);
+    }
+
     .post-body-content ul,
     .post-body-content ol {
-        margin: 1.25rem 0 1.75rem 0.25rem;
-        padding-left: 1.4rem;
+        margin: 1.15rem 0 1.6rem 0.1rem;
+        padding-left: 1.25rem;
     }
 
     .post-body-content li {
-        margin-bottom: 0.7rem;
+        margin-bottom: 0.55rem;
+        padding-left: 0.15rem;
+    }
+
+    .post-body-content li::marker {
+        color: var(--sp-red);
+    }
+
+    .post-body-content img,
+    .post-body-content video,
+    .post-body-content iframe {
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+    }
+
+    .post-body-content blockquote {
+        margin: 2rem 0;
+        padding: 1rem 1.25rem 1rem 1.4rem;
+        border-left: 5px solid var(--gold-color);
+        background: var(--bg-secondary);
+        border-radius: 0 10px 10px 0;
+        color: var(--text-primary);
+        font-size: 1.02rem;
+        line-height: 1.7;
+        box-shadow: var(--elev-1);
+        border-top: 1px solid var(--border-light);
+        border-right: 1px solid var(--border-light);
+        border-bottom: 1px solid var(--border-light);
+    }
+
+    .post-body-content blockquote p:last-child {
+        margin-bottom: 0;
+    }
+
+    .post-body-content details {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-light);
+        border-radius: 12px;
+        padding: 0;
+        margin: 0.75rem 0;
+        box-shadow: var(--elev-1);
+    }
+
+    .post-body-content details summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 1rem 1.15rem;
+        list-style: none;
+        font-size: 1.02rem;
+        line-height: 1.4;
+    }
+
+    .post-body-content details summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .post-body-content details summary::after {
+        content: '+';
+        float: right;
+        color: var(--sp-red);
+        font-weight: 700;
+        font-size: 1.2rem;
+        line-height: 1;
+    }
+
+    .post-body-content details[open] summary::after {
+        content: '–';
+    }
+
+    .post-body-content details p,
+    .post-body-content details > *:not(summary) {
+        padding: 0 1.15rem 1.1rem;
+        margin: 0;
+        color: var(--text-muted);
+        font-size: 1rem;
+        line-height: 1.7;
     }
 
     .post-body-content table {
         width: 100%;
         border-collapse: collapse;
-        margin: 2.5rem 0;
+        margin: 2rem 0;
         background: var(--bg-primary);
         font-size: 0.95rem;
         line-height: 1.55;
@@ -102,7 +251,7 @@ layout: default
 
     .post-body-content th,
     .post-body-content td {
-        padding: 1rem 1.15rem;
+        padding: 0.9rem 1rem;
         text-align: left;
         border-bottom: 1px solid var(--border-light);
         vertical-align: top;
@@ -111,7 +260,7 @@ layout: default
     .post-body-content th {
         background: var(--bg-secondary);
         font-family: 'Oswald', sans-serif;
-        font-size: 0.92rem;
+        font-size: 0.86rem;
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.4px;
@@ -128,36 +277,57 @@ layout: default
 
     .post-body-content .table-scroll {
         overflow-x: auto;
-        margin: 2.5rem 0;
+        max-width: 100%;
+        margin: 2rem 0;
         -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
         border-radius: 12px;
         box-shadow: var(--elev-1);
         border: 1px solid var(--border-light);
-        background: var(--bg-primary);
+        background:
+            linear-gradient(to right, var(--bg-primary) 70%, transparent),
+            linear-gradient(to left, var(--bg-primary) 70%, transparent),
+            linear-gradient(to right, rgba(0,0,0,0.08), transparent),
+            linear-gradient(to left, rgba(0,0,0,0.08), transparent);
+        background-position: left center, right center, left center, right center;
+        background-repeat: no-repeat;
+        background-size: 28px 100%, 28px 100%, 16px 100%, 16px 100%;
+        background-attachment: local, local, scroll, scroll;
     }
 
     .post-body-content .table-scroll table {
         margin: 0;
-        min-width: 920px;
         width: 100%;
-        table-layout: fixed;
+        min-width: 0;
+        table-layout: auto;
         border: none;
         box-shadow: none;
         border-radius: 0;
         overflow: visible;
-        font-size: 0.86rem;
+        font-size: 0.9rem;
+    }
+
+    .post-body-content .table-scroll--wide table {
+        min-width: 44rem;
+    }
+
+    .post-body-content .table-scroll--wide th,
+    .post-body-content .table-scroll--wide td {
+        min-width: 9.5rem;
     }
 
     .post-body-content .table-scroll th,
     .post-body-content .table-scroll td {
         min-width: 0;
-        word-wrap: break-word;
-        overflow-wrap: anywhere;
+        overflow-wrap: break-word;
+        word-break: normal;
+        hyphens: manual;
     }
 
-    .post-body-content .table-scroll th:first-child,
-    .post-body-content .table-scroll td:first-child {
+    .post-body-content .table-scroll--wide th:first-child,
+    .post-body-content .table-scroll--wide td:first-child {
         width: 18%;
+        min-width: 8.5rem;
         font-weight: 700;
         background: var(--bg-secondary);
         position: sticky;
@@ -170,16 +340,13 @@ layout: default
         white-space: normal;
         font-size: 0.8rem;
         line-height: 1.3;
-        position: sticky;
-        top: 0;
-        z-index: 2;
-    }
-
-    .post-body-content .table-scroll th:first-child {
-        z-index: 3;
     }
 
     .post-body-content .table-scroll tbody tr:hover td {
+        background: var(--bg-secondary);
+    }
+
+    .post-body-content .table-scroll tbody tr:hover td:first-child {
         background: var(--bg-secondary);
     }
 
@@ -187,27 +354,92 @@ layout: default
     .transparency-notice {
         background: var(--bg-primary);
         border-left: 6px solid var(--gold-color);
-        padding: 1.5rem 2rem;
+        padding: 1.25rem 1.5rem;
         border-radius: 8px;
-        margin: 3rem 0;
+        margin: 0 0 2.25rem;
         font-size: 0.95rem;
+        line-height: 1.6;
         display: flex;
-        gap: 20px;
-        align-items: center;
+        gap: 16px;
+        align-items: flex-start;
         color: var(--text-primary);
         border: 1px solid var(--border-light);
+        border-left-width: 6px;
+        border-left-color: var(--gold-color);
+    }
+
+    .transparency-notice-icon {
+        font-size: 1.8rem;
+        line-height: 1;
+        flex-shrink: 0;
+        margin-top: 0.1rem;
+    }
+
+    .mobile-toc {
+        display: none;
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-light);
+        border-radius: 12px;
+        margin: 0 0 2rem;
+        box-shadow: var(--elev-1);
+    }
+
+    .mobile-toc summary {
+        cursor: pointer;
+        font-family: 'Oswald', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        padding: 1rem 1.15rem;
+        list-style: none;
+        font-weight: 700;
+    }
+
+    .mobile-toc summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .mobile-toc summary::after {
+        content: '+';
+        float: right;
+        color: var(--sp-red);
+        font-size: 1.15rem;
+        line-height: 1;
+    }
+
+    .mobile-toc[open] summary::after {
+        content: '–';
+    }
+
+    .post-body-content .mobile-toc .toc-link {
+        margin: 0 1.15rem 0.85rem;
+        color: var(--text-muted);
+        text-decoration: none;
+        transform: none;
+    }
+
+    .post-body-content .mobile-toc .toc-link:hover,
+    .post-body-content .mobile-toc .toc-link.active {
+        color: var(--sp-red);
+        text-decoration: none;
+        transform: none;
+    }
+
+    .mobile-toc .toc-link:last-child {
+        margin-bottom: 1.15rem;
     }
 
     /* 5. STICKY SIDEBAR CTA */
     .post-sidebar {
         position: sticky;
-        top: 120px; /* Adjust based on your nav height */
+        top: 110px;
     }
 
     .sidebar-card {
         background: var(--text-primary);
         color: var(--bg-primary);
-        padding: 2.5rem 2rem;
+        padding: 2.25rem 1.75rem;
         border-radius: 20px;
         text-align: center;
         box-shadow: var(--elev-3);
@@ -215,23 +447,106 @@ layout: default
 
     .sidebar-card h4 {
         color: var(--gold-color) !important;
+        margin: 0 0 1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-family: 'Oswald', sans-serif;
     }
 
     .sidebar-card p {
         color: var(--bg-primary) !important;
+        font-size: 0.9rem;
+        opacity: 0.9;
+        margin: 0 0 1.5rem;
+        line-height: 1.55;
     }
 
-    /* 6. NEW: DYNAMIC TABLE OF CONTENTS */
+    .sidebar-card .btn {
+        width: 100%;
+        border-radius: 50px;
+    }
+
+    .related-box {
+        margin-top: 2rem;
+        padding: 1.75rem;
+        border: 1px solid var(--border-light);
+        border-radius: 16px;
+        background: var(--bg-secondary);
+    }
+
+    .related-box h4 {
+        margin: 0;
+        font-family: 'Oswald', sans-serif;
+        text-transform: uppercase;
+        color: var(--text-primary);
+        font-size: 0.95rem;
+        letter-spacing: 0.06em;
+    }
+
+    .related-box ul {
+        list-style: none;
+        padding: 0;
+        margin: 1.15rem 0 0;
+    }
+
+    .related-box li {
+        margin-bottom: 1rem;
+    }
+
+    .related-box a {
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--text-primary);
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+        line-height: 1.4;
+        display: inline;
+    }
+
+    .related-box a:hover {
+        color: var(--sp-red);
+        border-bottom-color: var(--sp-red);
+    }
+
+    .post-end-cta {
+        margin-top: 4.5rem;
+        padding: 3.25rem 2.5rem;
+        background: var(--bg-secondary);
+        border-radius: 24px;
+        text-align: center;
+        border: 1px solid var(--border-light);
+    }
+
+    .post-body-content .post-end-cta h2 {
+        border: none;
+        margin-top: 0;
+        padding-bottom: 0;
+        color: var(--text-primary);
+        scroll-margin-top: 0;
+    }
+
+    .post-end-cta p {
+        margin: 0 auto 1.75rem;
+        color: var(--text-muted);
+        max-width: 36rem;
+    }
+
+    .post-end-cta .btn {
+        padding: 1.05rem 2.4rem;
+        font-size: 1.05rem;
+    }
+
+    /* 6. DYNAMIC TABLE OF CONTENTS */
     .toc-container {
         margin-top: 2rem;
-        padding: 1.5rem;
+        padding: 0.25rem 0 0.25rem 1.25rem;
         border-left: 2px solid var(--border-light);
     }
-    
+
     .toc-title {
         font-family: 'Oswald', sans-serif;
         text-transform: uppercase;
-        font-size: 0.9rem;
+        font-size: 0.85rem;
         color: var(--text-muted);
         letter-spacing: 1px;
         margin-bottom: 1rem;
@@ -242,81 +557,201 @@ layout: default
         display: block;
         color: var(--text-muted);
         text-decoration: none;
-        font-size: 0.95rem;
-        margin-bottom: 0.8rem;
-        transition: all 0.2s ease;
+        font-size: 0.92rem;
+        margin-bottom: 0.75rem;
+        transition: color 0.2s ease, transform 0.2s ease;
         line-height: 1.4;
     }
 
-    .toc-link:hover, .toc-link.active {
+    .toc-link:hover,
+    .toc-link.active {
         color: var(--sp-red);
         font-weight: 700;
-        transform: translateX(5px);
+        transform: translateX(4px);
     }
 
     /* MOBILE ADJUSTMENTS */
     @media (max-width: 900px) {
-        .post-main-grid { grid-template-columns: 1fr; gap: 3rem; }
-        .post-sidebar { position: static; margin-top: 4rem; }
-        .toc-container { display: none; } /* Hide TOC on mobile to save space */
+        .post-header-premium {
+            padding: 1.75rem 0 1.5rem;
+        }
+
+        .post-title-main {
+            max-width: none;
+            font-size: clamp(1.7rem, 8.4vw, 2.15rem) !important;
+            margin-bottom: 1rem;
+        }
+
+        .post-main-grid {
+            grid-template-columns: 1fr;
+            gap: 2.25rem;
+            margin-top: 1.5rem;
+        }
+
+        .post-sidebar {
+            position: static;
+            margin-top: 0;
+        }
+
+        .toc-container {
+            display: none;
+        }
+
+        .mobile-toc {
+            display: block;
+        }
+
+        .post-body-content {
+            font-size: 1.05rem;
+            line-height: 1.75;
+        }
+
+        .post-body-content > #article-content > p:first-of-type {
+            font-size: 1.08rem;
+        }
+
+        .post-body-content h2,
+        .post-body-content h3.section-heading {
+            font-size: 1.4rem;
+            margin-top: 2.15rem;
+            border-bottom-width: 3px;
+        }
+
+        .post-body-content h3 {
+            font-size: 1.15rem;
+            margin-top: 1.75rem;
+        }
+
+        .post-body-content th,
+        .post-body-content td {
+            padding: 0.75rem 0.8rem;
+        }
+
+        .transparency-notice {
+            padding: 1rem 1rem 1rem 1.05rem;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .transparency-notice-icon {
+            font-size: 1.45rem;
+        }
+
+        .post-end-cta {
+            margin-top: 3rem;
+            padding: 2.15rem 1.15rem 2rem;
+            border-radius: 18px;
+        }
+
+        .post-body-content .post-end-cta h2 {
+            font-size: 1.45rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .post-end-cta .btn {
+            width: 100%;
+            padding: 1rem 1.25rem;
+        }
+
+        .sidebar-card {
+            display: none;
+        }
+
+        .related-box {
+            margin-top: 0;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .post-meta {
+            gap: 0.45rem 1rem;
+            font-size: 0.72rem;
+        }
+
+        .post-body-content .table-scroll--wide th:first-child,
+        .post-body-content .table-scroll--wide td:first-child {
+            min-width: 8.75rem;
+            width: auto;
+        }
     }
 </style>
 
 <article itemscope itemtype="http://schema.org/BlogPosting">
-    
+
     <header class="post-header-premium">
         <div class="container">
+            {% if page.breadcrumbs %}
+            <nav class="post-crumbs" aria-label="Breadcrumb">
+                {% for crumb in page.breadcrumbs %}
+                    {% unless forloop.last %}
+                        {% unless forloop.first %}<span class="post-crumbs-sep" aria-hidden="true">/</span>{% endunless %}
+                        <a href="{{ crumb.url | relative_url }}">{{ crumb.name }}</a>
+                    {% endunless %}
+                {% endfor %}
+            </nav>
+            {% endif %}
             <span class="post-category-tag">Official Guide</span>
             <h1 class="post-title-main" itemprop="headline">{{ page.title }}</h1>
-            
-            <div style="display: flex; gap: 25px; flex-wrap: wrap; color: var(--text-muted); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+
+            <div class="post-meta">
                 <span>🗓️ {{ page.date | date: "%B %Y" }}</span>
-                <span style="color: var(--sp-red);">⚖️ Vetted by JURO Legal Network</span>
+                {% if page.last_updated %}
+                <span>Updated {{ page.last_updated | date: "%B %Y" }}</span>
+                {% endif %}
+                {% if page.reading_time %}
+                <span>{{ page.reading_time }} read</span>
+                {% endif %}
+                <span class="post-meta-vetted">⚖️ Vetted by JURO Legal Network</span>
             </div>
         </div>
     </header>
 
     <div class="container">
         <div class="post-main-grid">
-            
+
             <div class="post-body-content" itemprop="articleBody">
-                
+
                 <div class="transparency-notice">
-                    <span style="font-size: 2.5rem;">⚖️</span>
+                    <span class="transparency-notice-icon" aria-hidden="true">⚖️</span>
                     <div>
                         <strong>Legal Transparency:</strong> This guide is authored by JURO Spain's relocation experts. We work alongside a vetted network of licensed Spanish attorneys for formal filings. This content is for informational purposes and does not constitute legal advice.
                     </div>
                 </div>
 
+                <details class="mobile-toc" id="mobile-toc">
+                    <summary>On this page</summary>
+                    <div id="toc-mobile"></div>
+                </details>
+
                 <div id="article-content">
                     {{ content }}
                 </div>
 
-                <div style="margin-top: 6rem; padding: 4rem; background: var(--bg-secondary); border-radius: 24px; text-align: center; border: 1px solid var(--border-light);">
-                    <h2 style="border: none; margin-top: 0; color: var(--text-primary);">Ready to start your application?</h2>
-                    <p style="margin-bottom: 2.5rem; color: var(--text-muted);">Don't let bureaucracy slow you down. Book a free 15-minute call to discuss your residency or property purchase with our team.</p>
-                    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ31hS3coGTV1kHmjpOWC_aAD_C96OHnWM84Ts_Nzi1iEL-iO2hzdz2uru7KI_HkfBvOenuQV_L7?gv=true" class="btn" style="padding: 1.2rem 3rem; font-size: 1.1rem;">Book a Free 15-Min Call</a>
+                <div class="post-end-cta">
+                    <h2>Ready to start your application?</h2>
+                    <p>Don't let bureaucracy slow you down. Book a free 15-minute call to discuss your residency or property purchase with our team.</p>
+                    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ31hS3coGTV1kHmjpOWC_aAD_C96OHnWM84Ts_Nzi1iEL-iO2hzdz2uru7KI_HkfBvOenuQV_L7?gv=true" class="btn">Book a Free 15-Min Call</a>
                 </div>
             </div>
 
             <aside class="post-sidebar">
                 <div class="sidebar-card">
-                    <h4 style="text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;">Free Case Review</h4>
-                    <p style="font-size: 0.9rem; opacity: 0.9; margin-bottom: 2rem;">Speak with a relocation specialist about your specific situation in Spain.</p>
-                    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ31hS3coGTV1kHmjpOWC_aAD_C96OHnWM84Ts_Nzi1iEL-iO2hzdz2uru7KI_HkfBvOenuQV_L7?gv=true" class="btn btn-white" style="width: 100%; border-radius: 50px;">Book Free Call</a>
+                    <h4>Free Case Review</h4>
+                    <p>Speak with a relocation specialist about your specific situation in Spain.</p>
+                    <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ31hS3coGTV1kHmjpOWC_aAD_C96OHnWM84Ts_Nzi1iEL-iO2hzdz2uru7KI_HkfBvOenuQV_L7?gv=true" class="btn btn-white">Book Free Call</a>
                 </div>
 
                 <div id="toc-wrapper" class="toc-container">
                     <span class="toc-title">On This Page</span>
-                    </div>
+                </div>
 
-                <div style="margin-top: 3rem; padding: 2rem; border: 1px solid var(--border-light); border-radius: 16px; background: var(--bg-secondary);">
-                    <h4 style="margin-top: 0; font-family: 'Oswald', sans-serif; text-transform: uppercase; color: var(--text-primary);">Related Resources</h4>
-                    <ul style="list-style: none; padding: 0; margin-top: 1.5rem;">
+                <div class="related-box">
+                    <h4>Related Resources</h4>
+                    <ul>
                         {% for post in site.posts limit:4 %}
                         {% unless post.url == page.url %}
-                        <li style="margin-bottom: 1.2rem;">
-                            <a href="{{ post.url | relative_url }}" style="font-weight: 600; font-size: 0.95rem; color: var(--text-primary); text-decoration: none; border-bottom: 1px solid transparent; transition: border 0.2s;">
+                        <li>
+                            <a href="{{ post.url | relative_url }}">
                                 {{ post.title }}
                             </a>
                         </li>
@@ -349,51 +784,74 @@ layout: default
 document.addEventListener('DOMContentLoaded', function() {
     const content = document.getElementById('article-content');
     const tocWrapper = document.getElementById('toc-wrapper');
-    const headers = content.querySelectorAll('h2, h3.section-heading'); // Main sections only
+    const tocMobile = document.getElementById('toc-mobile');
+    const mobileToc = document.getElementById('mobile-toc');
+
+    content.querySelectorAll('table').forEach(function(table) {
+        if (table.closest('.table-scroll')) return;
+        const wrap = document.createElement('div');
+        wrap.className = 'table-scroll';
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+    });
+
+    content.querySelectorAll('.table-scroll').forEach(function(wrap) {
+        const table = wrap.querySelector('table');
+        if (!table) return;
+        const firstRow = table.querySelector('tr');
+        const cols = firstRow ? firstRow.children.length : 0;
+        if (cols >= 4) wrap.classList.add('table-scroll--wide');
+    });
+
+    content.querySelectorAll('h2').forEach(function(heading) {
+        if (!/^\s*table of contents\s*$/i.test(heading.textContent)) return;
+        heading.hidden = true;
+        let next = heading.nextElementSibling;
+        while (next && (next.tagName === 'UL' || next.tagName === 'OL')) {
+            next.hidden = true;
+            next = next.nextElementSibling;
+        }
+    });
+
+    const headers = Array.from(content.querySelectorAll('h2, h3.section-heading')).filter(function(header) {
+        return !/^\s*table of contents\s*$/i.test(header.textContent) && !header.hidden;
+    });
 
     if (headers.length < 2) {
-        tocWrapper.style.display = 'none'; // Hide if article is too short
+        tocWrapper.style.display = 'none';
+        if (mobileToc) mobileToc.style.display = 'none';
         return;
     }
 
-    headers.forEach((header, index) => {
-        // Create ID if missing
-        if (!header.id) {
-            header.id = 'section-' + index;
-        }
-
-        // Create Link
+    function makeLink(header) {
         const link = document.createElement('a');
         link.href = '#' + header.id;
         link.textContent = header.textContent;
         link.className = 'toc-link';
-        
-        // Smooth Scroll Click
-        link.addEventListener('click', (e) => {
+        link.addEventListener('click', function(e) {
             e.preventDefault();
-            document.getElementById(header.id).scrollIntoView({
-                behavior: 'smooth'
-            });
+            header.scrollIntoView({ behavior: 'smooth' });
+            if (mobileToc && mobileToc.open) mobileToc.open = false;
         });
+        return link;
+    }
 
-        tocWrapper.appendChild(link);
+    headers.forEach(function(header, index) {
+        if (!header.id) header.id = 'section-' + index;
+        tocWrapper.appendChild(makeLink(header));
+        if (tocMobile) tocMobile.appendChild(makeLink(header));
     });
 
-    // Optional: Highlight on Scroll
-    window.addEventListener('scroll', () => {
+    window.addEventListener('scroll', function() {
         let current = '';
-        headers.forEach(header => {
-            const top = header.getBoundingClientRect().top;
-            if (top < 200) {
+        headers.forEach(function(header) {
+            if (header.getBoundingClientRect().top < 200) {
                 current = header.getAttribute('id');
             }
         });
 
-        document.querySelectorAll('.toc-link').forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href').includes(current)) {
-                link.classList.add('active');
-            }
+        document.querySelectorAll('.toc-link').forEach(function(link) {
+            link.classList.toggle('active', current && link.getAttribute('href') === '#' + current);
         });
     });
 });
