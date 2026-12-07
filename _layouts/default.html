@@ -262,6 +262,17 @@ layout: null
                 '--border-light': '#2a2a2a',
                 '--header-footer-bg': '#111111',
                 '--header-footer-text': '#ffffff'
+            },
+            {
+                name: 'christmas',
+                icon: '🎄',
+                '--bg-primary': '#F7F1E6',
+                '--bg-secondary': '#FFFFFF',
+                '--text-primary': '#1A1A1A',
+                '--text-muted': '#5C564E',
+                '--border-light': '#E4D8C4',
+                '--header-footer-bg': '#E30613',
+                '--header-footer-text': '#FFFFFF'
             }
         ];
 
@@ -273,26 +284,22 @@ layout: null
                 if (key.startsWith('--')) root.style.setProperty(key, theme[key]);
             });
             root.setAttribute('data-theme', themeName);
+            root.setAttribute('data-xmas', themeName === 'christmas' ? 'on' : 'off');
             localStorage.setItem('juro-theme', themeName);
             const iconEl = document.querySelector('.theme-icon');
             if (iconEl) iconEl.textContent = theme.icon;
-        }
-
-        function applyXmas(on) {
-            const root = document.documentElement;
-            root.setAttribute('data-xmas', on ? 'on' : 'off');
-            localStorage.setItem('juro-xmas', on ? 'on' : 'off');
-            const btn = document.getElementById('xmasToggle');
-            if (btn) {
-                btn.classList.toggle('is-on', on);
-                btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+            const xmasBtn = document.getElementById('xmasToggle');
+            if (xmasBtn) {
+                const on = themeName === 'christmas';
+                xmasBtn.classList.toggle('is-on', on);
+                xmasBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
             }
         }
 
         (function() {
             const stored = localStorage.getItem('juro-theme') || 'original-light';
-            applyTheme(stored);
-            applyXmas(localStorage.getItem('juro-xmas') === 'on');
+            const legacyXmas = localStorage.getItem('juro-xmas') === 'on' && stored !== 'christmas';
+            applyTheme(legacyXmas ? 'christmas' : stored);
         })();
     </script>
 </head>
@@ -386,8 +393,7 @@ layout: null
             <div class="footer-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
 
                 <div class="footer-section">
-                    <img class="footer-logo footer-logo-dark" src="/assets/logos/wordmark-dark.png" alt="JUROSpain">
-                    <img class="footer-logo footer-logo-red" src="/assets/logos/wordmark-red.png" alt="">
+                    <img class="footer-logo footer-logo-red" src="/assets/logos/wordmark-red.png" alt="JUROSpain">
                     <h3 class="footer-brand" style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
                     <p style="color: var(--header-footer-text); opacity: 0.8; line-height: 1.6; font-size: 0.95rem;">
                         The strategic partner for people relocating to Spain. We bridge the gap between your plans and Spanish bureaucracy.
@@ -451,12 +457,18 @@ layout: null
 
         document.getElementById('themeToggle').addEventListener('click', () => {
             const current = localStorage.getItem('juro-theme') || 'original-light';
-            const next = current === 'original-light' ? 'midnight-navy' : 'original-light';
+            const next = current === 'midnight-navy' ? 'original-light' : 'midnight-navy';
             applyTheme(next);
         });
 
         document.getElementById('xmasToggle').addEventListener('click', () => {
-            applyXmas(document.documentElement.getAttribute('data-xmas') !== 'on');
+            const current = localStorage.getItem('juro-theme') || 'original-light';
+            if (current === 'christmas') {
+                applyTheme(localStorage.getItem('juro-theme-before-xmas') || 'original-light');
+            } else {
+                localStorage.setItem('juro-theme-before-xmas', current);
+                applyTheme('christmas');
+            }
         });
 
         (function() {

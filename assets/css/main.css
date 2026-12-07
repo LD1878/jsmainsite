@@ -370,7 +370,17 @@ hr {
 /* ----------------------------------------------------------
    CHRISTMAS HEADER (opt-in, any page, any theme)
    ---------------------------------------------------------- */
-/* Christmas recolours the shared header and footer only. Page sections stay on the active theme. */
+/* Christmas is its own theme: green bar and footer, cream pages, red header. */
+html[data-theme="christmas"] body.page-home .promo-banner,
+html[data-theme="christmas"] body.page-home .promo-banner:hover,
+html[data-theme="christmas"] .promo-banner,
+html[data-theme="christmas"] .promo-banner:hover {
+  background: #1F7A3A !important;
+  color: #FFCC00 !important;
+  border-bottom: none;
+}
+
+html[data-theme="christmas"] .promo-banner .banner-item span { color: #FFCC00 !important; }
 
 html[data-xmas="on"] .site-header {
   background: #E30613 !important;
@@ -400,7 +410,7 @@ html[data-xmas="on"] .header-actions .btn:hover {
 }
 
 html[data-xmas="on"] .site-footer {
-  background: #E30613 !important;
+  background: #1F7A3A !important;
   color: #FFFFFF;
   border-top: none !important;
 }
@@ -516,13 +526,13 @@ body.page-home {
 
 body.page-home .promo-banner,
 body.page-home .promo-banner:hover {
-  background: var(--bg-primary);
-  color: var(--text-primary) !important;
-  border-bottom: 1px solid var(--border-light);
+  background: var(--header-footer-bg);
+  color: var(--header-footer-text) !important;
+  border-bottom: none;
 }
 
 body.page-home .promo-banner .banner-item span {
-  color: var(--text-primary) !important;
+  color: var(--header-footer-text) !important;
 }
 
 body.page-home .site-header {
@@ -669,8 +679,49 @@ body.page-home .hero-note {
 }
 
 body.page-home .section-dark {
-  background: var(--black);
+  background: #111111;
   color: var(--white);
+}
+
+html[data-theme="christmas"] body.page-home .section-dark {
+  background: #1F7A3A;
+}
+
+html[data-theme="christmas"] body.page-home .section-yellow {
+  background: #1F7A3A;
+  color: var(--white);
+}
+
+html[data-theme="christmas"] body.page-home .section-yellow .section-intro,
+html[data-theme="christmas"] body.page-home .section-yellow h2 {
+  color: var(--white);
+}
+
+html[data-theme="christmas"] body.page-home .section-yellow .fee-card {
+  background: var(--white);
+  color: #111111;
+}
+
+html[data-theme="christmas"] body.page-home .section-yellow .fee-name,
+html[data-theme="christmas"] body.page-home .section-yellow .fee-price,
+html[data-theme="christmas"] body.page-home .section-yellow .fee-price span {
+  color: #5C564E;
+}
+
+html[data-theme="christmas"] body.page-home .section-yellow .fee-price { color: #111111; }
+
+html[data-theme="christmas"] body.page-home .section-yellow .btn-dark {
+  background: #FFCC00;
+  color: #111111 !important;
+  border-color: #FFCC00;
+}
+
+html[data-theme="christmas"] body.page-home .pull-quote {
+  border-left-color: #FFCC00;
+}
+
+html[data-theme="christmas"] body.page-home .section-red {
+  background: #E30613;
 }
 
 body.page-home .section-dark h2,
@@ -936,8 +987,8 @@ body.page-home .section-red .fine-print {
 }
 
 body.page-home .site-footer {
-  background: var(--header-footer-bg);
-  color: var(--header-footer-text);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
   border-top: 1px solid var(--border-light);
   margin-top: 0;
   padding: 104px 0 48px;
@@ -965,34 +1016,20 @@ body.page-home .footer-section h3.footer-brand {
 
 body.page-home .footer-section h3,
 body.page-home .footer-section h3.footer-heading {
-  color: var(--header-footer-text);
+  color: var(--text-primary);
   border-bottom: none;
 }
 
 body.page-home .footer-section p,
 body.page-home .footer-section a,
 body.page-home .site-footer .small {
-  color: var(--header-footer-text);
-  opacity: 0.8;
+  color: var(--text-muted);
+  opacity: 1;
 }
 
 body.page-home .footer-section a:hover { color: var(--sp-red); opacity: 1; }
 
-html[data-theme="midnight-navy"] body.page-home .site-footer .footer-logo-dark {
-  display: block;
-  height: 42px;
-  width: auto;
-  max-width: 180px;
-  margin-bottom: 16px;
-}
 
-html[data-theme="midnight-navy"] body.page-home .footer-brand {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-}
 
 body.page-home .site-footer .footer-rule {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
