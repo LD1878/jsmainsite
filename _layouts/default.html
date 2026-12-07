@@ -266,7 +266,7 @@ layout: null
             const iconEl = document.querySelector('.theme-icon');
             if (iconEl) iconEl.textContent = theme.icon;
 
-            const logoImg = document.querySelector('.site-title img');
+            const logoImg = document.querySelector('.site-title img.logo-light');
             if (logoImg) {
                 logoImg.src = themeName === 'midnight-navy' ? '/assets/logos/logoondark.png' : '/assets/logos/logoprimary.png';
             }
@@ -278,11 +278,11 @@ layout: null
         })();
     </script>
 </head>
-<body>
+<body class="{{ page.body_class }}">
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLL374D6"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
-    <a href="/tools/nie-generator/" class="promo-banner">
+    <a href="/tools/nie-generator/" class="promo-banner" style="color:#C5A059">
         <div class="banner-track">
             <div class="banner-item">
                 <span>⚡ FREE TOOL: INSTANT NIE FORM GENERATOR</span>
@@ -304,7 +304,8 @@ layout: null
     <header class="site-header">
         <div class="header-container">
             <a class="site-title" href="/" style="text-decoration: none; display: flex; align-items: center; height: 60px;">
-                <img src="/assets/logos/logoprimary.png" alt="JUROSpain" style="height: 100%; width: auto; max-width: 200px;">
+                <img class="logo-light" src="/assets/logos/logoprimary.png" alt="JUROSpain" style="height: 100%; width: auto; max-width: 200px;">
+                <img class="logo-dark" src="/assets/logos/logoondark.png" alt="" style="height: 100%; width: auto; max-width: 200px;">
             </a>
             
             <nav class="site-nav" id="siteNav">
@@ -335,19 +336,20 @@ layout: null
 
     <main>{{ content }}</main>
 
-    <footer class="site-footer" style="padding: 5rem 0; background: var(--header-footer-bg); border-top: 1px solid var(--border-light); margin-top: 4rem;">
+    <footer class="site-footer">
         <div class="container">
             <div class="footer-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
+                    <img class="footer-logo logo-on-dark" src="/assets/logos/logoondark.png" alt="JUROSpain">
+                    <h3 class="footer-brand" style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
                     <p style="color: var(--header-footer-text); opacity: 0.8; line-height: 1.6; font-size: 0.95rem;">
                         The strategic partner for people relocating to Spain. We bridge the gap between your plans and Spanish bureaucracy.
                     </p>
                 </div>
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Services</h3>
+                    <h3 class="footer-heading" style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Services</h3>
                     <ul style="list-style: none; padding: 0; line-height: 2;">
                         <li><a href="https://jurospain.com/services/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Residency Visas</a></li>
                         <li><a href="https://jurospain.com/services/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Real Estate Law</a></li>
@@ -357,7 +359,7 @@ layout: null
                 </div>
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Company</h3>
+                    <h3 class="footer-heading" style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Company</h3>
                     <ul style="list-style: none; padding: 0; line-height: 2;">
                         <li><a href="/about/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">About Us</a></li>
                         <li><a href="/about/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Our Process</a></li>
@@ -367,7 +369,7 @@ layout: null
                 </div>
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Comparisons</h3>
+                    <h3 class="footer-heading" style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Comparisons</h3>
                     <ul style="list-style: none; padding: 0; line-height: 2;">
                         <li><a href="/best-relocation-services-spain/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Best Relocation Services Spain</a></li>
                         <li><a href="/roots-global-alternative/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Roots Global Alternative</a></li>
@@ -376,7 +378,7 @@ layout: null
                 </div>
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Legal</h3>
+                    <h3 class="footer-heading" style="color: var(--sp-red); font-family: 'Oswald'; font-size: 1.1rem; text-transform: uppercase;">Legal</h3>
                     <ul style="list-style: none; padding: 0; line-height: 2;">
                         <li><a href="/privacy/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Privacy Policy</a></li>
                         <li><a href="/terms/" style="text-decoration: none; color: var(--header-footer-text); opacity: 0.8;">Terms of Service</a></li>
@@ -386,7 +388,7 @@ layout: null
 
             </div>
             
-            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+            <div class="footer-rule" style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
                 <div class="small" style="opacity: 0.6; color: var(--header-footer-text);">© 2026 JUROSpain. All Rights Reserved.</div>
                 <div class="small" style="opacity: 0.6; color: var(--header-footer-text);">Designed for Authority.</div>
             </div>
