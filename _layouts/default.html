@@ -297,9 +297,9 @@ layout: null
         }
 
         (function() {
-            const stored = localStorage.getItem('juro-theme') || 'original-light';
-            const legacyXmas = localStorage.getItem('juro-xmas') === 'on' && stored !== 'christmas';
-            applyTheme(legacyXmas ? 'christmas' : stored);
+            const stored = localStorage.getItem('juro-theme');
+            const known = stored === 'midnight-navy' || stored === 'christmas' || stored === 'original-light';
+            applyTheme(known ? stored : 'original-light');
         })();
     </script>
 </head>
@@ -327,6 +327,18 @@ layout: null
     </a>
 
     <div class="xmas-snow" aria-hidden="true"></div>
+    <svg class="xmas-holly xmas-holly-left" viewBox="0 0 80 80" aria-hidden="true">
+        <path d="M8 18c14 2 22 12 24 24C18 40 8 30 8 18z" fill="#1F7A3A"/>
+        <path d="M40 8c2 16-6 26-18 30C24 20 30 10 40 8z" fill="#166534"/>
+        <circle cx="22" cy="28" r="4" fill="#E30613"/>
+        <circle cx="30" cy="20" r="3.2" fill="#E30613"/>
+    </svg>
+    <svg class="xmas-holly xmas-holly-right" viewBox="0 0 80 80" aria-hidden="true">
+        <path d="M8 18c14 2 22 12 24 24C18 40 8 30 8 18z" fill="#1F7A3A"/>
+        <path d="M40 8c2 16-6 26-18 30C24 20 30 10 40 8z" fill="#166534"/>
+        <circle cx="22" cy="28" r="4" fill="#E30613"/>
+        <circle cx="30" cy="20" r="3.2" fill="#E30613"/>
+    </svg>
     <header class="site-header">
         <div class="header-container">
             <a class="site-title" href="/" style="text-decoration: none; display: flex; align-items: center; height: 60px;">
@@ -370,6 +382,7 @@ layout: null
             </div>
         </div>
         <div class="xmas-lights" aria-hidden="true"></div>
+        <div class="xmas-garland" aria-hidden="true"></div>
     </header>
 
     <button id="xmasToggle" type="button" aria-label="Christmas mode" aria-pressed="false">
@@ -474,7 +487,7 @@ layout: null
         (function() {
             var snow = document.querySelector('.xmas-snow');
             if (!snow) return;
-            for (var i = 0; i < 28; i++) {
+            for (var i = 0; i < 70; i++) {
                 var flake = document.createElement('span');
                 flake.style.left = (Math.random() * 100) + '%';
                 flake.style.animationDuration = (7 + Math.random() * 9) + 's';

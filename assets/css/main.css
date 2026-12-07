@@ -382,16 +382,22 @@ html[data-theme="christmas"] .promo-banner:hover {
 
 html[data-theme="christmas"] .promo-banner .banner-item span { color: #FFCC00 !important; }
 
+html[data-theme="christmas"] body.page-home .site-header,
 html[data-xmas="on"] .site-header {
   background: #E30613 !important;
   border-bottom: none !important;
   box-shadow: none;
 }
 
+html[data-theme="christmas"] .site-title .logo-slot,
 html[data-xmas="on"] .site-title .logo-slot { display: none !important; }
+html[data-theme="christmas"] .site-title .logo-red,
 html[data-xmas="on"] .site-title .logo-red { display: block !important; }
+html[data-theme="christmas"] .site-title .logo-tree,
 html[data-xmas="on"] .site-title .logo-tree { display: block !important; margin-left: 10px; }
 
+html[data-theme="christmas"] body.page-home .site-nav a,
+html[data-theme="christmas"] body.page-home .dropdown-trigger,
 html[data-xmas="on"] .site-nav a,
 html[data-xmas="on"] .dropdown-trigger,
 html[data-xmas="on"] .menu-toggle span {
@@ -493,13 +499,72 @@ html[data-xmas="on"] .xmas-snow { display: block; }
 
 .xmas-snow span {
   position: absolute;
-  top: -12px;
-  width: 6px;
-  height: 6px;
+  top: -16px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: #FFFFFF;
-  opacity: 0.85;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+  opacity: 0.9;
   animation: xmas-fall linear infinite;
+}
+
+.xmas-garland {
+  display: none;
+  height: 18px;
+  background:
+    radial-gradient(circle at 10px 6px, #FFCC00 5px, transparent 6px),
+    radial-gradient(circle at 34px 8px, #FFFFFF 5px, transparent 6px),
+    radial-gradient(circle at 58px 6px, #E30613 5px, transparent 6px),
+    linear-gradient(#1F7A3A, #1F7A3A) 0 13px / 100% 3px no-repeat;
+  background-size: 72px 18px, 72px 18px, 72px 18px, 100% 3px;
+}
+
+html[data-theme="christmas"] .xmas-garland { display: block; }
+
+.xmas-holly,
+.xmas-greeting { display: none; }
+
+html[data-theme="christmas"] .xmas-holly,
+html[data-theme="christmas"] .xmas-greeting { display: block; }
+
+.xmas-holly {
+  position: fixed;
+  z-index: 40;
+  width: 72px;
+  height: 72px;
+  pointer-events: none;
+}
+
+.xmas-holly-left { top: 0; left: 0; }
+.xmas-holly-right { top: 0; right: 0; transform: scaleX(-1); }
+
+.xmas-greeting {
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  transform: translateX(-50%);
+  z-index: 40;
+  pointer-events: none;
+  background: #1F7A3A;
+  color: #FFCC00;
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid #FFCC00;
+}
+
+html[data-theme="christmas"] .xmas-lights span,
+html[data-theme="christmas"] .xmas-garland {
+  animation: xmas-twinkle 1.6s ease-in-out infinite;
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.45); }
 }
 
 @keyframes xmas-fall {
