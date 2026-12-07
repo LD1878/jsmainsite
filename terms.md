@@ -1,12 +1,12 @@
 ---
-layout: page
+layout: default
 title: Terms of Use
-description: Read the Terms of Service governing use of the JURO Spain website and advisory services. Understand your rights and obligations before engaging with our legal team.
+description: Read the Terms of Service governing use of the JUROSpain website and advisory services. Understand your rights and obligations before engaging with our legal team.
 permalink: /terms/
 ---
 ## 1. Who we are
 
-Juro Spain provides relocation-focused legal coordination in partnership with licensed Spanish lawyers. Using this site means you agree to these terms.
+JUROSpain provides relocation-focused legal coordination in partnership with licensed Spanish lawyers. Using this site means you agree to these terms.
 
 ## 2. Using the site
 
@@ -20,7 +20,7 @@ Service engagements are governed by written engagement letters that outline scop
 
 ## 4. Intellectual property
 
-All content, including the Juro Spain logo, is owned by us. You may not reproduce materials without permission.
+All content, including the JUROSpain logo, is owned by us. You may not reproduce materials without permission.
 
 ## 5. Liability
 

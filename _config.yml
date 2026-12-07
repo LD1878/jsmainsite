@@ -1,4 +1,4 @@
-title: JURO Spain
+title: JUROSpain
 description: English-speaking legal services for expats in Spain—visas, residency, property purchases, and relocation support.
 theme: minima
 url: "https://jurospain.com"
@@ -35,7 +35,7 @@ defaults:
       type: posts
     values:
       layout: post
-      author: Juro Spain Team
+      author: JUROSpain Team
       categories: guides
       
   # 2. The Blog Index Page
@@ -51,7 +51,7 @@ defaults:
       type: cases
     values:
       layout: case-study
-      author: Juro Spain Team
+      author: JUROSpain Team
 
 sass:
   style: compressed

@@ -14,8 +14,29 @@ layout: null
     })(window,document,'script','dataLayer','GTM-WLL374D6');</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} | JURO Spain</title>
+    {% assign meta_title = page.title | default: site.title %}
+    {% assign brand = site.title %}
+    {% if meta_title == brand %}
+      {% assign document_title = brand %}
+    {% elsif meta_title contains brand or meta_title contains 'JURO Spain' or meta_title contains 'JuroSpain' %}
+      {% assign document_title = meta_title | replace: 'JURO Spain', brand | replace: 'JuroSpain', brand %}
+    {% else %}
+      {% assign document_title = meta_title | append: ' | ' | append: brand %}
+    {% endif %}
+    <title>{{ document_title }}</title>
     {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+    <meta property="og:site_name" content="{{ brand }}">
+    <meta property="og:title" content="{{ document_title | escape }}">
+    {% if page.description %}<meta property="og:description" content="{{ page.description | escape }}">{% endif %}
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/logos/logoprimary.png' | absolute_url }}">
+    <meta property="og:locale" content="{% if page.lang == 'es' %}es_ES{% else %}en_GB{% endif %}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ document_title | escape }}">
+    {% if page.description %}<meta name="twitter:description" content="{{ page.description | escape }}">{% endif %}
+    <meta name="twitter:image" content="{{ '/assets/logos/logoprimary.png' | absolute_url }}">
 
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇪🇸</text></svg>">
     <link rel="preload" as="image" href="/assets/logos/logoprimary.png">
@@ -278,7 +299,7 @@ layout: null
     <header class="site-header">
         <div class="header-container">
             <a class="site-title" href="/" style="text-decoration: none; display: flex; align-items: center; height: 60px;">
-                <img src="/assets/logos/logoprimary.png" alt="JURO Spain" style="height: 100%; width: auto; max-width: 200px;">
+                <img src="/assets/logos/logoprimary.png" alt="JUROSpain" style="height: 100%; width: auto; max-width: 200px;">
             </a>
             
             <nav class="site-nav" id="siteNav">
@@ -314,7 +335,7 @@ layout: null
             <div class="footer-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
 
                 <div class="footer-section">
-                    <h3 style="color: var(--sp-red); margin-top: 0;">JURO Spain</h3>
+                    <h3 style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
                     <p style="color: var(--header-footer-text); opacity: 0.8; line-height: 1.6; font-size: 0.95rem;">
                         The strategic partner for people relocating to Spain. We bridge the gap between your plans and Spanish bureaucracy.
                     </p>
@@ -361,7 +382,7 @@ layout: null
             </div>
             
             <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
-                <div class="small" style="opacity: 0.6; color: var(--header-footer-text);">© 2026 JURO Spain. All Rights Reserved.</div>
+                <div class="small" style="opacity: 0.6; color: var(--header-footer-text);">© 2026 JUROSpain. All Rights Reserved.</div>
                 <div class="small" style="opacity: 0.6; color: var(--header-footer-text);">Designed for Authority.</div>
             </div>
         </div>

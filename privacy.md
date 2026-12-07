@@ -1,12 +1,12 @@
 ---
-layout: page
+layout: default
 title: Privacy Policy
-description: JURO Spain Privacy Policy: how we collect, use, and protect your personal data in compliance with Spanish GDPR when you use our website or engage our legal services.
+description: "JUROSpain Privacy Policy: how we collect, use, and protect your personal data in compliance with Spanish GDPR when you use our website or engage our legal services."
 permalink: /privacy/
 ---
 ## 1. Data controller
 
-Juro Spain is the controller of personal data submitted through this site. Contact us at [hello@jurospain.com](mailto:hello@jurospain.com).
+JUROSpain is the controller of personal data submitted through this site. Contact us at [hello@jurospain.com](mailto:hello@jurospain.com).
 
 ## 2. What data we collect
 
