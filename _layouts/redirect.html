@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>This page moved | JUROSpain</title>
+    <link rel="canonical" href="{{ page.redirect.to }}">
+    <meta name="robots" content="noindex, follow">
+    <meta http-equiv="refresh" content="0; url={{ page.redirect.to }}">
+    <script>location.replace({{ page.redirect.to | jsonify }})</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body { font-family: Inter, system-ui, sans-serif; margin: 2.5rem auto; max-width: 40rem; padding: 0 1.25rem; color: #232323; line-height: 1.5; }
+      a { color: #E30613; }
+    </style>
+  </head>
+  <body>
+    <p>This URL is not a separate article. It now points to the current page:</p>
+    <p><a href="{{ page.redirect.to }}">{{ page.redirect.to }}</a></p>
+  </body>
+</html>

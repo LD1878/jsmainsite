@@ -206,9 +206,9 @@ Based on JuroSpain's caseload, the most frequent grounds for citizenship rejecti
 
 ## Related Guides
 
-- [Renewing the Non-Lucrative Visa in Spain: 2026 Guide](/guides/renewing-non-lucrative-visa-spain-2026/)
-- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/non-lucrative-visa-spain-2026/)
-- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/tax-residency-spain-183-day-rule/)
+- [Renewing the Non-Lucrative Visa in Spain: 2026 Guide](/guides/spain-non-lucrative-visa-2026/)
+- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/spain-non-lucrative-visa-2026/)
+- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/spanish-tax-residency-expats/)
 - [Empadronamiento Spain 2026: How to Register at Your Town Hall](/guides/empadronamiento-spain-2026/)
 - [NIE vs TIE in Spain: What is the Difference?](/guides/nie-vs-tie-spain-explained/)
 

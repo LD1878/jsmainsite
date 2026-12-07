@@ -154,7 +154,7 @@ Obtaining the NIE is just the beginning. Next steps include:
 - **Opening a Spanish bank account.** Most banks require the NIE certificate. Follow our [bank account guide]({{ '/guides/opening-a-bank-account-spain/' | relative_url }}) for updated 2026 requirements.
 - **Registering with the town hall.** If you plan to stay long term, complete the [empadronamiento]({{ '/guides/empadronamiento-spain/' | relative_url }}) to access local services.
 - **Digital Certificate.** Once you have your NIE, apply for a **Cl@ve** or **FNMT Digital Certificate** to handle future paperwork online.
-- **Securing residency.** Non-EU nationals must hold the appropriate visa, such as the [digital nomad visa]({{ '/guides/digital-nomad-visa-spain/' | relative_url }}) or [non-lucrative visa]({{ '/guides/non-lucrative-visa-spain/' | relative_url }}).
+- **Securing residency.** Non-EU nationals must hold the appropriate visa, such as the [digital nomad visa]({{ '/guides/spain-digital-nomad-visa-2026/' | relative_url }}) or [non-lucrative visa]({{ '/guides/spain-non-lucrative-visa-2026/' | relative_url }}).
 
 Treat the NIE as the primary tool that allows you to function within the Spanish system, and keep your PDF file safe.
 

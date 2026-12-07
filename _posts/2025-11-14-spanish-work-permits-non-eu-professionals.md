@@ -105,7 +105,7 @@ Spouses and adult children may request work authorisation once in Spain, subject
 
 ## Related guides
 
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Spanish Tax Residency for Expats](/guides/spanish-tax-residency-expats/)
 - [Registering as Autónomo in Spain](/guides/register-as-autonomo-spain/)
 - [Healthcare in Spain for Expats](/guides/healthcare-in-spain-expats/)

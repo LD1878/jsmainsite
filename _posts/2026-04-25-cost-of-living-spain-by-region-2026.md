@@ -156,7 +156,7 @@ Private health insurance with **full coverage and no copayments** (*sin copago*)
 
 Leading insurers for visa-compliant policies in 2026: Sanitas, Adeslas, Asisa, Cigna España, and DKV. Premium levels vary based on the network of hospitals covered. Sanitas and Adeslas have the broadest networks.
 
-We cover the visa insurance selection process in full detail in our [Health Insurance for Spain Visas guide](/guides/health-insurance-spain-visas/).
+We cover the visa insurance selection process in full detail in our [Health Insurance for Spain Visas guide](/guides/health-insurance-spain-visas-2026/).
 
 ## Tax Efficiency by Region
 
@@ -224,12 +224,12 @@ The JuroSpain recommendation: if you are targeting the minimum NLV threshold, bu
 
 ## Related Guides
 
-- [Spain Non-Lucrative Visa: Complete 2026 Guide](/guides/non-lucrative-visa-spain-2026/)
-- [Digital Nomad Visa vs. Non-Lucrative Visa: 2026 Comparison](/guides/digital-nomad-vs-non-lucrative-visa-spain/)
-- [Best Places to Live in Spain for Expats](/guides/best-places-live-spain-expats/)
-- [Private Health Insurance for Spain Visas 2026](/guides/health-insurance-spain-visas/)
+- [Spain Non-Lucrative Visa: Complete 2026 Guide](/guides/spain-non-lucrative-visa-2026/)
+- [Digital Nomad Visa vs. Non-Lucrative Visa: 2026 Comparison](/guides/nlv-vs-digital-nomad-visa-spain/)
+- [Best Places to Live in Spain for Expats](/guides/best-places-to-live-spain-2026/)
+- [Private Health Insurance for Spain Visas 2026](/guides/health-insurance-spain-visas-2026/)
 - [Beckham Law Spain 2026: The Complete Guide](/guides/beckham-law-spain-2026-guide/)
-- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/tax-residency-spain-183-day-rule/)
+- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/spanish-tax-residency-expats/)
 
 Not sure your budget qualifies for the visa you want? [Book a financial eligibility review with JuroSpain](/contact/) and we will assess your income structure against the current thresholds.
 

@@ -93,7 +93,7 @@ Cards are typically ready within 30–45 days after biometrics; pick them up in 
 - [Healthcare in Spain for Expats](/guides/healthcare-in-spain-expats/)
 - [Empadronamiento in Spain](/guides/empadronamiento-spain/)
 - [Spanish Social Security Registration for Expats](/guides/spanish-social-security-registration-expats/)
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Spanish Tax Residency for Expats](/guides/spanish-tax-residency-expats/)
 
 Need family relocation support? [Book a consultation](/contact/).

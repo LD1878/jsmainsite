@@ -1,38 +1,9 @@
 ---
 layout: default
-title: Spain Digital Nomad Visa 2026 Guide
-description: The definitive 2026 guide to the Spanish Digital Nomad Visa. We cover income requirements, UGE-CE application steps, and the Beckham Law tax strategy.
+title: Digital Nomad Visa filing
+description: JUROSpain files Spain Digital Nomad Visa applications for US, UK, Canadian, and Australian remote workers. Eligibility check, UGE-CE or consulate route, fixed fee.
 permalink: /services/digital-nomad-visa/
 ---
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "What are the income requirements for the Spain Digital Nomad Visa in 2026?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "For 2026, the main applicant must demonstrate 200% of the SMI (Minimum Interprofessional Wage), which is approximately €2,700 per month. Spouses require an additional 75% (€1,012), and each child requires 25% (€337)."
-    }
-  }, {
-    "@type": "Question",
-    "name": "Can I pay 24% tax with the Digital Nomad Visa?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. DNV holders are eligible for the 'Beckham Law' (Special Expats Regime), which allows you to pay a flat 24% tax rate on income up to €600,000, avoiding the progressive tax scale."
-    }
-  }, {
-    "@type": "Question",
-    "name": "Do I need to be in Spain to apply?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We highly recommend applying from within Spain as a tourist. This allows you to apply directly for the 3-Year Residency Permit via the UGE-CE. Applying from a consulate abroad only grants a 1-Year Visa."
-    }
-  }]
-}
-</script>
 
 <style>
     /* --- PAGE VARIABLES --- */
@@ -266,10 +237,13 @@ permalink: /services/digital-nomad-visa/
             Spain Residency & Tax Strategy
         </p>
         <h1 style="font-family: 'Oswald'; font-size: clamp(2.5rem, 5vw, 4.5rem); color: var(--text-primary); margin: 0 auto 1.5rem; max-width: 900px; line-height: 1.1;">
-            Spanish Digital Nomad Visa: <br> The 2026 Authority Guide
+            We file the Digital Nomad Visa
         </h1>
-        <p style="font-size: 1.25rem; max-width: 750px; margin: 0 auto 2.5rem; color: var(--text-muted); line-height: 1.6;">
-            The definitive roadmap for Non-EU remote workers. Secure your 3-year residency, protect your income with the Beckham Law, and navigate the UGE-CE application process.
+        <p style="font-size: 1.25rem; max-width: 750px; margin: 0 auto 1rem; color: var(--text-muted); line-height: 1.6;">
+            Fixed-fee filing for remote workers from the US, UK, Canada, and Australia. Consulate visa or UGE-CE three-year permit.
+        </p>
+        <p style="margin: 0 auto 2.5rem;">
+            <a href="/guides/spain-digital-nomad-visa-2026/" style="color: var(--sp-red); font-weight: 700;">2026 rules, income floor, and documents</a>
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
             <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Check Your Eligibility</a>
@@ -280,9 +254,9 @@ permalink: /services/digital-nomad-visa/
 <div class="container">
 
     <div class="section-header center" style="margin-bottom: 4rem;">
-        <h2 class="section-title">Core Eligibility Pillars</h2>
+        <h2 class="section-title">What we check before we file</h2>
         <p class="section-subtitle">
-            The Digital Nomad Visa (DNV) is designed for non-EU nationals. To qualify, you must meet four strict criteria established by the <i>Ley de Startups</i>.
+            The Digital Nomad Visa is for non-EU remote workers. We test four points from Ley 14/2013 before we submit.
         </p>
     </div>
 
@@ -321,8 +295,8 @@ permalink: /services/digital-nomad-visa/
     </div>
 
     <div style="max-width: 800px; margin: 0 auto 6rem;">
-        <h2 class="section-title center" style="font-size: 2rem;">2026 Income Thresholds</h2>
-        <p class="center" style="color: var(--text-muted); margin-bottom: 2rem;">Based on 200% of the Spanish Minimum Wage (SMI). These figures are non-negotiable.</p>
+        <h2 class="section-title center" style="font-size: 2rem;">2026 income we test against</h2>
+        <p class="center" style="color: var(--text-muted); margin-bottom: 2rem;">200% of SMI for the holder. Full figures and proof rules are on the <a href="/guides/spain-digital-nomad-visa-2026/">Digital Nomad Visa guide</a>.</p>
         
         <table class="income-table">
             <thead>
@@ -336,22 +310,22 @@ permalink: /services/digital-nomad-visa/
                 <tr>
                     <td><strong>Main Applicant</strong></td>
                     <td>200%</td>
-                    <td><strong>€2,700</strong></td>
+                    <td><strong>€2,442</strong></td>
                 </tr>
                 <tr>
                     <td><strong>Spouse</strong></td>
                     <td>+75%</td>
-                    <td>+ €1,012</td>
+                    <td>+ €915.75</td>
                 </tr>
                 <tr>
                     <td><strong>First Child</strong></td>
                     <td>+25%</td>
-                    <td>+ €337</td>
+                    <td>+ €305.25</td>
                 </tr>
                 <tr>
                     <td><strong>Family of 4</strong></td>
                     <td>Total</td>
-                    <td><strong>~€4,386</strong></td>
+                    <td><strong>~€3,968</strong></td>
                 </tr>
             </tbody>
         </table>
@@ -431,22 +405,8 @@ permalink: /services/digital-nomad-visa/
     </div>
 
     <div style="max-width: 800px; margin: 0 auto 6rem;">
-        <h2 class="section-title center">Common Questions</h2>
-        
-        <div class="dnv-faq">
-            <details>
-                <summary>Can I bring my family?</summary>
-                <p>Yes. You can include your spouse and children. You must demonstrate an additional 75% SMI for the spouse and 25% SMI per child.</p>
-            </details>
-            <details>
-                <summary>How long is the visa valid for?</summary>
-                <p>When applied for from within Spain (which we recommend), the initial permit is granted for <strong>3 years</strong>. It can then be renewed for another 2 years.</p>
-            </details>
-            <details>
-                <summary>Can I work for a Spanish company too?</summary>
-                <p>Yes, but with limits. You can earn up to 20% of your total income from Spanish sources. The remaining 80% must come from outside Spain.</p>
-            </details>
-        </div>
+        <h2 class="section-title center">Rules live on the guide</h2>
+        <p class="center" style="color: var(--text-muted); margin-bottom: 2rem;">Family, duration, Spanish-client cap, tax, and documents: <a href="/guides/spain-digital-nomad-visa-2026/">Spain Digital Nomad Visa 2026</a>.</p>
     </div>
 
     <div class="center" style="margin: 6rem 0; padding: 4rem; background: var(--bg-secondary); border-radius: 20px; border: 1px solid var(--border-light);">

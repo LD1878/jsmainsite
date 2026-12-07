@@ -110,9 +110,9 @@ Yes, if you register as autónomo while working for a foreign employer under con
 
 ## Related guides
 
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Registering as Autónomo in Spain](/guides/register-as-autonomo-spain/)
-- [Spain Non-Lucrative Visa Guide](/guides/non-lucrative-visa-spain/)
+- [Spain Non-Lucrative Visa Guide](/guides/spain-non-lucrative-visa-2026/)
 - [Buying Property in Spain](/guides/buying-property-in-spain/)
 - [Mortgages for Expats in Spain](/guides/mortgages-for-expats-spain/)
 

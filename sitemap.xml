@@ -9,7 +9,7 @@ permalink: /sitemap.xml
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
   {% for page in site.pages %}
-  {% unless page.sitemap == false or page.url contains 'sitemap' %}
+  {% unless page.sitemap == false or page.url contains 'sitemap' or page.redirect_to or page.layout == 'redirect' %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
     <lastmod>{{ page.last_modified_at | default: site.time | date_to_xmlschema }}</lastmod>

@@ -76,7 +76,7 @@ Yes. The decree specifically includes people with denied asylum as long as they 
 No. Unlike standard Arraigo, this initial permit is granted based on residency and lack of criminal records, allowing you to seek work *after* it is granted.
 
 ## Related guides
-- [Digital Nomad Visa vs Non-Lucrative Visa](/guides/digital-nomad-vs-non-lucrative-visa-spain/)
+- [Digital Nomad Visa vs Non-Lucrative Visa](/guides/nlv-vs-digital-nomad-visa-spain/)
 - [Beckham Law Spain 2026 Guide](/guides/beckham-law-spain-2026-guide/)
 
 This guide is for informational purposes. The decree is entering public consultation now; [book a call](/contact/) to prepare your documents before the April rush.

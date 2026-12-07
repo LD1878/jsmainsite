@@ -12,6 +12,9 @@ kramdown:
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-redirect-from
+redirect_from:
+  json: false
 permalink: /:title/
 header_pages:
   - about.md

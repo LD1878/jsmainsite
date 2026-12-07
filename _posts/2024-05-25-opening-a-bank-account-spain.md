@@ -33,7 +33,7 @@ faqs:
 
 ## Why expats need a Spanish bank account
 
-A local bank account simplifies daily life: paying rent, utilities, and community fees; receiving salary or pension payments; and setting up direct debits for healthcare and schooling. For property buyers, Spanish banks require accounts to collect mortgage payments and insurance premiums. Having local banking also helps when applying for visas like the [non-lucrative permit]({{ '/guides/non-lucrative-visa-spain/' | relative_url }}) or [digital nomad visa]({{ '/guides/digital-nomad-visa-spain/' | relative_url }}), as consulates often request evidence of accessible funds in Spain.
+A local bank account simplifies daily life: paying rent, utilities, and community fees; receiving salary or pension payments; and setting up direct debits for healthcare and schooling. For property buyers, Spanish banks require accounts to collect mortgage payments and insurance premiums. Having local banking also helps when applying for visas like the [non-lucrative permit]({{ '/guides/spain-non-lucrative-visa-2026/' | relative_url }}) or [digital nomad visa]({{ '/guides/spain-digital-nomad-visa-2026/' | relative_url }}), as consulates often request evidence of accessible funds in Spain.
 
 ## Resident vs non-resident accounts
 

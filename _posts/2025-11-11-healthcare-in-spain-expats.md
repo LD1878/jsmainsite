@@ -98,8 +98,8 @@ Re-register with the regional health service and update your padrón certificate
 ## Related guides
 
 - [Empadronamiento in Spain](/guides/empadronamiento-spain/)
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
-- [Spain Non-Lucrative Visa Guide](/guides/non-lucrative-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
+- [Spain Non-Lucrative Visa Guide](/guides/spain-non-lucrative-visa-2026/)
 - [Registering as Autónomo in Spain](/guides/register-as-autonomo-spain/)
 - [Buying Property in Spain](/guides/buying-property-in-spain/)
 

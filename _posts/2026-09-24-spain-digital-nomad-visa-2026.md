@@ -8,15 +8,24 @@ date: 2025-11-23
 last_updated: 2026-09-24
 tags: [digital-nomad, visa, remote-work, Spain]
 image: /assets/img/logo.svg
+redirect_from:
+  - /guides/digital-nomad-visa-spain/
+  - /guides/digital-nomad-visa-spain-family-inclusion/
+  - /guides/digital-nomad-visa-spain-renewal-2026/
+  - /guides/digital-nomad-visa-tax-social-security-2026/
+  - /guides/spain-digital-nomad-visa-americans/
+  - /guides/spain-digital-nomad-visa-income-2026/
+  - /requirements-spanish-digital-nomad-visa-2026/
+  - /DNVGUIDE/
 faqs:
 - question: "What is the minimum income for Spain's Digital Nomad Visa in 2026?"
-  answer: "You need to prove monthly income of at least €2,400 (approximately $2,600 USD), which is 200% of Spain's IPREM indicator. This increases to €3,000 for a couple and €3,600 for a family of four."
+  answer: "UGE-CE measures resources against SMI, not IPREM. Real Decreto 126/2026 sets SMI at €1,221 a month, so the main applicant must show 200% of SMI (€2,442 a month). The first family member adds 75% of SMI (€915.75). Each further member adds 25% of SMI (€305.25)."
 - question: "Can I work for Spanish clients with a Digital Nomad Visa?"
   answer: "Yes, but Spanish clients cannot account for more than 20% of your total income. The majority of your work must come from non-Spanish sources."
 - question: "How long does the Digital Nomad Visa last?"
-  answer: "The initial visa is valid for one year. You can then renew it for up to three years, and potentially extend for two more years, totaling five years of residence."
+  answer: "From abroad you get a visa of up to one year (art. 74 quater). From inside Spain, UGE-CE can grant a residence permit of up to three years (art. 74 quinquies). Renewals are two years while you still meet the rules."
 - question: "Do Digital Nomads pay Spanish taxes?"
-  answer: "If you spend more than 183 days per year in Spain, you become a Spanish tax resident. However, the Beckham Law may allow you to pay a flat 24% rate on Spanish income for the first six years."
+  answer: "If you spend more than 183 days per year in Spain, you become a Spanish tax resident. The Beckham Law (Modelo 149, filed within six months) may allow a flat 24% rate on qualifying Spanish-source income for six years. Social Security is a separate system: Beckham does not cancel RETA or employer contributions."
 ---
 
 The best way to get a Spain Digital Nomad Visa in 2026 depends on where you are. If you live abroad, apply at the Spanish consulate that covers your residence. That visa can last up to one year (art. 74 quater, Ley 14/2013). If you are already in Spain legally, apply to the UGE-CE for a residence permit of up to three years (art. 74 quinquies). Both routes ask for the same core proof: remote work for companies outside Spain, income at the legal floor, qualifying health insurance, and a clean criminal record.
@@ -45,6 +54,7 @@ Spain's Digital Nomad Visa is the everyday name for the visado and autorizacion 
 - [Living in Spain as a digital nomad](#living-in-spain-as-a-digital-nomad)
 - [Bringing family members](#bringing-family-members)
 - [Renewing your Digital Nomad Visa](#renewing-your-digital-nomad-visa)
+- [Notes for US applicants](#notes-for-us-applicants)
 - [Common rejection reasons](#common-rejection-reasons)
 - [After five years: permanent residency](#after-five-years-permanent-residency)
 - [How Spain compares with other EU remote-work routes](#how-spain-compares-with-other-eu-remote-work-routes)
@@ -95,7 +105,7 @@ UGE-CE sets resources as a share of **SMI**, not IPREM.
 | Holder plus one family member | Add 75% of SMI | +€915.75 (total €3,357.75) |
 | Each further family member | Add 25% of SMI | +€305.25 |
 
-The income section later in this guide still uses the IPREM figures originally published on this page. For a 2026 UGE or consular file, use the SMI table above.
+Use the SMI table above for a 2026 UGE or consular file. DNV resources are not measured against IPREM. That index is for the Non-Lucrative Visa.
 
 ## Two ways to apply
 
@@ -165,14 +175,13 @@ The critical rule: Spanish-based work cannot exceed 20% of your total annual inc
 
 ### Income threshold
 
-You must prove stable, recurring income meeting these minimums:
+You must prove stable, recurring income against **SMI**, not IPREM. On the 2026 SMI of €1,221 a month:
 
-- **Single applicant**: €2,400 per month (€28,800 annually).
-- **Couple**: €3,000 per month (€36,000 annually).
-- **Family with two children**: €3,600 per month (€43,200 annually).
-- **Each additional dependent**: add €600 per month.
+- **Main applicant**: 200% of SMI = **€2,442 a month**.
+- **First family member**: add 75% of SMI = **€915.75**.
+- **Each further family member**: add 25% of SMI = **€305.25**.
 
-These figures are based on 200% of Spain's IPREM (Public Income Indicator), which adjusts annually for inflation. For 2026, verify the current IPREM rate when preparing your application, as it typically increases slightly each year.
+If you are paid in USD or GBP, keep a buffer above the euro floor. Consulates convert on the day they review the file. Savings can patch a small gap; they do not replace the core income test.
 
 ### Professional experience
 
@@ -399,16 +408,20 @@ This can result in substantial tax savings. For example, a digital nomad earning
 
 To qualify:
 
-1. You haven't been a Spanish tax resident in the previous ten years.
-2. You move to Spain for work reasons (the Digital Nomad Visa qualifies).
-3. You apply within six months of obtaining Spanish tax residency.
-4. Your application is submitted via Form 149.
+1. You have not been a Spanish tax resident in the previous five years (the special regime window; confirm the current Agencia Tributaria wording when you file).
+2. You move to Spain for work reasons (the Digital Nomad Visa can qualify).
+3. You apply within six months of registering with Social Security or obtaining the residence card.
+4. You file Form 149.
 
-The regime lasts six years and covers your spouse and minor children. After six years, you transition to standard Spanish tax rates.
+The regime lasts six years. It is individual: a spouse must qualify separately. Missing the six-month window puts you on progressive IRPF rates. Beckham is not always cheaper below about €45,000 a year, because personal allowances and some deductions do not apply.
 
 ### Social security contributions
 
-As a digital nomad working remotely, you're typically not required to register with Spanish Social Security unless you work for Spanish clients exceeding the 20% threshold. However, registering as autónomo (self-employed) may be required depending on your specific situation. Consult a Spanish tax advisor to clarify your obligations.
+Tax residency and Social Security are separate. Beckham does not cancel RETA or employer contributions.
+
+- **Employees of a foreign company:** Spain expects a Certificate of Coverage under a totalization agreement (US, UK, Canada commonly) or Spanish registration. If the home authority will not issue the certificate, the file often fails.
+- **Freelancers:** register in RETA after approval. New autónomos may use the Tarifa Plana; some regions refund the first year (Cuota Cero).
+- You sign a commitment to register when you apply. You do not pay before arrival.
 
 ### Double taxation treaties
 
@@ -435,11 +448,34 @@ On the 2026 SMI of €1,221 a month, that is €2,442 + €915.75 + €305.25 fo
 
 Family members use the same route as the main applicant. They need proof of the relationship (marriage, registered partnership or birth certificate), plus passports, insurance and criminal-record papers where the rules require them.
 
+Dependants (spouse, partner, minor children, and dependent adult children) can join if you meet the higher income floor. Adult children need to be single and financially dependent. Dependent parents can be included if you show they form part of the household, usually with at least 12 months of support transfers.
+
+Marriage or civil-union certificates should be recent (UGE practice is often within 90 days), apostilled, and sworn-translated. Children over 18 need a criminal-record certificate. Spouses on a family DNV card typically receive work authorisation (`Autoriza a Trabajar`) and can take a Spanish job, register as autónomo, or keep remote work.
+
+You can file as a family unit or regroup later. Filing together is usually faster. If the main remote job ends and the spouse has a Spanish contract, a status change onto that permit may be possible.
+
 ## Renewing your Digital Nomad Visa
 
 - If you hold the visa, apply for the residence permit in the 60 calendar days before it expires, provided you still meet the conditions (art. 74 quater.3).
-- If you hold the permit, you may renew it for two years at a time while those conditions continue (art. 74 quinquies.3).
-- You still need remote work for companies outside Spain, the 20% cap, sufficient resources, insurance, and the general requirements in art. 62.
+- If you hold the permit, you may renew it for two years at a time while those conditions continue (art. 74 quinquies.3). You can file 60 days before expiry or up to 90 days after; file before expiry.
+- You still need remote work for companies outside Spain, the 20% cap, sufficient resources at the **current** SMI, insurance, and the general requirements in art. 62.
+- Renewal income is the SMI in force when you renew, not the figure from your first approval. UGE-CE typically wants 12 months of bank statements matching the declared foreign source.
+- Usual extras: Form MI-T, Social Security standing, Hacienda clearance, a fresh employer letter or autónomo filings (Modelo 130/303), and a padrón histórico.
+- If you changed employer as an employee, notify UGE-CE within 30 days. A silent switch can force a new initial file. Freelancers may change clients if income and the 20% cap still hold.
+- UGE-CE has 20 working days. Silence is positive (`silencio administrativo positivo`). You can then request a certificado de acto presunto for fingerprints.
+- You can file from abroad through Mercurio, but you must return within 90 days of approval for the TIE.
+- If you are in RETA or the general regime, public cover replaces private insurance at renewal. Foreign payroll with an A1/S1 still needs that cover to be live.
+- A fresh home-country criminal record is usually not required if you have not spent more than six months outside Spain.
+
+## Notes for US applicants
+
+Americans use the same two routes. The friction is how you produce the papers.
+
+- **Criminal record:** FBI Identity History Summary only, apostilled at the US Department of State. A state police certificate fails. State documents (birth, marriage) go to the state Secretary of State.
+- **Social Security:** most employees need a Certificate of Coverage from SSA under the US-Spain Totalization Agreement. Start three to four months early. SSA sometimes refuses. Freelancers who will live in Spain usually register as autónomo instead.
+- **NLV to DNV from inside Spain:** UGE-CE no longer allows that modification. Leave and apply at a consulate. Entering as a tourist to file a **new** DNV remains legal.
+- **US tax:** you still file Form 1040. Add FBAR if foreign accounts exceed $10,000 at any point in the year, and Form 8938 at the FATCA thresholds for filers abroad.
+- **Beckham for US freelancers:** often unavailable. Agencia Tributaria restricts the 24% regime mainly to qualifying employees of foreign companies, ENISA-certified startup founders, and a narrow highly-qualified band. Confirm before you model the 24% rate.
 
 ## Common rejection reasons
 
@@ -476,7 +512,7 @@ There is no single EU digital-nomad visa. Each country runs its own scheme.
 ## FAQs
 
 **What is the minimum income for Spain's Digital Nomad Visa in 2026?**  
-You need to prove monthly income of at least €2,400 (approximately $2,600 USD), which is 200% of Spain's IPREM indicator. This increases to €3,000 for a couple and €3,600 for a family of four.
+UGE-CE measures resources against SMI, not IPREM. Real Decreto 126/2026 sets SMI at €1,221 a month. The holder must show 200% of SMI (€2,442 a month). The first family member adds 75% of SMI (€915.75). Each further member adds 25% of SMI (€305.25).
 
 **What SMI figure does UGE-CE use in 2026?**  
 Real Decreto 126/2026 sets SMI at €1,221 a month. UGE-CE asks for 200% of SMI for the holder (€2,442), 75% of SMI for the first family member, and 25% of SMI for each additional member.
@@ -501,3 +537,11 @@ If you spend more than 183 days per year in Spain, you become a Spanish tax resi
 
 **How long does processing take?**  
 UGE-CE: up to 20 days on a complete residence file. Consulates: 20-60 days in this guide, plus the wait for an appointment. The TIE is a separate police appointment.
+
+**Can my spouse work on a family Digital Nomad card?**  
+Usually yes. The spouse TIE typically carries work authorisation. They can take a Spanish job, register as autónomo, or keep remote work.
+
+**Do I need a Certificate of Coverage?**  
+Employees from countries with a totalization agreement (US, UK, Canada) usually do. If SSA or the home authority refuses, the file often fails unless you register in Spain instead.
+
+Compare this route with the [Non-Lucrative Visa](/guides/spain-non-lucrative-visa-2026/) if you will not work, or read [NLV vs Digital Nomad Visa](/guides/nlv-vs-digital-nomad-visa-spain/) if you are choosing between them.

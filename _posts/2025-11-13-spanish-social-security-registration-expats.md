@@ -101,7 +101,7 @@ No. The number is permanent. Reactivate contributions when you return or start a
 - [Empadronamiento in Spain](/guides/empadronamiento-spain/)
 - [Registering as Autónomo in Spain](/guides/register-as-autonomo-spain/)
 - [Healthcare in Spain for Expats](/guides/healthcare-in-spain-expats/)
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Spanish Tax Residency for Expats](/guides/spanish-tax-residency-expats/)
 
 For bespoke relocation support, [book a consultation](/contact/).

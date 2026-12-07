@@ -186,9 +186,9 @@ US citizens should also be aware that holding foreign bank accounts may trigger 
 
 - [How to Get Your NIE in Spain (2026 Guide)](/guides/nie-number-spain/)
 - [How to Register at the Town Hall (Empadronamiento 2026)](/guides/empadronamiento-spain-2026/)
-- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/tax-residency-spain-183-day-rule/)
-- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/non-lucrative-visa-spain-2026/)
-- [Mortgages in Spain for Expats 2026](/guides/mortgages-spain-expats/)
+- [Tax Residency in Spain: The 183-Day Rule Explained](/guides/spanish-tax-residency-expats/)
+- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/spain-non-lucrative-visa-2026/)
+- [Mortgages in Spain for Expats 2026](/guides/mortgages-for-expats-spain/)
 
 Ready to open your account but still sorting your NIE? [Book a call with JuroSpain](/contact/) and we will manage both in parallel to minimise your waiting time.
 

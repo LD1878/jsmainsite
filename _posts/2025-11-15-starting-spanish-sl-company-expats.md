@@ -103,7 +103,7 @@ Expect 2–4 weeks if paperwork is complete and bank compliance checks are satis
 ## Related guides
 
 - [Registering as Autónomo in Spain](/guides/register-as-autonomo-spain/)
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Power of Attorney in Spain](/guides/power-of-attorney-spain/)
 - [Opening a Bank Account in Spain](/guides/opening-a-bank-account-spain/)
 - [Spanish Tax Residency for Expats](/guides/spanish-tax-residency-expats/)

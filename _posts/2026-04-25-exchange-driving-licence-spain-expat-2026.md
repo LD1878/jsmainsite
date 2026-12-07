@@ -189,9 +189,9 @@ EU and EEA citizens (France, Germany, Ireland, the Netherlands, and all other me
 
 - [How to Get Your NIE in Spain (2026 Guide)](/guides/nie-number-spain/)
 - [How to Register at the Town Hall (Empadronamiento 2026)](/guides/empadronamiento-spain-2026/)
-- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/non-lucrative-visa-spain-2026/)
-- [Digital Nomad Visa Spain: 2026 Requirements](/requirements-spanish-digital-nomad-visa-2026/)
-- [Relocating Your Family to Spain: Schools, Healthcare and Documentation](/guides/relocating-family-spain/)
+- [Non-Lucrative Visa Spain: Complete 2026 Guide](/guides/spain-non-lucrative-visa-2026/)
+- [Digital Nomad Visa Spain: 2026 Requirements](/guides/spain-digital-nomad-visa-2026/)
+- [Relocating Your Family to Spain: Schools, Healthcare and Documentation](/guides/relocating-family-schools-spain/)
 
 Sorting multiple admin tasks at once after a move? [Book a 30-minute logistics call with JuroSpain](/contact/) and we will prioritise them in the right order.
 

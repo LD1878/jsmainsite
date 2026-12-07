@@ -78,7 +78,7 @@ The padrón certificate (*volante de empadronamiento*) includes your name, addre
 
 - Enrol children in school.
 - Register with the public healthcare system.
-- Apply for residency renewals or permits like the [non-lucrative visa]({{ '/guides/non-lucrative-visa-spain/' | relative_url }}).
+- Apply for residency renewals or permits like the [non-lucrative visa]({{ '/guides/spain-non-lucrative-visa-2026/' | relative_url }}).
 - Exchange a foreign driving licence for a Spanish one.
 - Access social services or subsidies.
 

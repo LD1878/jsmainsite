@@ -99,6 +99,6 @@ Yes. Inventory lists should specify every item to avoid damage disputes.
 - [Mortgages for Expats in Spain](/guides/mortgages-for-expats-spain/)
 - [Buying Property in Spain](/guides/buying-property-in-spain/)
 - [Power of Attorney in Spain](/guides/power-of-attorney-spain/)
-- [Spain Digital Nomad Visa Guide](/guides/digital-nomad-visa-spain/)
+- [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 
 Need a lawyer to review your lease? [Book a consultation](/contact/).
