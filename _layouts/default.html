@@ -44,7 +44,7 @@ layout: null
     <meta name="twitter:image" content="{{ '/assets/logos/logoprimary.png' | absolute_url }}">
 
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇪🇸</text></svg>">
-    <link rel="preload" as="image" href="/assets/logos/logoprimary.png">
+    <link rel="preload" as="image" href="/assets/logos/wordmark-light.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@400;600&family=Oswald:wght@600;700&display=swap">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 
@@ -198,7 +198,18 @@ layout: null
             cursor: pointer;
             display: flex; align-items: center; justify-content: center;
             transition: 0.3s;
+            color: var(--header-footer-text);
+            padding: 0;
         }
+
+        .site-title .logo-slot { display: none; height: 46px; width: auto; }
+        .site-title .logo-slot.is-active { display: block; }
+        html[data-theme="original-light"] .site-title .logo-light,
+        html:not([data-theme]) .site-title .logo-light { display: block; }
+        html[data-theme="midnight-navy"] .site-title .logo-dark { display: block; }
+        html[data-xmas="on"] .site-title .logo-slot { display: none !important; }
+        html[data-xmas="on"] .site-title .logo-red { display: block !important; }
+        html[data-xmas="on"] .site-title .logo-tree { display: block !important; margin-left: 10px; }
 
         /* --- 6. MOBILE MENU --- */
         .menu-toggle { display: none; flex-direction: column; gap: 6px; cursor: pointer; z-index: 10001; }
@@ -233,7 +244,7 @@ layout: null
             {
                 name: 'original-light',
                 icon: '☀️',
-                '--bg-primary': '#fcfcfc',
+                '--bg-primary': '#ffffff',
                 '--bg-secondary': '#ffffff',
                 '--text-primary': '#232323',
                 '--text-muted': '#78716c',
@@ -249,32 +260,39 @@ layout: null
                 '--text-primary': '#f5f5f5',
                 '--text-muted': '#94a3b8',
                 '--border-light': '#2a2a2a',
-                '--header-footer-bg': '#000000',
+                '--header-footer-bg': '#111111',
                 '--header-footer-text': '#ffffff'
             }
         ];
 
         function applyTheme(themeName) {
             const root = document.documentElement;
-            const theme = THEMES.find(t => t.name === themeName);
-            if (!theme) return;
+            const theme = THEMES.find(t => t.name === themeName) || THEMES[0];
+            themeName = theme.name;
             Object.keys(theme).forEach(key => {
                 if (key.startsWith('--')) root.style.setProperty(key, theme[key]);
             });
-            document.documentElement.setAttribute('data-theme', themeName);
+            root.setAttribute('data-theme', themeName);
             localStorage.setItem('juro-theme', themeName);
             const iconEl = document.querySelector('.theme-icon');
             if (iconEl) iconEl.textContent = theme.icon;
+        }
 
-            const logoImg = document.querySelector('.site-title img.logo-light');
-            if (logoImg) {
-                logoImg.src = themeName === 'midnight-navy' ? '/assets/logos/logoondark.png' : '/assets/logos/logoprimary.png';
+        function applyXmas(on) {
+            const root = document.documentElement;
+            root.setAttribute('data-xmas', on ? 'on' : 'off');
+            localStorage.setItem('juro-xmas', on ? 'on' : 'off');
+            const btn = document.getElementById('xmasToggle');
+            if (btn) {
+                btn.classList.toggle('is-on', on);
+                btn.setAttribute('aria-pressed', on ? 'true' : 'false');
             }
         }
 
         (function() {
             const stored = localStorage.getItem('juro-theme') || 'original-light';
             applyTheme(stored);
+            applyXmas(localStorage.getItem('juro-xmas') === 'on');
         })();
     </script>
 </head>
@@ -301,11 +319,23 @@ layout: null
         </div>
     </a>
 
+    <div class="xmas-snow" aria-hidden="true"></div>
     <header class="site-header">
         <div class="header-container">
             <a class="site-title" href="/" style="text-decoration: none; display: flex; align-items: center; height: 60px;">
-                <img class="logo-light" src="/assets/logos/logoprimary.png" alt="JUROSpain" style="height: 100%; width: auto; max-width: 200px;">
-                <img class="logo-dark" src="/assets/logos/logoondark.png" alt="" style="height: 100%; width: auto; max-width: 200px;">
+                <img class="logo-slot logo-light" src="/assets/logos/wordmark-light.png" alt="JUROSpain">
+                <img class="logo-slot logo-dark" src="/assets/logos/wordmark-dark.png" alt="">
+                <img class="logo-slot logo-red" src="/assets/logos/wordmark-red.png" alt="">
+                <svg class="logo-slot logo-tree" viewBox="0 0 64 72" aria-hidden="true">
+                    <polygon points="32,4 52,28 44,28 58,46 48,46 62,64 2,64 16,46 6,46 20,28 12,28" fill="#1F7A3A"/>
+                    <rect x="27" y="64" width="10" height="8" fill="#6B3A1F"/>
+                    <circle cx="32" cy="18" r="2.4" fill="#FFCC00"/>
+                    <circle cx="23" cy="32" r="2.4" fill="#E30613"/>
+                    <circle cx="41" cy="33" r="2.4" fill="#FFCC00"/>
+                    <circle cx="29" cy="46" r="2.4" fill="#FFFFFF"/>
+                    <circle cx="43" cy="52" r="2.4" fill="#E30613"/>
+                    <polygon points="32,0 33.6,3.4 37.2,3.6 34.4,5.8 35.2,9.4 32,7.4 28.8,9.4 29.6,5.8 26.8,3.6 30.4,3.4" fill="#FFCC00"/>
+                </svg>
             </a>
             
             <nav class="site-nav" id="siteNav">
@@ -325,14 +355,29 @@ layout: null
             </nav>
 
             <div class="header-actions">
-                <button id="themeToggle" aria-label="Toggle Theme">
+                <button id="themeToggle" type="button" aria-label="Toggle Theme">
                     <span class="theme-icon" style="font-size: 1.2rem;">☀️</span>
                 </button>
                 <a href="/contact/" class="btn" style="padding: 0.7rem 1.5rem; font-size: 0.85rem;">Book Free Call</a>
                 <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
             </div>
         </div>
+        <div class="xmas-lights" aria-hidden="true"></div>
     </header>
+
+    <button id="xmasToggle" type="button" aria-label="Christmas mode" aria-pressed="false">
+        <svg class="xmas-tree" viewBox="0 0 64 72" aria-hidden="true">
+            <polygon points="32,4 52,28 44,28 58,46 48,46 62,64 2,64 16,46 6,46 20,28 12,28" fill="#1F7A3A"/>
+            <rect x="27" y="64" width="10" height="8" fill="#6B3A1F"/>
+            <circle cx="32" cy="18" r="2.2" fill="#FFCC00"/>
+            <circle cx="24" cy="32" r="2.2" fill="#E30613"/>
+            <circle cx="40" cy="34" r="2.2" fill="#FFCC00"/>
+            <circle cx="30" cy="46" r="2.2" fill="#FFFFFF"/>
+            <circle cx="42" cy="52" r="2.2" fill="#E30613"/>
+            <polygon points="32,0 33.4,3.2 36.8,3.4 34.2,5.5 35,8.8 32,7 29,8.8 29.8,5.5 27.2,3.4 30.6,3.2" fill="#FFCC00"/>
+        </svg>
+
+    </button>
 
     <main>{{ content }}</main>
 
@@ -341,7 +386,8 @@ layout: null
             <div class="footer-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
 
                 <div class="footer-section">
-                    <img class="footer-logo logo-on-dark" src="/assets/logos/logoondark.png" alt="JUROSpain">
+                    <img class="footer-logo footer-logo-dark" src="/assets/logos/wordmark-dark.png" alt="JUROSpain">
+                    <img class="footer-logo footer-logo-red" src="/assets/logos/wordmark-red.png" alt="">
                     <h3 class="footer-brand" style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
                     <p style="color: var(--header-footer-text); opacity: 0.8; line-height: 1.6; font-size: 0.95rem;">
                         The strategic partner for people relocating to Spain. We bridge the gap between your plans and Spanish bureaucracy.
@@ -408,6 +454,24 @@ layout: null
             const next = current === 'original-light' ? 'midnight-navy' : 'original-light';
             applyTheme(next);
         });
+
+        document.getElementById('xmasToggle').addEventListener('click', () => {
+            applyXmas(document.documentElement.getAttribute('data-xmas') !== 'on');
+        });
+
+        (function() {
+            var snow = document.querySelector('.xmas-snow');
+            if (!snow) return;
+            for (var i = 0; i < 28; i++) {
+                var flake = document.createElement('span');
+                flake.style.left = (Math.random() * 100) + '%';
+                flake.style.animationDuration = (7 + Math.random() * 9) + 's';
+                flake.style.animationDelay = (-Math.random() * 12) + 's';
+                flake.style.opacity = String(0.45 + Math.random() * 0.5);
+                flake.style.width = flake.style.height = (4 + Math.random() * 4) + 'px';
+                snow.appendChild(flake);
+            }
+        })();
     </script>
     <script defer src='https://www.noupe.com/embed/019d81ba48a6706a9d58884a20358b12d1ca.js'></script>
 </body>

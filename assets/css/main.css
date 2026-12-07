@@ -22,7 +22,7 @@
   --gold-color: #FFC400; 
   
   /* DEFAULT THEME (Original Light) */
-  --bg-primary: #fcfcfc;
+  --bg-primary: #ffffff;
   --bg-secondary: #ffffff;
   --text-primary: #232323;
   --text-muted: #78716c;
@@ -364,8 +364,137 @@ hr {
 .footer-section a { color: var(--header-footer-text); opacity: 0.8; text-decoration: none; transition: opacity 0.2s ease; }
 .footer-section a:hover { opacity: 1; }
 
-.logo-dark { display: none; }
+.logo-dark, .logo-red, .logo-tree { display: none; }
 .footer-logo { display: none; }
+
+/* ----------------------------------------------------------
+   CHRISTMAS HEADER (opt-in, any page, any theme)
+   ---------------------------------------------------------- */
+/* Christmas recolours the shared header and footer only. Page sections stay on the active theme. */
+
+html[data-xmas="on"] .site-header {
+  background: #E30613 !important;
+  border-bottom: none !important;
+  box-shadow: none;
+}
+
+html[data-xmas="on"] .site-title .logo-slot { display: none !important; }
+html[data-xmas="on"] .site-title .logo-red { display: block !important; }
+html[data-xmas="on"] .site-title .logo-tree { display: block !important; margin-left: 10px; }
+
+html[data-xmas="on"] .site-nav a,
+html[data-xmas="on"] .dropdown-trigger,
+html[data-xmas="on"] .menu-toggle span {
+  color: #FFFFFF !important;
+}
+
+html[data-xmas="on"] .site-nav a:hover,
+html[data-xmas="on"] .dropdown-trigger:hover { color: #FFCC00 !important; }
+
+html[data-xmas="on"] .header-actions .btn,
+html[data-xmas="on"] .header-actions .btn:hover {
+  background: #111111 !important;
+  color: #FFCC00 !important;
+  border-color: #111111 !important;
+  box-shadow: none;
+}
+
+html[data-xmas="on"] .site-footer {
+  background: #E30613 !important;
+  color: #FFFFFF;
+  border-top: none !important;
+}
+
+html[data-xmas="on"] .footer-section h3,
+html[data-xmas="on"] .footer-section h3.footer-heading,
+html[data-xmas="on"] .footer-brand {
+  color: #FFCC00 !important;
+}
+
+html[data-xmas="on"] .footer-section p,
+html[data-xmas="on"] .footer-section a,
+html[data-xmas="on"] .site-footer .small {
+  color: #FFFFFF !important;
+  opacity: 0.92 !important;
+}
+
+html[data-xmas="on"] .footer-section a:hover { color: #FFCC00 !important; }
+
+html[data-xmas="on"] .footer-logo { display: none !important; }
+html[data-xmas="on"] .footer-logo-red { display: block !important; height: 42px; width: auto; max-width: 180px; margin-bottom: 16px; }
+html[data-xmas="on"] .footer-brand { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+html[data-xmas="on"] .site-footer .footer-rule { border-top-color: rgba(255,255,255,0.35) !important; }
+
+#xmasToggle {
+  position: fixed;
+  right: 22px;
+  bottom: 108px;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  padding: 8px;
+  border: 2px solid #1F7A3A;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #1F7A3A;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+#xmasToggle .xmas-tree { width: 34px; height: 40px; }
+
+#xmasToggle.is-on {
+  background: #E30613;
+  border-color: #FFCC00;
+  color: #FFCC00;
+}
+
+.site-title .logo-tree { width: 42px; height: 48px; }
+
+.xmas-lights {
+  display: none;
+  height: 14px;
+  background:
+    radial-gradient(circle at 12px 7px, #FFCC00 4px, transparent 5px),
+    radial-gradient(circle at 36px 7px, #FFFFFF 4px, transparent 5px),
+    radial-gradient(circle at 60px 7px, #111111 4px, transparent 5px);
+  background-size: 72px 14px;
+  background-repeat: repeat-x;
+}
+
+html[data-xmas="on"] .xmas-lights { display: block; }
+
+html[data-xmas="on"] body { position: relative; }
+
+.xmas-snow {
+  display: none;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+}
+
+html[data-xmas="on"] .xmas-snow { display: block; }
+
+.xmas-snow span {
+  position: absolute;
+  top: -12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  opacity: 0.85;
+  animation: xmas-fall linear infinite;
+}
+
+@keyframes xmas-fall {
+  to { transform: translateY(105vh); }
+}
 
 /* WHATSAPP FLOAT */
 .whatsapp-float {
@@ -381,31 +510,24 @@ hr {
    ---------------------------------------------------------- */
 body.page-home {
   background-image: none;
-  background-color: var(--white);
-  color: var(--black);
-  --header-footer-bg: var(--white);
-  --header-footer-text: var(--black);
-  --text-primary: var(--black);
-  --text-muted: var(--muted);
-  --border-light: var(--line);
-  --bg-primary: var(--white);
-  --bg-secondary: var(--white);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 body.page-home .promo-banner,
 body.page-home .promo-banner:hover {
-  background: var(--black);
-  color: var(--yellow) !important;
-  border-bottom: none;
+  background: var(--bg-primary);
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border-light);
 }
 
 body.page-home .promo-banner .banner-item span {
-  color: var(--yellow) !important;
+  color: var(--text-primary) !important;
 }
 
 body.page-home .site-header {
-  background-color: var(--white);
-  border-bottom: 1px solid var(--line);
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-light);
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
@@ -421,7 +543,7 @@ body.page-home .header-container {
 
 body.page-home .site-nav a,
 body.page-home .dropdown-trigger {
-  color: var(--black);
+  color: var(--text-primary);
 }
 
 body.page-home .site-nav a:hover,
@@ -441,7 +563,7 @@ body.page-home .header-actions .btn:hover {
   box-shadow: none;
 }
 
-body.page-home .menu-toggle span { background: var(--black); }
+body.page-home .menu-toggle span { background: var(--text-primary); }
 
 body.page-home .container {
   max-width: 1140px;
@@ -483,13 +605,14 @@ body.page-home .prose p {
 }
 
 body.page-home .hero-authority {
-  background: var(--white);
+  background: var(--bg-primary);
   border-top: none;
   text-align: center;
+  color: var(--text-primary);
 }
 
 body.page-home .seo-h1 {
-  color: var(--black);
+  color: var(--text-primary);
   margin-bottom: 16px;
 }
 
@@ -506,7 +629,7 @@ body.page-home .hero-kicker {
 }
 
 body.page-home .hero-sub {
-  color: var(--muted);
+  color: var(--text-muted);
   margin: 0 auto 48px;
   max-width: 680px;
 }
@@ -535,13 +658,13 @@ body.page-home .hero-actions .btn {
 body.page-home .hero-actions .btn-outline,
 body.page-home .hero-actions .btn-outline:hover {
   background: transparent !important;
-  color: var(--black) !important;
-  border: 2px solid var(--black) !important;
+  color: var(--text-primary) !important;
+  border: 2px solid var(--text-primary) !important;
 }
 
 body.page-home .hero-note {
   font-size: 0.9rem;
-  color: var(--muted);
+  color: var(--text-muted);
   margin: 0 auto;
 }
 
@@ -570,9 +693,9 @@ body.page-home .pull-quote p {
   max-width: none;
 }
 
-body.page-home .section-cream { background: var(--cream); color: var(--black); }
+body.page-home .section-cream { background: var(--bg-secondary); color: var(--text-primary); }
 
-body.page-home .section-white { background: var(--white); color: var(--black); }
+body.page-home .section-white { background: var(--bg-primary); color: var(--text-primary); }
 
 body.page-home .section-yellow { background: var(--yellow); color: var(--black); }
 
@@ -604,14 +727,14 @@ body.page-home .section-head + .bento-grid {
 }
 
 body.page-home .section-intro {
-  color: var(--muted);
+  color: var(--text-muted);
   margin: 0 auto 48px;
 }
 
 body.page-home .section-cream .section-intro,
 body.page-home .section-white .section-intro,
 body.page-home .section-yellow .section-intro {
-  color: var(--muted);
+  color: var(--text-muted);
 }
 
 body.page-home .section-red .section-intro,
@@ -626,22 +749,23 @@ body.page-home .bento-grid {
 }
 
 body.page-home .bento-card {
-  background: var(--white);
-  border: 1px solid var(--line);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
   border-radius: 12px;
   padding: 32px;
   box-shadow: none;
+  color: var(--text-primary);
 }
 
 body.page-home .bento-card:hover {
   transform: none;
-  border-color: var(--line);
+  border-color: var(--border-light);
   box-shadow: none;
 }
 
-body.page-home .bento-card h3 { color: var(--black); margin: 0 0 16px; }
-body.page-home .bento-card p { color: var(--muted); max-width: none; }
-body.page-home .icon-svg { fill: var(--black); }
+body.page-home .bento-card h3 { color: var(--text-primary); margin: 0 0 16px; }
+body.page-home .bento-card p { color: var(--text-muted); max-width: none; }
+body.page-home .icon-svg { fill: var(--text-primary); }
 
 body.page-home .table-scroll {
   overflow-x: auto;
@@ -652,16 +776,17 @@ body.page-home .table-scroll {
 body.page-home .comparison-table {
   margin-top: 0;
   box-shadow: none;
-  border: 1px solid var(--line);
-  background: var(--white);
+  border: 1px solid var(--border-light);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
   min-width: 640px;
 }
 
 
 
 body.page-home .comparison-table th {
-  background: var(--cream);
-  color: var(--black);
+  background: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 body.page-home .comparison-table th,
@@ -699,12 +824,12 @@ body.page-home .fee-grid {
 }
 
 body.page-home .fee-card {
-  background: var(--white);
-  border: 1px solid var(--line);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
   border-radius: 12px;
   padding: 32px;
   text-align: center;
-  color: var(--black);
+  color: var(--text-primary);
   position: relative;
 }
 
@@ -721,7 +846,7 @@ body.page-home .fee-card .fee-price {
   font-family: 'Oswald', sans-serif;
   font-size: 2.2rem;
   font-weight: 700;
-  color: var(--black);
+  color: var(--text-primary);
   line-height: 1;
 }
 
@@ -790,8 +915,8 @@ body.page-home .step-number {
 }
 
 body.page-home .roadmap-step::before { display: none; }
-body.page-home .roadmap-step h3 { color: var(--black); }
-body.page-home .roadmap-step p { color: var(--muted); max-width: 680px; }
+body.page-home .roadmap-step h3 { color: var(--text-primary); }
+body.page-home .roadmap-step p { color: var(--text-muted); max-width: 680px; }
 
 body.page-home .section-red .btn-on-red,
 body.page-home .section-red .btn-on-red:hover {
@@ -811,11 +936,11 @@ body.page-home .section-red .fine-print {
 }
 
 body.page-home .site-footer {
-  background: var(--black) !important;
-  color: var(--muted-on-dark);
-  border-top: none !important;
-  margin-top: 0 !important;
-  padding: 104px 0 48px !important;
+  background: var(--header-footer-bg);
+  color: var(--header-footer-text);
+  border-top: 1px solid var(--border-light);
+  margin-top: 0;
+  padding: 104px 0 48px;
 }
 
 body.page-home .site-footer .footer-logo {
@@ -840,26 +965,42 @@ body.page-home .footer-section h3.footer-brand {
 
 body.page-home .footer-section h3,
 body.page-home .footer-section h3.footer-heading {
-  color: var(--white) !important;
+  color: var(--header-footer-text);
   border-bottom: none;
 }
 
 body.page-home .footer-section p,
 body.page-home .footer-section a,
 body.page-home .site-footer .small {
-  color: var(--muted-on-dark) !important;
-  opacity: 1 !important;
+  color: var(--header-footer-text);
+  opacity: 0.8;
 }
 
-body.page-home .footer-section a:hover { color: var(--white) !important; opacity: 1 !important; }
+body.page-home .footer-section a:hover { color: var(--sp-red); opacity: 1; }
+
+html[data-theme="midnight-navy"] body.page-home .site-footer .footer-logo-dark {
+  display: block;
+  height: 42px;
+  width: auto;
+  max-width: 180px;
+  margin-bottom: 16px;
+}
+
+html[data-theme="midnight-navy"] body.page-home .footer-brand {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
 
 body.page-home .site-footer .footer-rule {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 body.page-home .sticky-cta {
-  background: var(--white);
-  border-top: 1px solid var(--line);
+  background: var(--header-footer-bg);
+  border-top: 1px solid var(--border-light);
   box-shadow: none;
 }
 
@@ -888,8 +1029,8 @@ body.page-home .sticky-cta .btn {
   }
 
   body.page-home .site-nav {
-    background: var(--white);
-    border-bottom: 1px solid var(--line);
+    background: var(--header-footer-bg);
+    border-bottom: 1px solid var(--border-light);
   }
 
   body.page-home .site-header {
