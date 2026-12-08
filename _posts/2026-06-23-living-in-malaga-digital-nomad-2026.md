@@ -99,16 +99,6 @@ If you are considering the digital nomad visa, start by experiencing the city pr
 Living here changes how you work and how you live. In the best possible way.
 
 ---
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can couples or families use Málaga as a base on the digital nomad visa?
 
 Yes. Many families relocate here successfully. The city offers international schools, excellent pediatric healthcare, and a large English speaking community that helps with the transition.

@@ -60,16 +60,6 @@ If your goal is to eventually work for a Spanish company or start a local busine
 Both visas require you to spend more than 183 days per year in Spain to renew your status. If you plan to travel extensively outside of Spain, you must carefully track your days to ensure you remain eligible for permanent residency at the five-year mark.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I include my parents on these visas?
 Yes, both visas allow for the inclusion of dependent parents. However, you must prove that they are financially dependent on you and that there is a legitimate reason why they cannot live alone in their home country.
 

@@ -52,16 +52,6 @@ The overhaul also simplifies the "Arraigo" (roots) paths. In 2026, the new "Soci
 Even with a digital portal, the legal criteria for residency have not changed. The system can verify *if* a document is present, but it cannot tell you if your bank statement will satisfy a specific consulate's internal logic. At JuroSpain, we act as your "Digital Proxy," using our professional certificates to file on your behalf. This ensures that your application is "bulletproof" before it hits the automated 20-day clock.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### What happens if the portal crashes during my submission?
 The 2026 law includes a "Technical Contingency" clause. If the portal is down on the day of your deadline, you can submit a screenshot of the error to the Registry to freeze the clock on your residency expiration.
 

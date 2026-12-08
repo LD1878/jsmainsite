@@ -81,12 +81,3 @@ Once you have the Padrón, you get the TIE. Once you have the TIE, you can rent 
 
 **Break the circle. Get the Acta.**
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

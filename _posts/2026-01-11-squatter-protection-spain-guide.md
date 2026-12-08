@@ -61,16 +61,6 @@ If you discover an intrusion, your reaction time is the most important factor:
 * **Contact a Specialist Lawyer:** If the 48-hour window has passed, you will need to file a criminal complaint (*denuncia*) to trigger the 15-day fast-track eviction process.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I hire a private 'desokupa' company?
 While mediation companies exist, you must ensure they operate within the 2026 legal framework. Any use of force or intimidation can lead to criminal charges against you as the owner. We recommend sticking to legal and police-led channels, which are now significantly faster.
 

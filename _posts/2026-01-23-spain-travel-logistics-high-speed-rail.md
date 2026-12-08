@@ -56,12 +56,3 @@ Iberia operates a dedicated terminal space for these flights. You can arrive at 
 * **Barcelona (El Prat):** The Aerobús is efficient but costs nearly €7.00. A taxi has a minimum surcharge. The metro (L9 Sud) is useful only if you are going to the Fira Gran Via area; it is slow for the city center.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}

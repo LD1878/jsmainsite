@@ -33,7 +33,7 @@ permalink: /blog/
     
     #search-input {
         width: 100%;
-        padding: 1.2rem 1.8rem;
+        padding: 1.2rem 5.5rem 1.2rem 1.8rem;
         font-size: 1.1rem;
         background: var(--bg-secondary);
         color: var(--text-primary);
@@ -52,12 +52,16 @@ permalink: /blog/
 
     .search-icon {
         position: absolute;
-        right: 25px;
+        right: 22px;
         top: 50%;
         transform: translateY(-50%);
-        font-size: 1.4rem;
+        font-size: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
         color: var(--sp-red);
         pointer-events: none;
+        font-family: 'Oswald', sans-serif;
     }
 
     .post-list-grid {
@@ -103,6 +107,15 @@ permalink: /blog/
         font-size: 0.95rem;
         line-height: 1.6;
         margin-bottom: 2rem;
+    }
+
+    .post-card-meta {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--sp-red);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-family: 'Oswald', sans-serif;
     }
 
     .read-more-label {
@@ -200,7 +213,7 @@ permalink: /blog/
 
         <div class="search-wrapper">
             <input type="text" id="search-input" placeholder="Search by topic (e.g. 'Beckham Law', 'NIE')..." onkeyup="handleSearch()">
-            <span class="search-icon">🔍</span>
+            <span class="search-icon" aria-hidden="true">Search</span>
         </div>
     </div>
 </div>
@@ -236,13 +249,14 @@ permalink: /blog/
                    data-tags="{{ post.tags | join: ',' | downcase }}"
                    data-search="{{ post.title | downcase }} {{ cleaned_excerpt | downcase }} {{ post.tags | join: ' ' | downcase }}"> 
                     
-                    <span style="font-size: 0.75rem; font-weight: 800; color: var(--gold-color); text-transform: uppercase; letter-spacing: 1px;">
-                        {{ post.date | date: "%B %Y" }}
+                    <span class="post-card-meta">
+                        {% assign card_tag = post.tags[0] | default: 'Guide' %}
+                        {{ card_tag }} · {{ post.date | date: "%b %Y" }}
                     </span>
 
                     <h2>{{ post.title | escape }}</h2>
                     <p>{{ cleaned_excerpt }}</p>
-                    <span class="read-more-label">Read Full Guide →</span>
+                    <span class="read-more-label">Read the guide</span>
                 </a>
 
             {% endfor %}
@@ -253,7 +267,6 @@ permalink: /blog/
         </div>
 
         <div id="no-results" class="center hidden-item" style="padding: 6rem 0;">
-            <div style="font-size: 3.5rem; margin-bottom: 1rem;">🔎</div>
             <h3 style="border: none; color: var(--text-primary);">No results found.</h3>
             <p style="color: var(--text-muted);">Try searching for a broader term or resetting the filters.</p>
             <button onclick="resetFilters()" class="btn" style="margin-top: 1.5rem; background: var(--sp-red); color: white; border: none; padding: 1rem 2rem;">Clear Search</button>
@@ -271,8 +284,8 @@ permalink: /blog/
     <div class="center" style="background: var(--text-primary); color: var(--bg-primary); padding: 5rem 2rem; border-radius: 30px; margin-bottom: 6rem;">
         <h2 style="color: var(--bg-primary) !important; border: none; font-size: 2.5rem; margin-top: 0;">Need specific legal advice?</h2>
         <p style="font-size: 1.2rem; opacity: 0.8; margin-bottom: 3rem; color: var(--bg-primary) !important;">Our specialists can help you navigate your specific case via a private call.</p>
-        <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ31hS3coGTV1kHmjpOWC_aAD_C96OHnWM84Ts_Nzi1iEL-iO2hzdz2uru7KI_HkfBvOenuQV_L7?gv=true" class="btn" style="background: var(--sp-red); border: none; padding: 1.2rem 3.5rem; font-size: 1.1rem;">
-            Book a Free 15-Min Call
+        <a href="/contact/" class="btn" style="background: var(--sp-red); border: none; padding: 1.2rem 3.5rem; font-size: 1.1rem;">
+            Contact JUROSpain
         </a>
     </div>
 </div>

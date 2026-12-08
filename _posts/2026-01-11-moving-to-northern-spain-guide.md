@@ -43,16 +43,6 @@ One of the primary drivers for moving north in 2026 is the price of real estate.
 3. **Public Transport:** While the cities are well-connected, living in the rural valleys of the Picos de Europa requires a car.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Is Northern Spain a good place for the Digital Nomad Visa?
 Absolutely. While the community is smaller than in Málaga, the fiber-optic rollout in Gijón and Santander is excellent. The "North Nomad" community is growing, and you will find less competition for coworking desks and short-term rentals.
 

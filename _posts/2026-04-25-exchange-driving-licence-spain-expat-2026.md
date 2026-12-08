@@ -175,16 +175,6 @@ EU and EEA citizens (France, Germany, Ireland, the Netherlands, and all other me
 
 ## FAQs
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>
-
 ## Related Guides
 
 - [How to Get Your NIE in Spain (2026 Guide)](/guides/nie-number-spain/)

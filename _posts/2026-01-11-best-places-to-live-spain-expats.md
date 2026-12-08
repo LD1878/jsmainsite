@@ -55,16 +55,6 @@ A new 2026 trend is the "Climate Relocation." We are seeing an increase in high-
 While the "expat bubble" is smaller here, the infrastructure is elite. The Basque Country, in particular, offers a unique fiscal regime (Concierto Económico) that can be highly advantageous for certain corporate structures. If you find the heat of the south prohibitive, the north provides a sophisticated, high-service alternative with significantly lower tourist density.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I live in one region and have my business in another?
 Yes. You can reside in Valencia while your company is registered in Madrid. However, your personal income tax (IRPF) and Wealth Tax will be governed by the laws of the region where you spend more than 183 days per year.
 

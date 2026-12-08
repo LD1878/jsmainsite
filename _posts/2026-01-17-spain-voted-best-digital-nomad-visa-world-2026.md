@@ -82,12 +82,3 @@ You can spend your first 3 months in Spain stressed about paperwork, or you can 
 
 **Which start do you want?**
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

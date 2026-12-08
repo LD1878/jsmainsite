@@ -60,16 +60,6 @@ As an autónomo, you act as a tax collector for the Spanish state. You must mana
 While VeriFactu handles the *security* of your invoices, the **Ley Crea y Crece** (Create and Grow Law) governs the *format*. By late 2026, all B2B (Business to Business) transactions in Spain must be done using "structured" electronic invoices (FacturaE or XML). A simple PDF will no longer be legally sufficient for transactions between two Spanish companies.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I be an autónomo if I have a full-time job (Pluriactividad)?
 Yes. If you are already employed and paying into the General Social Security regime, you are eligible for a 50% reduction in your autónomo quotas for the first 18 months, followed by a 25% reduction for the next 18 months.
 

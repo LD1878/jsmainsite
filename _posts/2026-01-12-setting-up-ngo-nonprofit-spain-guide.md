@@ -72,16 +72,6 @@ If you are moving to Spain to run your NGO, your visa path depends on your salar
 * **Professional Staff:** If the NGO is hiring you, the organization must apply for a **Work Permit for Highly Qualified Professionals**, showing that the position requires specialized expertise and offers a salary above the national threshold.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can an NGO in Spain hire foreign staff?
 Yes. A Spanish NGO can sponsor work visas just like a commercial company. In 2026, the process is managed through the UGE-CE if the NGO is of a certain size or the role is highly specialized.
 

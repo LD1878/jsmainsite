@@ -504,39 +504,4 @@ The telework articles give you a one-year visa, a three-year permit and two-year
 
 There is no single EU digital-nomad visa. Each country runs its own scheme.
 
-## FAQs
-
-**What is the minimum income for Spain's Digital Nomad Visa in 2026?**  
-UGE-CE measures resources against SMI, not IPREM. Real Decreto 126/2026 sets SMI at €1,221 a month. The holder must show 200% of SMI (€2,442 a month). The first family member adds 75% of SMI (€915.75). Each further member adds 25% of SMI (€305.25).
-
-**What SMI figure does UGE-CE use in 2026?**  
-Real Decreto 126/2026 sets SMI at €1,221 a month. UGE-CE asks for 200% of SMI for the holder (€2,442), 75% of SMI for the first family member, and 25% of SMI for each additional member.
-
-**What is the best way to get a Digital Nomad visa for Spain in 2026?**  
-Apply at the consulate if you are abroad (one-year visa). Apply to UGE-CE if you are already in Spain legally (permit of up to three years). The substance of the file is the same. The first card is not.
-
-**Should I apply at the consulate or through the UGE?**  
-Consulate if you are outside Spain. UGE-CE if you are already here legally. UGE-CE has a 20-day decision window.
-
-**Can I work for Spanish clients with a Digital Nomad Visa?**  
-Yes, but Spanish clients cannot account for more than 20% of your total income. The majority of your work must come from non-Spanish sources.
-
-**How long does the Digital Nomad Visa last?**  
-The initial visa is valid for one year. You can then renew it for up to three years, and potentially extend for two more years, totaling five years of residence.
-
-**What does Ley 14/2013 say about length?**  
-Visa: up to one year. Permit: up to three years. Renewals: two years. Apply for the permit in the 60 days before the visa expires.
-
-**Do digital nomads pay Spanish taxes?**  
-If you spend more than 183 days per year in Spain, you become a Spanish tax resident. However, the Beckham Law may allow you to pay a flat 24% rate on Spanish income for the first six years.
-
-**How long does processing take?**  
-UGE-CE: up to 20 days on a complete residence file. Consulates: 20-60 days in this guide, plus the wait for an appointment. The TIE is a separate police appointment.
-
-**Can my spouse work on a family Digital Nomad card?**  
-Usually yes. The spouse TIE typically carries work authorisation. They can take a Spanish job, register as autónomo, or keep remote work.
-
-**Do I need a Certificate of Coverage?**  
-Employees from countries with a totalization agreement (US, UK, Canada) usually do. If SSA or the home authority refuses, the file often fails unless you register in Spain instead.
-
 Compare this route with the [Non-Lucrative Visa](/guides/spain-non-lucrative-visa-2026/) if you will not work, or read [NLV vs Digital Nomad Visa](/guides/nlv-vs-digital-nomad-visa-spain/) if you are choosing between them.

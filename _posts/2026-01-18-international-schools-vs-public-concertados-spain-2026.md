@@ -90,12 +90,3 @@ We see too many families panic in September. Here is the playbook for 2026:
 
 Don't let the "Free" price tag blind you to the logistics. In Spain, you either pay with **money** (International School) or you pay with **planning** (Public School).
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

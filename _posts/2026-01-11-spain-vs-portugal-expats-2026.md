@@ -57,16 +57,6 @@ Relocating is a high-stakes legal transition. At JuroSpain, we act as your **Pro
 While a traditional lawyer might only handle the application, we manage the **"First 90 Days"** ensuring you have a bank account, a NIE, and a functioning digital signature from day one.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I hold residency in both Spain and Portugal?
 No. You can only be a tax resident in one EU country at a time. Spending more than 183 days in either country will trigger tax residency.
 

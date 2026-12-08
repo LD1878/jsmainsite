@@ -61,16 +61,6 @@ Once signed, your lawyer must physically notify the previous attorney. For high-
 For any POA signed outside a Spanish Consulate, the Hague Apostille is non-negotiable. This is a stamped certificate attached to your document that verifies the notary’s signature is legitimate for international use. In 2026, many countries have moved to "e-Apostilles," but you must ensure the Spanish Land Registry in your specific region accepts the digital version, as some still require the physical paper seal.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can my spouse and I sign one joint Power of Attorney?
 Yes. If you are buying a property together, you can both appear on a single POA document to authorize the same representative. This reduces your notary and apostille costs by half.
 

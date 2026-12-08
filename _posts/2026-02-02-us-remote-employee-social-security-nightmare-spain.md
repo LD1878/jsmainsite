@@ -95,12 +95,3 @@ Stop fighting the bureaucracy. If your HR department is hesitating, offer them t
 
 Which lane do you want to be in?
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

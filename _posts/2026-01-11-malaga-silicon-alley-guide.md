@@ -36,16 +36,6 @@ The local government launched Málaga WorkBay to specifically target the "brain 
 4. **Pedregalejo:** Popular with nomads who prefer a "work-from-the-beach" lifestyle in a more traditional, local setting.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I get a residency discount on Málaga coworking spaces?
 Many spaces offered through the WorkBay network provide a "new resident" discount. You typically need to show your TIE or your Empadronamiento certificate to qualify for these localized professional rates.
 

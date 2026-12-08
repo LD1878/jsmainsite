@@ -127,16 +127,6 @@ All foreign public documents require apostille or legalisation and sworn Spanish
 
 ## FAQs
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>
-
 Need a clear timeline for your specific documents and region? [Book a 30-minute strategy call with JuroSpain](/contact/) and we will map the exact sequence.
 
 ---

@@ -38,16 +38,6 @@ The provinces of Álava, Bizkaia, and Gipuzcoa offer a distinct advantage for en
 In 2026, inheritance and gift tax (Impuesto sobre Sucesiones y Donaciones) remains a regional matter. Madrid and Andalusia offer a 99% relief for Group I and II heirs (spouses and children). This means that for the vast majority of expat families, moving to these regions effectively eliminates the fear of double taxation on inherited assets. In contrast, moving to Asturias or certain parts of Northern Spain can result in significantly higher inheritance costs.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I live in Madrid but pay taxes in Andalusia?
 No. You must pay taxes in the region where you have your habitual residence. This is generally defined as the place where you spend more than 183 days per year. The Spanish Tax Agency uses utility bills, school records, and bank transactions to verify your actual place of residence.
 

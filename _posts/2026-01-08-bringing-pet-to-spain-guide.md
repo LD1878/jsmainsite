@@ -52,16 +52,6 @@ If your dog belongs to a breed classified as "Potentially Dangerous" (PPP), such
 Your foreign microchip is not automatically linked to the Spanish system. Once you arrive and have your NIE or residency card, you must visit a local veterinarian to register your pet in the regional database (such as AIAC in Catalonia or RAIA in Andalusia). This ensures that if your pet is lost, they can be identified and returned to you via the national REIAC network.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Does Spain require a pet quarantine?
 No. As long as your pet meets all the microchip, vaccine, and health certificate requirements, there is no mandatory quarantine period.
 

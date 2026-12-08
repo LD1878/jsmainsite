@@ -14,6 +14,12 @@ faqs:
     answer: "Yes. Once you transition to the standard regime, your worldwide income including dividends from foreign accounts, rental income from abroad, and capital gains is subject to Spanish progressive tax rates."
   - question: "Do I need to file Modelo 720 after the Beckham Law ends?"
     answer: "Yes. One of the biggest changes in Year 7 is the mandatory filing of Modelo 720. You must declare all foreign assets (bank accounts, real estate, and investments) exceeding €50,000 per category."
+  - question: "Can I extend the Beckham Law for a few more years?"
+    answer: "No. The law is strictly limited to the year of arrival plus five years. There are no extensions, regardless of professional status or investment level."
+  - question: "Does Year 7 affect my residency status?"
+    answer: "No. Your right to live in Spain (your TIE or residency permit) is separate from your tax regime. You can remain a legal resident while transitioning to the standard tax system."
+  - question: "What happens if I forget to file Modelo 720 in Year 7?"
+    answer: "Penalties remain significant even after the European Court of Justice reduced the old fine regime. Failure to file can lead to audits and fines starting at €300 per missing asset category."
 ---
 
 ## Surviving the "Year 7 Cliff" in 2026
@@ -56,26 +62,4 @@ To prepare for Year 7, we recommend three specific tactical shifts during your s
 * **Pension Review:** Understand how your foreign pension will be taxed. Unlike some countries, Spain treats most private pensions as regular income, not capital gains.
 * **Family Tax Splitting:** If you are married, Year 7 allows for "Joint Filing" (Declaración Conjunta). This can be beneficial if one spouse has a significantly lower income, a benefit that was not available under the Beckham Law.
 
-<hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
-### Can I extend the Beckham Law for a few more years?
-No. The law is strictly limited to the year of arrival plus five years. There are no extensions available, regardless of your professional status or investment level.
-
-### Does Year 7 affect my residency status?
-No. Your right to live in Spain (your TIE or residency permit) is separate from your tax regime. You can remain a legal resident while transitioning to the standard tax system.
-
-### What happens if I forget to file Modelo 720 in Year 7?
-While the European Court of Justice forced Spain to reduce the massive fines for Modelo 720 errors, the penalties are still significant. Failure to file can lead to audits and fines starting at €300 per missing asset category.
-
----
-
-The Year 7 transition is the single most expensive day in an expat's lifecycle. To model your post-Beckham tax liability and protect your global assets, book a 2026 Tax Transition Audit with our experts today.
+The Year 7 transition is the most expensive day in an expat tax calendar. Model the post-Beckham bill before 1 January of year 7. File with JUROSpain on the [Beckham Law filing page](/services/beckham-law/) if you are still inside the six-year clock.

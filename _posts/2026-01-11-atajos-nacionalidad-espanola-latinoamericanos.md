@@ -57,16 +57,6 @@ En 2026, la solicitud se presenta exclusivamente de forma telemática. Los docum
 A diferencia de otros ciudadanos, los latinoamericanos no tienen que firmar una cláusula de renuncia a su nacionalidad anterior. Esto le permite viajar con ambos pasaportes y mantener sus derechos de propiedad y herencia en su país de origen, mientras disfruta de la libertad de movimiento y trabajo en los 27 países de la Unión Europea.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### ¿Puedo solicitar la nacionalidad si estoy con arraigo?
 Sí. Una vez que obtiene su tarjeta de residencia por arraigo (laboral, social o para la formación), el tiempo empieza a contar. Sin embargo, los años previos que pasó en situación irregular no cuentan para el plazo de los dos años.
 

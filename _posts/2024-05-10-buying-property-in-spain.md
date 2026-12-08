@@ -134,14 +134,6 @@ Owning property in Spain entails recurring responsibilities:
 -   **Neglecting wills.** If you plan to own long term, create a Spanish will to streamline inheritance for heirs.
 
 ## Frequently Asked Questions (FAQ)
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### How long does the buying process take?
 
 The buying process typically takes **4–6 weeks** without a mortgage. With financing, allow **8–12 weeks** to accommodate bank valuations and underwriting.

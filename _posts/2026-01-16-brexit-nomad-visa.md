@@ -49,12 +49,3 @@ Paying a lawyer seems expensive until you calculate the cost of a rejection:
 Investing in a proper case review is not just a legal fee; it is an insurance policy against the bureaucracy.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}

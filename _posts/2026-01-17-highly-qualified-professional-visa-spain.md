@@ -88,12 +88,3 @@ Don't let a slow visa kill a fast career move.
 
 ### Are you ready to start the clock?
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

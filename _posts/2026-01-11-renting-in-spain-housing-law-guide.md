@@ -52,16 +52,6 @@ In 2026, the law limits the amount of "extra" security a landlord can ask for:
 For expats without a Spanish work history, landlords often request an *Aval Bancario*. This is a bank guarantee where a Spanish bank "freezes" 6 to 12 months of rent in your account to guarantee payment. While common, it is a significant cash-flow hurdle. In 2026, many savvy expats are using **Rental Insurance (Seguro de Impago)** as an alternative, which is often cheaper and more flexible.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can a landlord refuse to rent to me because I am a foreigner?
 Direct discrimination is illegal, but landlords often ask for "financial stability" (Spanish payslips). If you are on a Digital Nomad Visa, providing your apostilled foreign contract and a few months of bank statements is usually sufficient to prove solvency in 2026.
 

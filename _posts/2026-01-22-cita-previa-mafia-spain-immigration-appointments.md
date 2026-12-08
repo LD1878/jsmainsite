@@ -86,12 +86,3 @@ If you are trying to file your visa papers by hunting for a 'Cita Previa', you a
 
 Let us use our **Professional Digital Access** to file for you today. The only appointment you should worry about is your dinner reservation to celebrate.
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

@@ -46,16 +46,6 @@ The main applicant must show 400% of the IPREM. For 2026, we recommend showing a
 Regardless of the path chosen, all these alternatives lead to permanent residency after five years of legal stay. To maintain your status, you must spend at least 183 days per year in Spain. This is a significant change from the old Golden Visa, which only required one visit per year. If you intend to spend less time in Spain, you may need to consult with us regarding specific tax residency implications.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I still apply for the Golden Visa if I bought property before the law changed?
 If you completed your property purchase and submitted your initial application before the 2025 cutoff, your rights are generally protected. However, renewals now face stricter scrutiny regarding the continued maintenance of the investment.
 

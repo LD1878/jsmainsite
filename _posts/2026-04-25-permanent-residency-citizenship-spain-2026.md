@@ -194,16 +194,6 @@ Based on JuroSpain's caseload, the most frequent grounds for citizenship rejecti
 
 ## FAQs
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>
-
 ## Related Guides
 
 - [Renewing the Non-Lucrative Visa in Spain: 2026 Guide](/guides/spain-non-lucrative-visa-2026/)

@@ -79,12 +79,3 @@ If you are currently an **employee**, this is yet another reason to switch to a 
 
 Do not let a diagnosis stop your relocation. The Spanish system is one of the best in the world you just need the right key to open the door.
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

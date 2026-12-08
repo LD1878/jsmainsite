@@ -88,12 +88,3 @@ Choose the speed, safety, and integrated strategy of **JuroSpain**.
 
 ### ready to secure your residency?
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

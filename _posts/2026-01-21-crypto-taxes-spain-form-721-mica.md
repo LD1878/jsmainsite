@@ -74,12 +74,3 @@ A tech executive on the Beckham Law earning €200k/year reports nothing.
 2.  **Don't hide:** If you are a standard tax resident, file the 721. The fine for not filing is far worse than the headache of filing.
 3.  **Get the Beckham Law:** If you are still within your first 6 months of arriving, apply for the Beckham Law immediately. It is the only way to keep your crypto truly private.
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

@@ -77,12 +77,3 @@ Don't choose your city based on old advice.
 
 The Beckham Law is not just about income tax anymore. In 2026, it is primarily a **Wealth Tax Shield**.
 
-<div class="faq-section">
-  <h3>Frequently Asked Questions</h3>
-  {% for item in page.faqs %}
-    <details>
-      <summary>{{ item.question }}</summary>
-      <p>{{ item.answer }}</p>
-    </details>
-  {% endfor %}
-</div>

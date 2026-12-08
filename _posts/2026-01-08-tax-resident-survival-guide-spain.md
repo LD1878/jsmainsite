@@ -51,16 +51,6 @@ To protect your global portfolio, consider these three tactical steps:
 3. **Asset Valuation:** Before moving, obtain formal valuations of your foreign properties and businesses. These values serve as your "cost basis" for future capital gains calculations in the eyes of the Spanish Tax Agency.
 
 <hr>
-
-## FAQs
-
-{% for item in page.faqs %}
-<details class="service-faq">
-    <summary>{{ item.question }}</summary>
-    <p>{{ item.answer }}</p>
-</details>
-{% endfor %}
-
 ### Can I apply for the Beckham Law if I am self-employed?
 As of 2026, most freelancers cannot apply unless they hold a Digital Nomad Visa or are working as a highly qualified professional for a registered startup. Traditional "autónomos" are generally excluded from this flat-rate benefit.
 
