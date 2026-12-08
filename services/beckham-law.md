@@ -149,7 +149,7 @@ permalink: /services/beckham-law/
         <p class="section-subtitle" style="margin-bottom: 2.5rem;">
             JUROSpain files Modelo 149 for people who already qualify. The legal explanation of who is in and who is out is the <a href="/guides/beckham-law-spain-2026-guide/" style="color: var(--sp-red); font-weight: 700;">Beckham Law who qualifies</a> page.
         </p>
-        <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Check the six-month window</a>
+        <a href="/contact/" class="premium-cta">Contact JUROSpain</a>
     </div>
 </div>
 
@@ -274,7 +274,7 @@ permalink: /services/beckham-law/
             <li>AEAT's stated window for the accreditation document is ten business days if the communication is in order.</li>
         </ol>
         <p style="color: var(--text-muted); margin-top: 1.5rem;">
-            Fees follow the same pattern as our other filings: a fixed quote, not an invented price on this page. See <a href="/pricing/" style="color: var(--sp-red); font-weight: 700;">JUROSpain pricing</a> and book the call for a Beckham Law quote.
+            Fees follow the same pattern as our other filings: a fixed quote, not an invented price on this page. See <a href="/pricing/" style="color: var(--sp-red); font-weight: 700;">JUROSpain pricing</a>, then <a href="/contact/" style="color: var(--sp-red); font-weight: 700;">contact JUROSpain</a> for a Beckham Law quote.
         </p>
     </div>
 
@@ -306,9 +306,9 @@ permalink: /services/beckham-law/
     <div class="center" style="margin: 4rem 0 6rem; padding: 4rem; background: var(--bg-secondary); border-radius: 20px; border: 1px solid var(--border-light);">
         <h2 style="margin-top: 0; color: var(--text-primary); font-size: 2.5rem; font-family: 'Oswald';">File the option on time</h2>
         <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem;">
-            Read <a href="/guides/beckham-law-spain-2026-guide/" style="color: var(--sp-red); font-weight: 700;">Beckham Law who qualifies</a> first if you are still mapping the category. Book a call if you already know you need Modelo 149.
+            Read <a href="/guides/beckham-law-spain-2026-guide/" style="color: var(--sp-red); font-weight: 700;">Beckham Law who qualifies</a> first if you are still mapping the category. Use the contact page if you already know you need Modelo 149.
         </p>
-        <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Book the filing call</a>
+        <a href="/contact/" class="premium-cta">Contact JUROSpain</a>
     </div>
 
 </div>

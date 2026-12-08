@@ -246,7 +246,7 @@ permalink: /services/digital-nomad-visa/
             <a href="/guides/spain-digital-nomad-visa-2026/" style="color: var(--sp-red); font-weight: 700;">2026 rules, income floor, and documents</a>
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-            <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Check Your Eligibility</a>
+            <a href="/contact/" class="premium-cta">Check Your Eligibility</a>
         </div>
     </div>
 </div>
@@ -414,7 +414,7 @@ permalink: /services/digital-nomad-visa/
         <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem;">
             Secure your 3-year residency with a fixed-fee partner.
         </p>
-        <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Start Application</a>
+        <a href="/contact/" class="premium-cta">Start Application</a>
     </div>
 
 </div>

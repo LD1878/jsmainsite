@@ -222,7 +222,7 @@ permalink: /services/real-estate/
             The agent works for the seller. We work for <strong>you</strong>. Our forensic "Due Diligence" audit ensures your Spanish dream home doesn't become a legal nightmare.
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center;">
-            <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Get Conveyancing Quote</a>
+            <a href="/contact/" class="premium-cta">Get Conveyancing Quote</a>
         </div>
     </div>
 </div>
@@ -386,7 +386,7 @@ permalink: /services/real-estate/
             <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem;">
                 Don't sign a single paper until a lawyer has read it.
             </p>
-            <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Book Property Consultation</a>
+            <a href="/contact/" class="premium-cta">Book Property Consultation</a>
         </div>
 
     </main>

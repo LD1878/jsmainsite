@@ -155,7 +155,7 @@ permalink: /services/relocation/
             The visa is just the paperwork. The real challenge is setting up a life. We handle schools, banking, and bureaucracy so you land running.
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center;">
-            <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Book Strategy Call</a>
+            <a href="/contact/" class="premium-cta">Book Strategy Call</a>
         </div>
     </div>
 </div>
@@ -236,7 +236,7 @@ permalink: /services/relocation/
             <p style="font-size: 1.25rem; margin: 2rem 0; opacity: 0.9; color: var(--bg-primary);">
                 Finding the right school is often the #1 stressor. We provide a tailored report of International (IB), British, and Concertado schools in your target area. We even schedule the tours.
             </p>
-            <a href="https://app.cal.eu/jurospain/30min" class="btn" style="background: var(--bg-primary); color: var(--text-primary); border: none;">Request School Guide</a>
+            <a href="/contact/" class="btn" style="background: var(--bg-primary); color: var(--text-primary); border: none;">Request School Guide</a>
         </div>
     </div>
 
@@ -264,7 +264,7 @@ permalink: /services/relocation/
         <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 2rem;">
             Turn your move into a checklist, not a crisis.
         </p>
-        <a href="https://app.cal.eu/jurospain/30min" class="premium-cta">Get Your Custom Quote</a>
+        <a href="/contact/" class="premium-cta">Get Your Custom Quote</a>
     </div>
 
 </div>
