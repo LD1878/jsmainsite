@@ -8,7 +8,8 @@ body_class: page-about
 
 <style>
     .page-about main { padding: 0; }
-    .page-about .container { max-width: 1120px; }
+    .page-about .container { max-width: 1140px; }
+    .page-about .site-footer { margin-top: 0; }
 
     /* Bands */
     .about-band {
@@ -18,7 +19,7 @@ body_class: page-about
         --ab-accent: var(--sp-red);
         background: var(--bg-primary);
         color: var(--ab-fg);
-        padding-block: clamp(3.5rem, 8vw, 6rem);
+        padding: clamp(3.5rem, 8vw, 6rem) 0;
     }
     .about-band--tint { background: var(--bg-secondary); }
     .about-band--yellow {
@@ -26,13 +27,13 @@ body_class: page-about
         --ab-fg-soft: #111;
         --ab-rule: rgba(17, 17, 17, 0.35);
         --ab-accent: #111;
-        background: var(--yellow, #FFCC00);
+        background: var(--yellow);
     }
     .about-band--ink {
         --ab-fg: #fff;
         --ab-fg-soft: rgba(255, 255, 255, 0.84);
         --ab-rule: rgba(255, 255, 255, 0.24);
-        background: var(--black, #111);
+        background: var(--black);
     }
     .about-band--red {
         --ab-fg: #fff;
@@ -46,8 +47,11 @@ body_class: page-about
         border-top: 1px solid var(--ab-rule);
         padding-top: clamp(3.5rem, 8vw, 6rem);
     }
-    .about-hero { border-top: 8px solid var(--sp-red); }
-    #how-we-work { scroll-margin-top: 6rem; }
+    .about-hero {
+        border-top: 8px solid var(--sp-red);
+        padding: 5rem 0 4.5rem;
+    }
+    #how-we-work { scroll-margin-top: 110px; }
 
     /* Layout */
     .about-row {
@@ -57,30 +61,33 @@ body_class: page-about
         align-items: start;
     }
 
-    /* Type */
-    .about-h1,
-    .about-h2,
-    .about-h3 {
-        font-family: 'Oswald', sans-serif;
+    /* Type: resets the global h1 (centred, red) and h2 (gold underline, 3rem top margin) */
+    .page-about .about-h1,
+    .page-about .about-h2,
+    .page-about .about-h3 {
+        font-family: var(--sp-font-heavy);
         color: inherit;
+        text-align: left;
+        border-bottom: 0;
+        padding-bottom: 0;
         text-wrap: balance;
     }
-    .about-h1 {
-        font-size: clamp(2.25rem, 5.4vw, 4.25rem);
-        line-height: 1.04;
+    .page-about .about-h1 {
+        font-size: clamp(2.4rem, 5vw, 4.25rem);
+        line-height: 1.08;
         letter-spacing: -0.02em;
         text-transform: uppercase;
-        max-width: 21ch;
+        max-width: 20ch;
         margin: 0 0 1.5rem;
     }
-    .about-h2 {
+    .page-about .about-h2 {
         font-size: clamp(1.75rem, 3.4vw, 2.6rem);
         line-height: 1.1;
         letter-spacing: -0.01em;
         text-transform: uppercase;
         margin: 0 0 1.25rem;
     }
-    .about-h3 {
+    .page-about .about-h3 {
         font-size: 1.25rem;
         font-weight: 600;
         line-height: 1.25;
@@ -90,66 +97,62 @@ body_class: page-about
     .about-copy {
         color: var(--ab-fg-soft);
         line-height: 1.7;
-        max-width: 38rem;
+        max-width: 40rem;
         margin: 0 0 1.25rem;
     }
     .about-lead { font-size: 1.25rem; }
-    .about-copy { font-size: 1.125rem; }
+    .about-copy { font-size: 1.15rem; }
+    .about-hero .about-lead,
     .about-copy:last-child { margin-bottom: 0; }
     .about-band abbr { text-decoration: none; }
-    .about-sr {
+    .page-about .about-sr {
         position: absolute;
         width: 1px;
         height: 1px;
+        margin: -1px;
+        padding: 0;
+        border: 0;
         overflow: hidden;
         clip-path: inset(50%);
         white-space: nowrap;
     }
-    .about-band a:focus-visible {
-        outline: 3px solid currentColor;
-        outline-offset: 3px;
-    }
 
-    /* Breadcrumb */
-    .about-crumbs ol {
-        display: flex;
-        gap: 0.5rem;
-        list-style: none;
-        margin: 0 0 2rem;
-        padding: 0;
-        font-size: 0.9rem;
-        color: var(--ab-fg-soft);
-    }
-    .about-crumbs li + li::before {
-        content: "/";
-        margin-right: 0.5rem;
-    }
-    .about-crumbs a { color: inherit; }
-
-    /* Buttons */
+    /* Buttons: look comes from the global .btn / .btn-outline */
     .about-actions {
         display: flex;
         flex-wrap: wrap;
         gap: 0.75rem;
-        margin-top: 1.75rem;
+        margin-top: 2rem;
     }
-    .about-actions .btn,
-    .about-actions .btn-outline {
+    .about-actions .btn {
         display: inline-flex;
         align-items: center;
         justify-content: center;
         min-height: 3rem;
-        padding: 0.75rem 1.5rem;
-        line-height: 1.2;
         text-align: center;
     }
-    .about-band--red .btn {
-        background: #fff;
-        color: var(--sp-red);
+    /* Yellow band: black button, as on the homepage */
+    .page-about .about-band--yellow .btn,
+    .page-about .about-band--yellow .btn:hover {
+        background: #111;
+        border-color: #111;
+        box-shadow: none;
     }
-    .about-band--red .btn-outline {
+    /* Red band: the global !important colours would be white-on-white and red-on-red */
+    .page-about .about-band--red .btn:not(.btn-outline),
+    .page-about .about-band--red .btn:not(.btn-outline):hover {
+        background: #fff;
+        color: var(--sp-red) !important;
         border-color: #fff;
-        color: #fff;
+        box-shadow: none;
+    }
+    .page-about .about-band--red .btn-outline {
+        color: #fff !important;
+        border-color: #fff !important;
+    }
+    .page-about .about-band--red .btn-outline:hover {
+        background-color: #fff !important;
+        color: var(--sp-red) !important;
     }
 
     /* Hero steps */
@@ -157,22 +160,22 @@ body_class: page-about
         counter-reset: step;
         display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 0 1.5rem;
+        gap: 0 2rem;
         list-style: none;
-        margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+        margin: 4rem 0 0;
         padding: 0;
     }
     .about-steps li {
         counter-increment: step;
         border-top: 2px solid var(--ab-fg);
-        padding-top: 1rem;
+        padding-top: 1.25rem;
     }
     .about-steps li::before {
         content: counter(step);
         display: block;
-        font: 600 2rem/1 'Oswald', sans-serif;
+        font: 700 2rem/1 var(--sp-font-heavy);
         color: var(--ab-accent);
-        margin-bottom: 0.75rem;
+        margin-bottom: 0.9rem;
     }
     .about-steps p {
         margin: 0;
@@ -234,10 +237,10 @@ body_class: page-about
     .about-compare__pane {
         padding: 1.75rem;
         border: 1px solid var(--ab-rule);
-        border-radius: 4px;
+        border-radius: var(--sp-radius);
     }
     .about-compare__pane--ours {
-        background: var(--yellow, #FFCC00);
+        background: var(--yellow);
         border-color: transparent;
         color: #111;
     }
@@ -268,7 +271,7 @@ body_class: page-about
         grid-template-columns: repeat(2, minmax(0, 1fr));
         margin-top: 2rem;
         border: 1px solid var(--ab-rule);
-        border-radius: 4px;
+        border-radius: var(--sp-radius);
     }
     .about-lanes > div { padding: 1.5rem; }
     .about-lanes > div + div { border-left: 1px solid var(--ab-rule); }
@@ -279,20 +282,22 @@ body_class: page-about
     }
 
     /* Small screens */
-    @media (max-width: 860px) {
+    @media (max-width: 900px) {
+        .about-hero { padding: 3.5rem 0; }
+        .page-about .about-h1 { max-width: none; }
         .about-row,
         .about-terms,
         .about-compare { grid-template-columns: 1fr; }
-        .about-h1 { max-width: none; }
         .about-steps {
             grid-template-columns: 1fr;
             gap: 0;
+            margin-top: 3rem;
         }
         .about-steps li {
             display: grid;
             grid-template-columns: 2.5rem 1fr;
             column-gap: 0.75rem;
-            padding-bottom: 1.25rem;
+            padding-bottom: 1.5rem;
         }
         .about-steps li::before {
             grid-row: 1 / span 2;
@@ -307,8 +312,7 @@ body_class: page-about
             border-left: 0;
             border-top: 1px solid var(--ab-rule);
         }
-        .about-actions .btn,
-        .about-actions .btn-outline { flex: 1 1 100%; }
+        .about-actions .btn { flex: 1 1 100%; }
     }
 </style>
 
@@ -364,19 +368,12 @@ body_class: page-about
 
 <section class="about-band about-band--tint about-hero" aria-labelledby="about-title">
 <div class="container">
-  <nav class="about-crumbs" aria-label="Breadcrumb">
-    <ol>
-      <li><a href="/">Home</a></li>
-      <li aria-current="page">About</li>
-    </ol>
-  </nav>
-
   <h1 class="about-h1" id="about-title">JUROSpain. English-speaking legal work for people moving to Spain.</h1>
   <p class="about-lead">Every case is different, so we start from yours. We have spent years on this work, in English, with legal people inside the firm rather than a shop that only passes leads.</p>
 
   <div class="about-actions">
     <a href="/contact/" class="btn">Contact JUROSpain</a>
-    <a href="/pricing/" class="btn-outline">See pricing</a>
+    <a href="/pricing/" class="btn btn-outline">See pricing</a>
   </div>
 
   <h2 class="about-sr">How a case starts</h2>
@@ -518,7 +515,7 @@ body_class: page-about
       <p class="about-copy">Nationality is not a filter. The case is. Two Americans will not have the same facts. Two neighbours will not have the same tax year. We price the work in front of you, then do that work.</p>
       <div class="about-actions">
         <a href="/contact/" class="btn">Contact JUROSpain</a>
-        <a href="/services/" class="btn-outline">See services</a>
+        <a href="/services/" class="btn btn-outline">See services</a>
       </div>
     </div>
   </div>
@@ -533,7 +530,7 @@ body_class: page-about
       <p class="about-copy">The guides stay free. The quote stays visible. Extra services stay on request.</p>
       <div class="about-actions">
         <a href="/contact/" class="btn">Contact JUROSpain</a>
-        <a href="/guides/beckham-law-spain-2026-guide/" class="btn-outline">Read the Beckham Law guide</a>
+        <a href="/guides/beckham-law-spain-2026-guide/" class="btn btn-outline">Read the Beckham Law guide</a>
       </div>
     </div>
   </div>
