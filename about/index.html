@@ -1,316 +1,541 @@
-/* About page only. Built on the site tokens; each band sets three local
-   tokens (--ab-fg, --ab-fg-soft, --ab-rule) and everything inside inherits. */
+---
+layout: default
+title: "About JUROSpain | Spain Visa, Tax & Property Help in English"
+description: "JUROSpain handles visas, Beckham Law and property for people moving to Spain, in English. Fixed fees quoted before we start. Guides cite the BOE and AEAT."
+permalink: /about/
+body_class: page-about
+---
 
-.page-about main { padding: 0; }
-.page-about .container { max-width: 1120px; }
+<style>
+    .page-about main { padding: 0; }
+    .page-about .container { max-width: 1120px; }
 
-/* ---------- Bands ---------- */
-.about-band {
-  --ab-fg: var(--text-primary);
-  --ab-fg-soft: var(--text-muted);
-  --ab-rule: var(--border-light);
-  --ab-accent: var(--sp-red);
-  background: var(--bg-primary);
-  color: var(--ab-fg);
-  padding-block: clamp(3.5rem, 8vw, 6rem);
-}
-.about-band--tint { background: var(--bg-secondary); }
-.about-band--yellow {
-  --ab-fg: #111;
-  --ab-fg-soft: #111;
-  --ab-rule: rgba(17, 17, 17, 0.35);
-  --ab-accent: #111;
-  background: var(--yellow, #FFCC00);
-}
-.about-band--ink {
-  --ab-fg: #fff;
-  --ab-fg-soft: rgba(255, 255, 255, 0.84);
-  --ab-rule: rgba(255, 255, 255, 0.24);
-  background: var(--black, #111);
-}
-.about-band--red {
-  --ab-fg: #fff;
-  --ab-fg-soft: #fff;
-  --ab-rule: rgba(255, 255, 255, 0.45);
-  --ab-accent: #fff;
-  background: var(--sp-red);
-}
-/* Same background as the band above: swap the gap for a rule. */
-.about-band--joined { padding-top: 0; }
-.about-band--joined .about-row {
-  border-top: 1px solid var(--ab-rule);
-  padding-top: clamp(3.5rem, 8vw, 6rem);
-}
-.about-hero { border-top: 8px solid var(--sp-red); }
-#how-we-work { scroll-margin-top: 6rem; }
+    /* Bands */
+    .about-band {
+        --ab-fg: var(--text-primary);
+        --ab-fg-soft: var(--text-muted);
+        --ab-rule: var(--border-light);
+        --ab-accent: var(--sp-red);
+        background: var(--bg-primary);
+        color: var(--ab-fg);
+        padding-block: clamp(3.5rem, 8vw, 6rem);
+    }
+    .about-band--tint { background: var(--bg-secondary); }
+    .about-band--yellow {
+        --ab-fg: #111;
+        --ab-fg-soft: #111;
+        --ab-rule: rgba(17, 17, 17, 0.35);
+        --ab-accent: #111;
+        background: var(--yellow, #FFCC00);
+    }
+    .about-band--ink {
+        --ab-fg: #fff;
+        --ab-fg-soft: rgba(255, 255, 255, 0.84);
+        --ab-rule: rgba(255, 255, 255, 0.24);
+        background: var(--black, #111);
+    }
+    .about-band--red {
+        --ab-fg: #fff;
+        --ab-fg-soft: #fff;
+        --ab-rule: rgba(255, 255, 255, 0.45);
+        --ab-accent: #fff;
+        background: var(--sp-red);
+    }
+    .about-band--joined { padding-top: 0; }
+    .about-band--joined .about-row {
+        border-top: 1px solid var(--ab-rule);
+        padding-top: clamp(3.5rem, 8vw, 6rem);
+    }
+    .about-hero { border-top: 8px solid var(--sp-red); }
+    #how-we-work { scroll-margin-top: 6rem; }
 
-/* ---------- Layout ---------- */
-.about-row {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: 1.5rem clamp(2rem, 6vw, 5.5rem);
-  align-items: start;
-}
+    /* Layout */
+    .about-row {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 1.5rem clamp(2rem, 6vw, 5.5rem);
+        align-items: start;
+    }
 
-/* ---------- Type ---------- */
-.about-h1,
-.about-h2,
-.about-h3 {
-  font-family: 'Oswald', sans-serif;
-  color: inherit;
-  text-wrap: balance;
-}
-.about-h1 {
-  font-size: clamp(2.25rem, 5.4vw, 4.25rem);
-  line-height: 1.04;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-  max-width: 21ch;
-  margin: 0 0 1.5rem;
-}
-.about-h2 {
-  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  margin: 0 0 1.25rem;
-}
-.about-h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.25;
-  margin: 0 0 0.5rem;
-}
-.about-lead,
-.about-copy {
-  color: var(--ab-fg-soft);
-  line-height: 1.7;
-  max-width: 38rem;
-  margin: 0 0 1.25rem;
-}
-.about-lead { font-size: 1.25rem; }
-.about-copy { font-size: 1.125rem; }
-.about-copy:last-child { margin-bottom: 0; }
-.about-band abbr { text-decoration: none; }
+    /* Type */
+    .about-h1,
+    .about-h2,
+    .about-h3 {
+        font-family: 'Oswald', sans-serif;
+        color: inherit;
+        text-wrap: balance;
+    }
+    .about-h1 {
+        font-size: clamp(2.25rem, 5.4vw, 4.25rem);
+        line-height: 1.04;
+        letter-spacing: -0.02em;
+        text-transform: uppercase;
+        max-width: 21ch;
+        margin: 0 0 1.5rem;
+    }
+    .about-h2 {
+        font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+        text-transform: uppercase;
+        margin: 0 0 1.25rem;
+    }
+    .about-h3 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        line-height: 1.25;
+        margin: 0 0 0.5rem;
+    }
+    .about-lead,
+    .about-copy {
+        color: var(--ab-fg-soft);
+        line-height: 1.7;
+        max-width: 38rem;
+        margin: 0 0 1.25rem;
+    }
+    .about-lead { font-size: 1.25rem; }
+    .about-copy { font-size: 1.125rem; }
+    .about-copy:last-child { margin-bottom: 0; }
+    .about-band abbr { text-decoration: none; }
+    .about-sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+    .about-band a:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 3px;
+    }
 
-.about-sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
+    /* Breadcrumb */
+    .about-crumbs ol {
+        display: flex;
+        gap: 0.5rem;
+        list-style: none;
+        margin: 0 0 2rem;
+        padding: 0;
+        font-size: 0.9rem;
+        color: var(--ab-fg-soft);
+    }
+    .about-crumbs li + li::before {
+        content: "/";
+        margin-right: 0.5rem;
+    }
+    .about-crumbs a { color: inherit; }
 
-.about-band a:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 3px;
-}
+    /* Buttons */
+    .about-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.75rem;
+    }
+    .about-actions .btn,
+    .about-actions .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3rem;
+        padding: 0.75rem 1.5rem;
+        line-height: 1.2;
+        text-align: center;
+    }
+    .about-band--red .btn {
+        background: #fff;
+        color: var(--sp-red);
+    }
+    .about-band--red .btn-outline {
+        border-color: #fff;
+        color: #fff;
+    }
 
-/* ---------- Breadcrumb ---------- */
-.about-crumbs ol {
-  display: flex;
-  gap: 0.5rem;
-  list-style: none;
-  margin: 0 0 2rem;
-  padding: 0;
-  font-size: 0.9rem;
-  color: var(--ab-fg-soft);
-}
-.about-crumbs li + li::before {
-  content: "/";
-  margin-right: 0.5rem;
-}
-.about-crumbs a { color: inherit; }
+    /* Hero steps */
+    .about-steps {
+        counter-reset: step;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0 1.5rem;
+        list-style: none;
+        margin: clamp(2.5rem, 6vw, 4rem) 0 0;
+        padding: 0;
+    }
+    .about-steps li {
+        counter-increment: step;
+        border-top: 2px solid var(--ab-fg);
+        padding-top: 1rem;
+    }
+    .about-steps li::before {
+        content: counter(step);
+        display: block;
+        font: 600 2rem/1 'Oswald', sans-serif;
+        color: var(--ab-accent);
+        margin-bottom: 0.75rem;
+    }
+    .about-steps p {
+        margin: 0;
+        line-height: 1.55;
+        color: var(--ab-fg-soft);
+    }
 
-/* ---------- Buttons (site .btn / .btn-outline, layout only) ---------- */
-.about-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.75rem;
-}
-.about-actions .btn,
-.about-actions .btn-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 3rem;
-  padding: 0.75rem 1.5rem;
-  line-height: 1.2;
-  text-align: center;
-}
-.about-band--red .btn {
-  background: #fff;
-  color: var(--sp-red);
-}
-.about-band--red .btn-outline {
-  border-color: #fff;
-  color: #fff;
-}
+    /* Pricing terms */
+    .about-terms {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem 1.5rem;
+        margin: clamp(2.5rem, 5vw, 3.5rem) 0 0;
+    }
+    .about-terms > div {
+        border-top: 2px solid var(--ab-fg);
+        padding-top: 1rem;
+    }
+    .about-terms dd {
+        margin: 0;
+        line-height: 1.6;
+    }
 
-/* ---------- Hero steps ---------- */
-.about-steps {
-  counter-reset: step;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0 1.5rem;
-  list-style: none;
-  margin: clamp(2.5rem, 6vw, 4rem) 0 0;
-  padding: 0;
-}
-.about-steps li {
-  counter-increment: step;
-  border-top: 2px solid var(--ab-fg);
-  padding-top: 1rem;
-}
-.about-steps li::before {
-  content: counter(step);
-  display: block;
-  font: 600 2rem/1 'Oswald', sans-serif;
-  color: var(--ab-accent);
-  margin-bottom: 0.75rem;
-}
-.about-steps p {
-  margin: 0;
-  line-height: 1.55;
-  color: var(--ab-fg-soft);
-}
+    /* Guide and service links */
+    .about-linkgroups {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem 1.5rem;
+    }
+    .about-links {
+        list-style: none;
+        margin: 0.75rem 0 0;
+        padding: 0;
+        border-top: 1px solid var(--ab-rule);
+    }
+    .about-links a {
+        display: flex;
+        align-items: center;
+        min-height: 3rem;
+        padding: 0.6rem 0;
+        border-bottom: 1px solid var(--ab-rule);
+        color: inherit;
+        font-weight: 600;
+        line-height: 1.35;
+        text-decoration: none;
+    }
+    .about-links a:hover {
+        color: var(--ab-accent);
+        border-bottom-color: var(--ab-accent);
+    }
 
-/* ---------- Pricing terms ---------- */
-.about-terms {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem 1.5rem;
-  margin: clamp(2.5rem, 5vw, 3.5rem) 0 0;
-}
-.about-terms > div {
-  border-top: 2px solid var(--ab-fg);
-  padding-top: 1rem;
-}
-.about-terms dd {
-  margin: 0;
-  line-height: 1.6;
-}
+    /* Feed vs. statute */
+    .about-compare {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+        margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+    .about-compare__pane {
+        padding: 1.75rem;
+        border: 1px solid var(--ab-rule);
+        border-radius: 4px;
+    }
+    .about-compare__pane--ours {
+        background: var(--yellow, #FFCC00);
+        border-color: transparent;
+        color: #111;
+    }
+    .about-marks {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    .about-marks li {
+        position: relative;
+        padding: 0.45rem 0 0.45rem 1.75rem;
+        line-height: 1.45;
+    }
+    .about-marks li::before {
+        position: absolute;
+        left: 0;
+        font-weight: 700;
+    }
+    .about-marks--no li::before {
+        content: "\00d7";
+        color: #ff5a64;
+    }
+    .about-marks--yes li::before { content: "\2713"; }
 
-/* ---------- Guide and service links ---------- */
-.about-linkgroups {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem 1.5rem;
-}
-.about-links {
-  list-style: none;
-  margin: 0.75rem 0 0;
-  padding: 0;
-  border-top: 1px solid var(--ab-rule);
-}
-.about-links a {
-  display: flex;
-  align-items: center;
-  min-height: 3rem;
-  padding: 0.6rem 0;
-  border-bottom: 1px solid var(--ab-rule);
-  color: inherit;
-  font-weight: 600;
-  line-height: 1.35;
-  text-decoration: none;
-}
-.about-links a:hover {
-  color: var(--ab-accent);
-  border-bottom-color: var(--ab-accent);
-}
+    /* How we work */
+    .about-lanes {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 2rem;
+        border: 1px solid var(--ab-rule);
+        border-radius: 4px;
+    }
+    .about-lanes > div { padding: 1.5rem; }
+    .about-lanes > div + div { border-left: 1px solid var(--ab-rule); }
+    .about-lanes p {
+        margin: 0;
+        line-height: 1.6;
+        color: var(--ab-fg-soft);
+    }
 
-/* ---------- Feed vs. statute ---------- */
-.about-compare {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
-}
-.about-compare__pane {
-  padding: 1.75rem;
-  border: 1px solid var(--ab-rule);
-  border-radius: 4px;
-}
-.about-compare__pane--ours {
-  background: var(--yellow, #FFCC00);
-  border-color: transparent;
-  color: #111;
-}
-.about-marks {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.about-marks li {
-  position: relative;
-  padding: 0.45rem 0 0.45rem 1.75rem;
-  line-height: 1.45;
-}
-.about-marks li::before {
-  position: absolute;
-  left: 0;
-  font-weight: 700;
-}
-.about-marks--no li::before {
-  content: "\00d7";
-  content: "\00d7" / "";
-  color: #ff5a64;
-}
-.about-marks--yes li::before {
-  content: "\2713";
-  content: "\2713" / "";
-}
+    /* Small screens */
+    @media (max-width: 860px) {
+        .about-row,
+        .about-terms,
+        .about-compare { grid-template-columns: 1fr; }
+        .about-h1 { max-width: none; }
+        .about-steps {
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+        .about-steps li {
+            display: grid;
+            grid-template-columns: 2.5rem 1fr;
+            column-gap: 0.75rem;
+            padding-bottom: 1.25rem;
+        }
+        .about-steps li::before {
+            grid-row: 1 / span 2;
+            margin: 0;
+        }
+        .about-steps li > * { grid-column: 2; }
+    }
+    @media (max-width: 560px) {
+        .about-linkgroups,
+        .about-lanes { grid-template-columns: 1fr; }
+        .about-lanes > div + div {
+            border-left: 0;
+            border-top: 1px solid var(--ab-rule);
+        }
+        .about-actions .btn,
+        .about-actions .btn-outline { flex: 1 1 100%; }
+    }
+</style>
 
-/* ---------- How we work ---------- */
-.about-lanes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: 2rem;
-  border: 1px solid var(--ab-rule);
-  border-radius: 4px;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "{{ '/about/' | absolute_url }}#webpage",
+      "url": "{{ '/about/' | absolute_url }}",
+      "name": "About JUROSpain",
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en-GB",
+      "mainEntity": { "@id": "{{ '/' | absolute_url }}#organization" },
+      "breadcrumb": { "@id": "{{ '/about/' | absolute_url }}#breadcrumb" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ '/' | absolute_url }}#organization",
+      "name": "JUROSpain",
+      "url": "{{ '/' | absolute_url }}",
+      "logo": "{{ '/assets/logos/logoprimary.png' | absolute_url }}",
+      "description": "English-speaking visa, tax and property work for people moving to Spain.",
+      "areaServed": { "@type": "Country", "name": "Spain" },
+      "knowsLanguage": ["en", "es"],
+      "knowsAbout": [
+        "Spanish Digital Nomad Visa",
+        "Beckham Law (special tax regime for inbound workers)",
+        "Spanish Non-Lucrative Visa",
+        "Spanish property law"
+      ],
+      "founder": { "@id": "{{ '/about/' | absolute_url }}#luke-davies" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ '/about/' | absolute_url }}#luke-davies",
+      "name": "Luke Davies",
+      "jobTitle": "Founder",
+      "worksFor": { "@id": "{{ '/' | absolute_url }}#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ '/about/' | absolute_url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "{{ '/about/' | absolute_url }}" }
+      ]
+    }
+  ]
 }
-.about-lanes > div { padding: 1.5rem; }
-.about-lanes > div + div { border-left: 1px solid var(--ab-rule); }
-.about-lanes p {
-  margin: 0;
-  line-height: 1.6;
-  color: var(--ab-fg-soft);
-}
+</script>
 
-/* ---------- Small screens ---------- */
-@media (max-width: 860px) {
-  .about-row,
-  .about-terms,
-  .about-compare { grid-template-columns: 1fr; }
+<section class="about-band about-band--tint about-hero" aria-labelledby="about-title">
+<div class="container">
+  <nav class="about-crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">About</li>
+    </ol>
+  </nav>
 
-  .about-h1 { max-width: none; }
+  <h1 class="about-h1" id="about-title">JUROSpain. English-speaking legal work for people moving to Spain.</h1>
+  <p class="about-lead">Every case is different, so we start from yours. We have spent years on this work, in English, with legal people inside the firm rather than a shop that only passes leads.</p>
 
-  .about-steps {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-  .about-steps li {
-    display: grid;
-    grid-template-columns: 2.5rem 1fr;
-    column-gap: 0.75rem;
-    padding-bottom: 1.25rem;
-  }
-  .about-steps li::before {
-    grid-row: 1 / span 2;
-    margin: 0;
-  }
-  .about-steps li > * { grid-column: 2; }
-}
+  <div class="about-actions">
+    <a href="/contact/" class="btn">Contact JUROSpain</a>
+    <a href="/pricing/" class="btn-outline">See pricing</a>
+  </div>
 
-@media (max-width: 560px) {
-  .about-linkgroups,
-  .about-lanes { grid-template-columns: 1fr; }
-  .about-lanes > div + div {
-    border-left: 0;
-    border-top: 1px solid var(--ab-rule);
-  }
-  .about-actions .btn,
-  .about-actions .btn-outline { flex: 1 1 100%; }
-}
+  <h2 class="about-sr">How a case starts</h2>
+  <ol class="about-steps">
+    <li>
+      <h3 class="about-h3">Read</h3>
+      <p>Free guides. Who qualifies, who does not, with the article cited.</p>
+    </li>
+    <li>
+      <h3 class="about-h3">See the price</h3>
+      <p>The fee is in writing before anything starts. Extras are quoted on request.</p>
+    </li>
+    <li>
+      <h3 class="about-h3">Tell us the facts</h3>
+      <p>How you earn, who is moving, and when. The quote follows from that.</p>
+    </li>
+    <li>
+      <h3 class="about-h3">We do the work</h3>
+      <p>Software for the repeatable steps. Spanish attorneys for the filing.</p>
+    </li>
+  </ol>
+</div>
+</section>
+
+<section class="about-band about-band--yellow" aria-labelledby="about-pricing">
+<div class="container">
+  <div class="about-row">
+    <h2 class="about-h2" id="about-pricing">The price is on the table before we start</h2>
+    <div>
+      <p class="about-copy">You see the fee first. No hidden invoices after you have begun. Extra work is quoted on request, then agreed, then done.</p>
+      <div class="about-actions">
+        <a href="/pricing/" class="btn">See fixed-fee pricing</a>
+      </div>
+    </div>
+  </div>
+
+  <dl class="about-terms">
+    <div>
+      <dt class="about-h3">Fixed fee</dt>
+      <dd>The quote covers the work we named. You are not billed by the hour in arrears.</dd>
+    </div>
+    <div>
+      <dt class="about-h3">Before we start</dt>
+      <dd>Nothing proceeds until that quote is in your hands. Government <span lang="es">tasas</span> sit outside it, and we say so.</dd>
+    </div>
+    <div>
+      <dt class="about-h3">Extras on request</dt>
+      <dd>A spouse, a later tax year, a property add-on. Asked for, priced, then started. Not slipped onto an invoice.</dd>
+    </div>
+  </dl>
+</div>
+</section>
+
+<section class="about-band" aria-labelledby="about-guides">
+<div class="container">
+  <div class="about-row">
+    <div>
+      <h2 class="about-h2" id="about-guides">The guides are free. The law is cited.</h2>
+      <p class="about-copy">JUROSpain publishes who qualifies, who does not, and the article that says so. You can read that without buying a filing. That is the point of the site.</p>
+    </div>
+    <div class="about-linkgroups">
+      <div>
+        <h3 class="about-h3">Read the guide</h3>
+        <ul class="about-links">
+          <li><a href="/guides/beckham-law-spain-2026-guide/">Beckham Law: who qualifies</a></li>
+          <li><a href="/guides/spain-digital-nomad-visa-2026/">Spain Digital Nomad Visa 2026</a></li>
+          <li><a href="/guides/spain-non-lucrative-visa-2026/">Spain Non-Lucrative Visa 2026</a></li>
+          <li><a href="/blog/">All guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="about-h3">Have us file it</h3>
+        <ul class="about-links">
+          <li><a href="/services/beckham-law/">Beckham Law application</a></li>
+          <li><a href="/services/digital-nomad-visa/">Digital Nomad Visa application</a></li>
+          <li><a href="/services/">All services</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="about-band about-band--ink" aria-labelledby="about-sources">
+<div class="container">
+  <div class="about-row">
+    <h2 class="about-h2" id="about-sources">Social posts and AI make the law up</h2>
+    <p class="about-copy">Luke has watched that get worse. Threads, reels, and generated answers invent 2026 rules, mix visas with tax, and skip the <abbr title="Boletín Oficial del Estado">BOE</abbr>. It is messy. The primary job here is staying up to date with the law.</p>
+  </div>
+
+  <div class="about-compare">
+    <div class="about-compare__pane">
+      <h3 class="about-h3">The feed</h3>
+      <ul class="about-marks about-marks--no">
+        <li>A reel with no article number</li>
+        <li>An AI answer that mixes visa and tax</li>
+        <li>A 2024 blog still selling a 10-year lookback</li>
+      </ul>
+    </div>
+    <div class="about-compare__pane about-compare__pane--ours">
+      <h3 class="about-h3">What we use</h3>
+      <ul class="about-marks about-marks--yes">
+        <li>BOE, <abbr title="Agencia Estatal de Administración Tributaria">AEAT</abbr>, <abbr title="Unidad de Grandes Empresas y Colectivos Estratégicos">UGE-CE</abbr>, the decree in force</li>
+        <li>If a blog disagrees with AEAT, AEAT wins</li>
+        <li>Omit a number rather than guess it</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="about-band" id="how-we-work" aria-labelledby="about-method">
+<div class="container">
+  <div class="about-row">
+    <h2 class="about-h2" id="about-method">A digital brain. A legal focus.</h2>
+    <div>
+      <p class="about-copy">What can run in software, does: checklists, translations, the same data used once. That cuts cost and the usual copy-paste errors. What still needs a lawyer, gets a lawyer. JUROSpain is not a lead shop that sells your name down the street.</p>
+      <div class="about-lanes">
+        <div>
+          <h3 class="about-h3">Digital brain</h3>
+          <p>Repeatable steps stay in one system. You are not paying someone to retype a passport number three times. English throughout.</p>
+        </div>
+        <div>
+          <h3 class="about-h3">Legal focus</h3>
+          <p>Internal legal, not a marketplace of whoever answered WhatsApp. Formal submissions go through Spanish attorneys.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="about-band about-band--joined" aria-labelledby="about-luke">
+<div class="container">
+  <div class="about-row">
+    <h2 class="about-h2" id="about-luke">Luke Davies: an expat who stayed, then built the legal side in-house</h2>
+    <div>
+      <p class="about-copy">Luke Davies has lived in Spain for 12 years. He came through legal tech, then put legal inside JUROSpain so the firm is not a front that only books calls. The public writing is the same standard he wants for a client: primary law, in English, updated when the rule moves.</p>
+      <p class="about-copy">Nationality is not a filter. The case is. Two Americans will not have the same facts. Two neighbours will not have the same tax year. We price the work in front of you, then do that work.</p>
+      <div class="about-actions">
+        <a href="/contact/" class="btn">Contact JUROSpain</a>
+        <a href="/services/" class="btn-outline">See services</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="about-band about-band--red" aria-labelledby="about-close">
+<div class="container">
+  <div class="about-row">
+    <h2 class="about-h2" id="about-close">Read first. Hire when you are ready.</h2>
+    <div>
+      <p class="about-copy">The guides stay free. The quote stays visible. Extra services stay on request.</p>
+      <div class="about-actions">
+        <a href="/contact/" class="btn">Contact JUROSpain</a>
+        <a href="/guides/beckham-law-spain-2026-guide/" class="btn-outline">Read the Beckham Law guide</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
