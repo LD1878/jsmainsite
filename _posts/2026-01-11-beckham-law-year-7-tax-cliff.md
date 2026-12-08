@@ -18,6 +18,8 @@ faqs:
 
 ## Surviving the "Year 7 Cliff" in 2026
 
+Who is still inside the regime, and who never qualified, is [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/). This page is only the year after the six-year clock ends.
+
 For the last six years, you have enjoyed the 24% flat tax rate and a "shield" around your global assets. However, in 2026, the first major wave of 2020 arrivals is hitting the **Year 7 Cliff**. This is the moment you transition from being a "Non-Resident for Tax Purposes" to a full Spanish Tax Resident. This shift is not just an increase in your salary tax; it is a fundamental change in how your entire global net worth is treated.
 
 ## The Income Tax Surge: 24% vs. Progressive IRPF

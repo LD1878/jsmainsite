@@ -204,11 +204,11 @@ If you hold a Non-Lucrative Visa and spend less than 183 days per year in Spain,
 
 ### Special tax regime for new residents
 
-Spain offers the "Beckham Law" (Ley Beckham), a special tax regime for certain new residents. Eligible individuals pay a flat 24% tax rate on Spanish-source income up to €600,000, with income above that taxed at 47%. Crucially, foreign-source income and capital gains face a much lower tax burden under this regime.
+Spain offers the "Beckham Law" (Ley Beckham), a special tax regime for certain new residents. Eligible individuals pay a flat 24% tax rate on Spanish-source income up to €600,000, with income above that taxed at 47%. Crucially, foreign-source income and capital gains face a much lower tax burden under this regime. Current categories and the five-year lookback: [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/).
 
 Qualifying for the Beckham Law requires:
 
-- Not having been a Spanish tax resident in the previous ten years.
+- Not having been a Spanish tax resident in the previous five years (ten years if you became resident before 2023).
 - Moving to Spain due to an employment contract or to perform business activities.
 - Applying within six months of starting Spanish employment.
 

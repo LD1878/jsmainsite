@@ -79,6 +79,6 @@ Yes, you can apply for the DNV directly from Spain within your 90-day tourist st
 - [Spain Digital Nomad Visa Guide](/guides/spain-digital-nomad-visa-2026/)
 - [Spain Non-Lucrative Visa Guide](/guides/spain-non-lucrative-visa-2026/)
 - [Buying Property in Spain](/guides/buying-property-in-spain/)
-- [The Beckham Law Explained](/guides/beckham-law-spain/)
+- [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/)
 
 This guide is informational; for tailored advice on the new laws, [book a call](/contact/).

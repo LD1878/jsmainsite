@@ -80,7 +80,7 @@ In 2026, the market moves too fast for "mañana."
 The Highly Qualified Professional visa is the most powerful tool in the Spanish immigration arsenal. It grants you:
 1.  **Residency for 3 years** (renewable).
 2.  **Immediate family inclusion** (spouse works day one).
-3.  **A direct path to the Beckham Law** (24% flat tax).
+3.  **A direct path to the Beckham Law** (24% flat tax) for employees who then meet [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/#who-qualifies-in-2026).
 
 But mostly, it grants you **certainty**.
 

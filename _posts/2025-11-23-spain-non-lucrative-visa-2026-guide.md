@@ -343,6 +343,8 @@ You become a Spanish tax resident if:
 
 As a tax resident, you must report and pay Spanish income tax on your worldwide income pensions, investment income, rental income, capital gains at progressive rates from 19% to 47% depending on total income.
 
+The Non-Lucrative Visa is not a Beckham Law category. [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/#who-does-not) excludes passive residents. NLV holders who become tax resident file ordinary IRPF.
+
 ### Non-resident tax status
 
 If you spend fewer than 183 days per year in Spain, you remain a non-resident for tax purposes and only pay Spanish tax on Spanish-source income. However, maintaining non-resident status may jeopardize visa renewals, which require evidence of actual residence.

@@ -134,7 +134,7 @@ The 2026 renewal for a Golden Visa typically grants a 5 year residence permit. T
 ## Strategic planning tips
 
 - **Digital Nomad Pivot:** If you can no longer maintain the €500k investment, check if your remote work qualifies you for the Digital Nomad Visa before your Golden Visa expires.
-- **Beckham Law:** If you have shifted from a Golden Visa to an employment-based visa, check your eligibility for the 24% fixed tax rate (Beckham Law) within the first 6 months.
+- **Beckham Law:** If you have shifted from a Golden Visa to an employment-based visa, check [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/) for the 24% rate and file within the first 6 months.
 - **Digital Certificate:** Ensure your Spanish digital certificate (Certificado Digital) is valid. You cannot file renewals in 2026 without it.
 - **Health Insurance Review:** Ensure your 2026 policy specifically mentions "no co-payments" to meet UGE-CE standards.
 

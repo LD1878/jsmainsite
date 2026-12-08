@@ -337,9 +337,9 @@ permalink: /services/digital-nomad-visa/
             <h2 style="font-family: 'Oswald'; font-size: 3rem; margin-top: 0; line-height: 1.1;">Don't Just Move.<br>Optimize.</h2>
             <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; line-height: 1.7;">
                 Most agencies just file the visa. We file the <strong>Tax Strategy</strong>. 
-                The DNV unlocks the "Beckham Law", allowing you to opt-out of the progressive Spanish tax system (up to 47%) and pay a flat rate on your foreign income.
+                The DNV can unlock Beckham Law for qualifying employees. Who is in and who is out is on <a href="/guides/beckham-law-spain-2026-guide/" style="color: var(--gold-highlight); font-weight: 700;">Beckham Law who qualifies</a>. To file Modelo 149, <a href="/services/beckham-law/" style="color: var(--gold-highlight); font-weight: 700;">file Beckham Law with JUROSpain</a>.
             </p>
-            <a href="https://app.cal.eu/jurospain/30min" class="premium-cta" style="background: var(--gold-highlight); color: #000 !important; box-shadow: none;">Analyze My Tax</a>
+            <a href="/services/beckham-law/" class="premium-cta" style="background: var(--gold-highlight); color: #000 !important; box-shadow: none;">File Beckham Law with JUROSpain</a>
         </div>
         <div class="tax-stat-display">
             <div style="font-family: 'Oswald'; font-size: 6rem; line-height: 1; color: var(--gold-highlight);">24%</div>

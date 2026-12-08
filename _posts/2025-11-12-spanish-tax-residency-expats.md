@@ -64,15 +64,7 @@ These criteria frequently affect remote workers and property investors.
 
 ## Beckham Law regime
 
-The Special Expatriate Tax Regime (commonly called **Ley Beckham**) allows qualifying newcomers to pay a flat 24% tax on Spanish income up to €600,000 and exclude most foreign income for six years.
-
-To qualify you must:
-
-- Move to Spain for employment or self-employment.
-- Not have been a Spanish tax resident in the previous five years.
-- Apply within six months of joining Spanish Social Security.
-
-The regime suits digital nomads, executives, and entrepreneurs relocating under employment contracts.
+The Special Expatriate Tax Regime (commonly called **Ley Beckham**) allows qualifying newcomers to pay a flat 24% tax on Spanish-source employment income up to €600,000 for six years, with foreign savings generally outside the Spanish base. Categories, exclusions, and sources: [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/).
 
 ## Double taxation agreements
 

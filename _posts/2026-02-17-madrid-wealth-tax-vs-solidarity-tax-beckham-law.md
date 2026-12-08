@@ -59,7 +59,7 @@ To understand your risk, you must know which tier you fall into.
 
 This is the only true escape route left.
 
-If you apply for the **Special Expats Regime (Beckham Law)**, the rules of the game change completely.
+If you apply for the **Special Expats Regime (Beckham Law)** ([who qualifies](/guides/beckham-law-spain-2026-guide/#who-qualifies-in-2026)), the rules of the game change completely.
 
 Under the standard tax regime, you are taxed on **Global Assets** (World-wide).
 Under the Beckham Law, you are taxed **ONLY on Spanish Assets**.

@@ -72,7 +72,7 @@ Normally, Spanish Autónomos pay ~€300/month in social security (RETA).
 ## What about the Beckham Law?
 
 This is the "Golden Ticket."
-If you structure this correctly and meet the specific "Administrator" requirements, you *might* qualify for the **Beckham Law (24% flat tax)**.
+If you structure this correctly and meet the specific "Administrator" requirements, you *might* qualify for the **Beckham Law (24% flat tax)**. The director limb and the freelancer exclusions are on [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/#who-qualifies-in-2026).
 
 However, **standard freelancers generally do NOT qualify.** You usually need to prove you are moving as an **Administrator** (Director) of the company, not just a freelancer. This requires a specific setup of your LLC's Operating Agreement *before* you apply.
 

@@ -406,14 +406,9 @@ This can result in substantial tax savings. For example, a digital nomad earning
 
 ### Qualifying for the Beckham Law
 
-To qualify:
+The visa does not grant the 24% rate by itself. [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/#who-qualifies-in-2026) lists the article 93 categories. Employees on the Digital Nomad Visa are the clean path. Ordinary autónomo DNV holders are not, unless they meet the entrepreneur or highly qualified professional tests. File Modelo 149 within six months of the Social Security start-of-activity date. To have JUROSpain file it, use [file Beckham Law with JUROSpain](/services/beckham-law/).
 
-1. You have not been a Spanish tax resident in the previous five years (the special regime window; confirm the current Agencia Tributaria wording when you file).
-2. You move to Spain for work reasons (the Digital Nomad Visa can qualify).
-3. You apply within six months of registering with Social Security or obtaining the residence card.
-4. You file Form 149.
-
-The regime lasts six years. It is individual: a spouse must qualify separately. Missing the six-month window puts you on progressive IRPF rates. Beckham is not always cheaper below about €45,000 a year, because personal allowances and some deductions do not apply.
+The regime lasts six years. A spouse files a separate option as an associated taxpayer. Missing the six-month window puts you on progressive IRPF rates. Beckham is not always cheaper below about €45,000 a year, because personal allowances and some deductions do not apply.
 
 ### Social security contributions
 

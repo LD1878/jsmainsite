@@ -78,7 +78,7 @@ Yes. Binance is registered with the Bank of Spain and shares user data. Do not h
 
 ## Related guides
 
-- [The Beckham Law Explained](/guides/beckham-law-spain/)
+- [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/)
 - [Double Taxation US/UK](/guides/double-taxation-spain-us-uk/)
 - [Registering as Autónomo](/guides/register-as-autonomo-spain/)
 

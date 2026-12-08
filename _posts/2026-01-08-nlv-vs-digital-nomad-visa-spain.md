@@ -45,7 +45,7 @@ For 2026, this translates to €2,400 per month or €28,800 per year. For every
 
 If you earn a salary from a company outside of Spain, the DNV is your primary option. This visa was updated in late 2025 to reflect the rising cost of living and the new Spanish Minimum Wage (SMI).
 
-To qualify in 2026, you must earn at least 200% of the SMI. Real Decreto 126/2026 sets SMI at €1,221 a month, so the floor is **€2,442 a month**. Unlike the NLV, the DNV can unlock the Beckham Law: a 24% flat rate on qualifying Spanish-source income for six years, if you file Modelo 149 on time and actually qualify.
+To qualify in 2026, you must earn at least 200% of the SMI. Real Decreto 126/2026 sets SMI at €1,221 a month, so the floor is **€2,442 a month**. Unlike the NLV, the DNV can unlock the Beckham Law: a 24% flat rate on qualifying Spanish-source income for six years, if you file Modelo 149 on time and actually qualify. See [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/#who-qualifies-in-2026). NLV holders are out.
 
 ## Key 2026 Logistical Differences
 

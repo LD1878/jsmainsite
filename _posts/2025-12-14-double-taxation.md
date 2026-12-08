@@ -84,7 +84,7 @@ Yes. You may need this document (issued by the AEAT) to send to your foreign fin
 
 ## Related guides
 
-- [The Beckham Law Spain 2026 Guide](/guides/beckham-law-spain-2026-guide/)
+- [Beckham Law who qualifies](/guides/beckham-law-spain-2026-guide/)
 - [Non-Resident Tax in Spain (Modelo 210) Explained](/guides/modelo-210-non-resident-tax-spain/)
 - [Registering for Public Healthcare](/guides/healthcare-in-spain-expats/)
 
