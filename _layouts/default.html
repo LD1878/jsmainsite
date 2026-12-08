@@ -51,12 +51,12 @@ layout: null
     <style>
         /* --- 1. THE LEAD MAGNET BANNER --- */
         .promo-banner {
-            background: #002868; /* Juro Navy */
-            color: white !important;
+            background: var(--header-footer-bg);
+            color: var(--header-footer-text) !important;
             padding: 12px 0;
             overflow: hidden;
             position: relative;
-            border-bottom: 4px solid #C5A059; /* Juro Gold */
+            border-bottom: 1px solid var(--border-light);
             font-family: 'Oswald', sans-serif;
             font-weight: 700;
             text-transform: uppercase;
@@ -68,7 +68,7 @@ layout: null
             cursor: pointer;
         }
 
-        .promo-banner:hover { background: #001a43; }
+        .promo-banner:hover { filter: brightness(0.96); }
 
         .banner-track {
             display: flex;
@@ -307,20 +307,20 @@ layout: null
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLL374D6"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
-    <a href="/tools/nie-generator/" class="promo-banner" style="color:#C5A059">
+    <a href="/tools/nie-generator/" class="promo-banner">
         <div class="banner-track">
             <div class="banner-item">
                 <span>⚡ FREE TOOL: INSTANT NIE FORM GENERATOR</span>
-                <span style="color:#C5A059">•</span>
+                <span class="banner-dot">•</span>
                 <span>🇪🇸 DOWNLOAD OFFICIAL EX-15 PDF</span>
-                <span style="color:#C5A059">•</span>
+                <span class="banner-dot">•</span>
                 <span>📄 FILL IN ENGLISH, PRINT IN SPANISH</span>
             </div>
             <div class="banner-item">
                 <span>⚡ FREE TOOL: INSTANT NIE FORM GENERATOR</span>
-                <span style="color:#C5A059">•</span>
+                <span class="banner-dot">•</span>
                 <span>🇪🇸 DOWNLOAD OFFICIAL EX-15 PDF</span>
-                <span style="color:#C5A059">•</span>
+                <span class="banner-dot">•</span>
                 <span>📄 FILL IN ENGLISH, PRINT IN SPANISH</span>
             </div>
         </div>
@@ -406,8 +406,10 @@ layout: null
             <div class="footer-content" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
 
                 <div class="footer-section">
-                    <img class="footer-logo footer-logo-red" src="/assets/logos/wordmark-red.png" alt="JUROSpain">
-                    <h3 class="footer-brand" style="color: var(--sp-red); margin-top: 0;">JUROSpain</h3>
+                    <img class="footer-logo footer-logo-light" src="/assets/logos/logoprimary.png" alt="JUROSpain">
+                    <img class="footer-logo footer-logo-dark" src="/assets/logos/wordmark-dark.png" alt="">
+                    <img class="footer-logo footer-logo-red" src="/assets/logos/wordmark-red.png" alt="">
+                    <h3 class="footer-brand">JUROSpain</h3>
                     <p style="color: var(--header-footer-text); opacity: 0.8; line-height: 1.6; font-size: 0.95rem;">
                         The strategic partner for people relocating to Spain. We bridge the gap between your plans and Spanish bureaucracy.
                     </p>

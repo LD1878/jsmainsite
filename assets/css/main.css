@@ -276,7 +276,7 @@ hr {
    5. USA BANNER (Global Styles)
    ---------------------------------------------------------- */
 .usa-promo-banner {
-    background: #002868; /* US Flag Blue */
+    background: var(--header-footer-bg);
     color: white !important;
     padding: 12px 0;
     overflow: hidden;
@@ -365,7 +365,11 @@ hr {
 .footer-section a:hover { opacity: 1; }
 
 .logo-dark, .logo-red, .logo-tree { display: none; }
-.footer-logo { display: none; }
+.footer-logo { display: none; height: 42px; width: auto; max-width: 180px; margin-bottom: 16px; }
+.footer-logo-light { display: block; background: transparent; }
+html[data-theme="midnight-navy"] .footer-logo { display: none; }
+html[data-theme="midnight-navy"] .footer-logo-dark { display: block; }
+.footer-brand { display: none; }
 
 /* ----------------------------------------------------------
    CHRISTMAS HEADER (opt-in, any page, any theme)
@@ -436,7 +440,9 @@ html[data-xmas="on"] .site-footer .small {
 
 html[data-xmas="on"] .footer-section a:hover { color: #FFCC00 !important; }
 
+html[data-theme="christmas"] .footer-logo,
 html[data-xmas="on"] .footer-logo { display: none !important; }
+html[data-theme="christmas"] .footer-logo-red,
 html[data-xmas="on"] .footer-logo-red { display: block !important; height: 42px; width: auto; max-width: 180px; margin-bottom: 16px; }
 html[data-xmas="on"] .footer-brand { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 
@@ -1060,11 +1066,10 @@ body.page-home .site-footer {
 }
 
 body.page-home .site-footer .footer-logo {
-  height: 48px;
+  height: 42px;
   width: auto;
   max-width: 180px;
   margin-bottom: 16px;
-  display: block;
 }
 
 body.page-home .footer-section h3.footer-brand {
