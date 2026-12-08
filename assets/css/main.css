@@ -162,7 +162,7 @@ hr {
   -webkit-backdrop-filter: blur(12px);
   opacity: 0.98; /* Allows slight see-through for the blur */
 
-  border-bottom: 3px solid var(--gold-color);
+  border-bottom: 3px solid var(--sp-red);
   box-shadow: var(--elev-1);
   position: sticky;
   top: 0;
@@ -250,7 +250,7 @@ hr {
     top: 100%;
     left: 50%;
     transform: translateX(-50%);
-    background-color: var(--bg-secondary);
+    background-color: #FFFFFF;
     min-width: 220px;
     box-shadow: var(--elev-3);
     border-radius: var(--sp-radius);
@@ -268,9 +268,9 @@ hr {
     text-transform: none;
     font-size: 0.95rem;
     font-family: 'Inter', sans-serif;
-    color: var(--text-primary);
+    color: #1A1A1A;
 }
-.dropdown-menu a:hover { background-color: var(--bg-primary); color: var(--sp-red); }
+.dropdown-menu a:hover { background-color: #FAF6EF; color: var(--sp-red); }
 
 /* ----------------------------------------------------------
    5. USA BANNER (Global Styles)
@@ -369,6 +369,10 @@ hr {
 .footer-logo-light { display: block; background: transparent; }
 html[data-theme="midnight-navy"] .footer-logo { display: none; }
 html[data-theme="midnight-navy"] .footer-logo-dark { display: block; }
+html[data-theme="midnight-navy"] .site-header,
+html[data-theme="midnight-navy"] body.page-home .site-header {
+  border-bottom: 3px solid #FFCC00;
+}
 .footer-brand { display: none; }
 
 /* ----------------------------------------------------------
@@ -400,12 +404,18 @@ html[data-xmas="on"] .site-title .logo-red { display: block !important; }
 html[data-theme="christmas"] .site-title .logo-tree,
 html[data-xmas="on"] .site-title .logo-tree { display: block !important; margin-left: 10px; }
 
-html[data-theme="christmas"] body.page-home .site-nav a,
+html[data-theme="christmas"] body.page-home .site-nav > a,
 html[data-theme="christmas"] body.page-home .dropdown-trigger,
-html[data-xmas="on"] .site-nav a,
+html[data-xmas="on"] .site-nav > a,
 html[data-xmas="on"] .dropdown-trigger,
 html[data-xmas="on"] .menu-toggle span {
   color: #FFFFFF !important;
+}
+
+html[data-theme="christmas"] .dropdown-menu a,
+html[data-xmas="on"] .dropdown-menu a {
+  color: #1A1A1A !important;
+  background: transparent;
 }
 
 html[data-xmas="on"] .site-nav a:hover,
@@ -608,7 +618,7 @@ body.page-home .promo-banner .banner-item span {
 
 body.page-home .site-header {
   background-color: var(--bg-secondary);
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 3px solid var(--sp-red);
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
