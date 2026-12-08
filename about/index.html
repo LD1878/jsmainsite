@@ -261,9 +261,9 @@ body_class: page-about
     }
 
     .split-wrong {
-        background: rgba(227, 6, 19, 0.12);
-        color: var(--bg-primary);
-        border: 1px solid rgba(227, 6, 19, 0.35);
+        background: rgba(227, 6, 19, 0.22);
+        color: #fff;
+        border: 1px solid rgba(227, 6, 19, 0.45);
     }
 
     .about-dark .split-wrong {
@@ -412,6 +412,37 @@ body_class: page-about
             <a href="/contact/" class="btn">Contact JUROSpain</a>
             <a href="/pricing/" class="btn-outline">See pricing</a>
         </div>
+        <div class="journey" aria-label="How a case starts">
+            <div class="journey-step">
+                <span class="n">1</span>
+                <h3>Read</h3>
+                <p>Free guides. Who qualifies, who does not, with the article cited.</p>
+            </div>
+            <div class="journey-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </div>
+            <div class="journey-step">
+                <span class="n">2</span>
+                <h3>See the price</h3>
+                <p>The fee is in writing before anything starts. Extras are quoted on request.</p>
+            </div>
+            <div class="journey-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </div>
+            <div class="journey-step">
+                <span class="n">3</span>
+                <h3>Tell us the facts</h3>
+                <p>Every case is different. Contact with how you earn and who is moving.</p>
+            </div>
+            <div class="journey-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </div>
+            <div class="journey-step">
+                <span class="n">4</span>
+                <h3>We do the work</h3>
+                <p>Software for the repeatable steps. Spanish attorneys for the filing.</p>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -449,19 +480,13 @@ body_class: page-about
         <p class="about-copy">
             JUROSpain publishes who qualifies, who does not, and the article that says so. You can read that without buying a filing. That is the point of the site.
         </p>
-        <div class="about-grid">
-            <div class="about-card">
-                <h3>Beckham Law</h3>
-                <p><a href="/guides/beckham-law-spain-2026-guide/">Who qualifies</a> sits on the pillar. Filing is a separate page.</p>
-            </div>
-            <div class="about-card">
-                <h3>Digital Nomad Visa</h3>
-                <p>Rules live on the <a href="/guides/spain-digital-nomad-visa-2026/">2026 guide</a>. The service page sells the application, not a second copy of the law.</p>
-            </div>
-            <div class="about-card">
-                <h3>Start there</h3>
-                <p>The <a href="/blog/">guides</a> are for reading. Contact us when you want the work done.</p>
-            </div>
+        <div class="path-rail" aria-label="Start with a guide">
+            <a href="/guides/beckham-law-spain-2026-guide/">Beckham Law who qualifies</a>
+            <a href="/guides/spain-digital-nomad-visa-2026/">Digital Nomad Visa 2026</a>
+            <a href="/guides/spain-non-lucrative-visa-2026/">Non-Lucrative Visa</a>
+            <a href="/blog/">All guides</a>
+            <a href="/services/beckham-law/">File Beckham Law</a>
+            <a href="/services/digital-nomad-visa/">File the visa</a>
         </div>
     </div>
 </section>
@@ -473,18 +498,25 @@ body_class: page-about
         <p class="about-copy">
             Luke has watched that get worse. Threads, reels, and generated answers invent 2026 rules, mix visas with tax, and skip the BOE. It is messy. The primary job here is staying up to date with the law.
         </p>
-        <div class="about-grid">
-            <div class="about-card">
-                <h3>Primary text</h3>
-                <p>BOE, Agencia Tributaria, UGE-CE, the royal decree in force. If a blog disagrees with AEAT, AEAT wins.</p>
+        <div class="split-diagram" aria-label="Guesswork versus the statute">
+            <div class="split-pane split-wrong">
+                <h3>The feed</h3>
+                <ul>
+                    <li>A reel with no article number</li>
+                    <li>An AI answer that mixes visa and tax</li>
+                    <li>A 2024 blog still selling a 10-year lookback</li>
+                </ul>
             </div>
-            <div class="about-card">
-                <h3>Dated</h3>
-                <p>When the article changes, the guide should change. We would rather omit a number than guess it.</p>
+            <div class="split-join" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
             </div>
-            <div class="about-card">
-                <h3>Your facts</h3>
-                <p>The statute is public. Your circumstances are not. That is why two people with the same visa can owe different tax.</p>
+            <div class="split-pane split-right">
+                <h3>What we use</h3>
+                <ul>
+                    <li>BOE, AEAT, UGE-CE, the decree in force</li>
+                    <li>If a blog disagrees with AEAT, AEAT wins</li>
+                    <li>Omit a number rather than guess it</li>
+                </ul>
             </div>
         </div>
     </div>
@@ -497,18 +529,14 @@ body_class: page-about
         <p class="about-copy">
             What can run in software, does: checklists, translations, the same data used once. That cuts cost and the usual copy-paste errors. What still needs a lawyer, gets a lawyer. JUROSpain is not a lead shop that sells your name down the street.
         </p>
-        <div class="about-grid">
-            <div class="about-card">
-                <h3>Digital where it helps</h3>
-                <p>Repeatable steps stay in one system. You are not paying someone to retype a passport number three times.</p>
+        <div class="lanes" id="how-we-work">
+            <div class="lane lane-digital">
+                <h3>Digital brain</h3>
+                <p>Repeatable steps stay in one system. You are not paying someone to retype a passport number three times. English throughout.</p>
             </div>
-            <div class="about-card">
-                <h3>Legal inside the firm</h3>
+            <div class="lane lane-legal">
+                <h3>Legal focus</h3>
                 <p>Internal legal, not a marketplace of whoever answered WhatsApp. Formal submissions go through Spanish attorneys.</p>
-            </div>
-            <div class="about-card">
-                <h3>English throughout</h3>
-                <p>Years on this work, in English, for people who do not want to learn Hacienda by accident.</p>
             </div>
         </div>
     </div>
